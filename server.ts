@@ -49,7 +49,8 @@ const skills = loadSkills(realBooks.map((b) => b.id));
 // Skill listings change only when the server restarts with different bundle files. The SDK sends the
 // cache hint on 2026-07-28 connections only.
 // Groups (io.modelcontextprotocol/groups, draft): books, then chapters, then a chapter's sections as resources.
-const GROUPS = shelfGroups(realBooks, (book) => skills.find((s) => s.root.startsWith(`skill://${book.id}/`))?.entry.frontmatter.description);
+// GROUPS_TOP=chapters lists the chapters in groups/list instead of the books.
+const GROUPS = shelfGroups(realBooks, (book) => skills.find((s) => s.root.startsWith(`skill://${book.id}/`))?.entry.frontmatter.description, process.env.GROUPS_TOP === "chapters" ? "chapters" : "books");
 const SKILLS = new SkillsExtension({ source: skillSource(skills), cacheHint: { ttlMs: 300_000, cacheScope: "public" } });
 
 // Convention: `content` is the short summary the model reads; `structuredContent` is the full payload for the UI.

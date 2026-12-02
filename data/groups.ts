@@ -19,15 +19,18 @@ interface Node { group: Group; instructions: string; groups?: Group[]; resources
 // Group names: 1-64 characters, lowercase letters, digits and single hyphens.
 const slug = (text: string, max = 64) => text.toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, max).replace(/^-+|-+$/g, "");
 
-/** The group graph for the shelf. `describe` gives a book group's description, from the book's skill when it has one. */
-export function shelfGroups(books: Book[], describe: (book: Book) => string | undefined): { top: Group[]; nodes: Map<string, Node> } {
+/**
+ * The group graph for the shelf. `describe` gives a book group's description, from the book's skill when it has one.
+ * With `top` "chapters", groups/list returns every chapter and the book groups are left out.
+ */
+export function shelfGroups(books: Book[], describe: (book: Book) => string | undefined, top: "books" | "chapters" = "books"): { top: Group[]; nodes: Map<string, Node> } {
   const nodes = new Map<string, Node>();
   const unique = (name: string) => {
     let out = name;
     for (let n = 2; nodes.has(out); n++) out = `${name.slice(0, 60)}-${n}`;
     return out;
   };
-  const top: Group[] = [];
+  const listed: Group[] = [];
   for (const book of books) {
     const bookGroup: Group = {
       name: unique(slug(book.title, 48)),
@@ -42,8 +45,10 @@ export function shelfGroups(books: Book[], describe: (book: Book) => string | un
       ].join(" "),
       groups: [],
     };
-    nodes.set(bookGroup.name, node);
-    top.push(bookGroup);
+    if (top === "books") {
+      nodes.set(bookGroup.name, node);
+      listed.push(bookGroup);
+    }
     let chapter: Node | undefined;
     let key = "";
     for (const unit of book.chapters) {
@@ -60,11 +65,12 @@ export function shelfGroups(books: Book[], describe: (book: Book) => string | un
         chapter = { group, instructions: `The sections of ${book.title}, chapter ${label}. Read one with resources/read at its URI.`, resources: [] };
         nodes.set(group.name, chapter);
         node.groups!.push(group);
+        if (top === "chapters") listed.push(group);
       }
       chapter.resources!.push({ uri: toUri(unit.locator), name: unit.title, title: unit.title, ...(unit.summary ? { description: unit.summary } : {}), mimeType: "text/markdown" });
     }
   }
-  return { top, nodes };
+  return { top: listed, nodes };
 }
 
 /** Registers groups/list and groups/get and declares the extension. Call before the server connects. */
