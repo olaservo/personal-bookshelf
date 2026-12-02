@@ -1,0 +1,206 @@
+[
+  {
+    "anchor": "book:9798341666931/ch01.html#chapter_1",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341666931/preface01.html#id191",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 1",
+      "text": "1 example in Nicolepcx/ai-agents-the-definitive-guide",
+      "html": "<ul><li>code examples: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH01/ch01_code_examples.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH01/ch01_code_examples.ipynb\">Run in Colab</a></li></ul><small>From Nicolepcx/ai-agents-the-definitive-guide at a1ff481, no license file. Use follows the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch02.html#chapter_2",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341666931/preface01.html#id191",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 2",
+      "text": "6 examples in Nicolepcx/ai-agents-the-definitive-guide",
+      "html": "<ul><li>CoT: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH02/ch02_CoT.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH02/ch02_CoT.ipynb\">Run in Colab</a></li><li>hierarchical agent teams: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH02/ch02_hierarchical_agent_teams.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH02/ch02_hierarchical_agent_teams.ipynb\">Run in Colab</a></li><li>HITL: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH02/ch02_HITL.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH02/ch02_HITL.ipynb\">Run in Colab</a></li><li>react: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH02/ch02_react.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH02/ch02_react.ipynb\">Run in Colab</a></li><li>swarms: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH02/ch02_swarms.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH02/ch02_swarms.ipynb\">Run in Colab</a></li><li>ToT: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH02/ch02_ToT.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH02/ch02_ToT.ipynb\">Run in Colab</a></li></ul><small>From Nicolepcx/ai-agents-the-definitive-guide at a1ff481, no license file. Use follows the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch03.html#chapter_3",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341666931/preface01.html#id191",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 3",
+      "text": "3 examples in Nicolepcx/ai-agents-the-definitive-guide",
+      "html": "<ul><li>ART RULER: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH03/ch03_ART_RULER.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH03/ch03_ART_RULER.ipynb\">Run in Colab</a></li><li>RULER cat poems: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH03/ch03_RULER_cat_poems.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH03/ch03_RULER_cat_poems.ipynb\">Run in Colab</a></li><li>TreeQuest: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH03/ch03_TreeQuest.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH03/ch03_TreeQuest.ipynb\">Run in Colab</a></li></ul><small>From Nicolepcx/ai-agents-the-definitive-guide at a1ff481, no license file. Use follows the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch04.html#chapter_4",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341666931/preface01.html#id191",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 4",
+      "text": "1 example in Nicolepcx/ai-agents-the-definitive-guide",
+      "html": "<ul><li>supervisor agent team: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH04/ch04_supervisor_agent_team.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH04/ch04_supervisor_agent_team.ipynb\">Run in Colab</a></li></ul><small>From Nicolepcx/ai-agents-the-definitive-guide at a1ff481, no license file. Use follows the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch05.html#chapter_5",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341666931/preface01.html#id191",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 5",
+      "text": "4 examples in Nicolepcx/ai-agents-the-definitive-guide",
+      "html": "<ul><li>deep agents: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH05/ch05_deep_agents.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH05/ch05_deep_agents.ipynb\">Run in Colab</a></li><li>mcp langgraph: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH05/ch05_mcp_langgraph.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH05/ch05_mcp_langgraph.ipynb\">Run in Colab</a></li><li>product reliability rule: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH05/ch05_product_reliability_rule.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH05/ch05_product_reliability_rule.ipynb\">Run in Colab</a></li><li>pydantic agent consistency: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH05/ch05_pydantic_agent_consistency.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/CH05/ch05_pydantic_agent_consistency.ipynb\">Run in Colab</a></li></ul><small>From Nicolepcx/ai-agents-the-definitive-guide at a1ff481, no license file. Use follows the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch06.html#chapter_6",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341666931/preface01.html#id191",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 6",
+      "text": "4 examples in Nicolepcx/ai-agents-the-definitive-guide",
+      "html": "<ul><li>A2A MCP Governed: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch06/ch06_A2A_MCP_Governed.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch06/ch06_A2A_MCP_Governed.ipynb\">Run in Colab</a></li><li>langgraph E2B: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch06/ch06_langgraph_E2B.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch06/ch06_langgraph_E2B.ipynb\">Run in Colab</a></li><li>MCP server composio: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch06/ch06_MCP_server_composio.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch06/ch06_MCP_server_composio.ipynb\">Run in Colab</a></li><li>programmatic tool calling monty: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch06/ch06_programmatic_tool_calling_monty.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch06/ch06_programmatic_tool_calling_monty.ipynb\">Run in Colab</a></li></ul><small>From Nicolepcx/ai-agents-the-definitive-guide at a1ff481, no license file. Use follows the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch07.html#chapter_7",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341666931/preface01.html#id191",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 7",
+      "text": "3 examples in Nicolepcx/ai-agents-the-definitive-guide",
+      "html": "<ul><li>hardening backbone: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch07/ch07_hardening_backbone.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch07/ch07_hardening_backbone.ipynb\">Run in Colab</a></li><li>inference backends: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch07/ch07_inference_backends.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch07/ch07_inference_backends.ipynb\">Run in Colab</a></li><li>model fallback: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch07/ch07_model_fallback.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch07/ch07_model_fallback.ipynb\">Run in Colab</a></li></ul><small>From Nicolepcx/ai-agents-the-definitive-guide at a1ff481, no license file. Use follows the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch08.html#chapter_8",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341666931/preface01.html#id191",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 8",
+      "text": "2 examples in Nicolepcx/ai-agents-the-definitive-guide",
+      "html": "<ul><li>eval harness: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch08/ch08_eval_harness.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch08/ch08_eval_harness.ipynb\">Run in Colab</a></li><li>OWASP ASI 2026: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch08/ch08_OWASP_ASI_2026.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch08/ch08_OWASP_ASI_2026.ipynb\">Run in Colab</a></li></ul><small>From Nicolepcx/ai-agents-the-definitive-guide at a1ff481, no license file. Use follows the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch09.html#chapter_9",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341666931/preface01.html#id191",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 9",
+      "text": "4 examples in Nicolepcx/ai-agents-the-definitive-guide",
+      "html": "<ul><li>agentvista: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch09/ch09_agentvista.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch09/ch09_agentvista.ipynb\">Run in Colab</a></li><li>example external evaluation pipelines Langfuse: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch09/ch09_example_external_evaluation_pipelines_Langfuse.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch09/ch09_example_external_evaluation_pipelines_Langfuse.ipynb\">Run in Colab</a></li><li>example external evaluation pipelines langsmith: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch09/ch09_example_external_evaluation_pipelines_langsmith.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch09/ch09_example_external_evaluation_pipelines_langsmith.ipynb\">Run in Colab</a></li><li>ruler trace answer ranking langsmith: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch09/ch09_ruler_trace_answer_ranking_langsmith.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch09/ch09_ruler_trace_answer_ranking_langsmith.ipynb\">Run in Colab</a></li></ul><small>From Nicolepcx/ai-agents-the-definitive-guide at a1ff481, no license file. Use follows the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch10.html#chapter_10",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341666931/preface01.html#id191",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 10",
+      "text": "3 examples in Nicolepcx/ai-agents-the-definitive-guide",
+      "html": "<ul><li>agent memory langgraph: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch10/ch10_agent_memory_langgraph.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch10/ch10_agent_memory_langgraph.ipynb\">Run in Colab</a></li><li>memory no memory: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch10/ch10_memory_no_memory.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch10/ch10_memory_no_memory.ipynb\">Run in Colab</a></li><li>memory topologies: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch10/ch10_memory_topologies.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch10/ch10_memory_topologies.ipynb\">Run in Colab</a></li></ul><small>From Nicolepcx/ai-agents-the-definitive-guide at a1ff481, no license file. Use follows the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch11.html#chapter_11",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341666931/preface01.html#id191",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 11",
+      "text": "3 examples in Nicolepcx/ai-agents-the-definitive-guide",
+      "html": "<ul><li>agent cost estimator based on topology: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch11/ch11_agent_cost_estimator_based_on_topology.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch11/ch11_agent_cost_estimator_based_on_topology.ipynb\">Run in Colab</a></li><li>memoizing swarm research engine: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch11/ch11_memoizing_swarm_research_engine.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch11/ch11_memoizing_swarm_research_engine.ipynb\">Run in Colab</a></li><li>memory footprint throughput and GPU requirements: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch11/ch11_memory_footprint_throughput_and_GPU_requirements.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch11/ch11_memory_footprint_throughput_and_GPU_requirements.ipynb\">Run in Colab</a></li></ul><small>From Nicolepcx/ai-agents-the-definitive-guide at a1ff481, no license file. Use follows the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch12.html#chapter_12",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341666931/preface01.html#id191",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 12",
+      "text": "1 example in Nicolepcx/ai-agents-the-definitive-guide",
+      "html": "<ul><li>LlamaFirewall: <a href=\"https://github.com/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch12/ch12_LlamaFirewall.ipynb\">GitHub</a> · <a href=\"https://colab.research.google.com/github/Nicolepcx/ai-agents-the-definitive-guide/blob/a1ff481c87cc3784c9c920c8e315b3341f57e563/ch12/ch12_LlamaFirewall.ipynb\">Run in Colab</a></li></ul><small>From Nicolepcx/ai-agents-the-definitive-guide at a1ff481, no license file. Use follows the book's Using Code Examples section.</small>"
+    }
+  }
+]

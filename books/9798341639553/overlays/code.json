@@ -1,0 +1,87 @@
+[
+  {
+    "anchor": "book:9798341639553/ch03.html#ch03",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341639553/preface01.html#id2",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 3",
+      "text": "19 examples in kylestratis/ai_agents_mcp_examples",
+      "html": "<ul><li>host no client: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/01_host_no_client\">GitHub</a></li><li>host w client interface: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/02_host_w_client_interface\">GitHub</a></li><li>stdio client constructor: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/03_stdio_client_constructor\">GitHub</a></li><li>connect disconnect stdio: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/04_connect_disconnect_stdio\">GitHub</a></li><li>streamable http client constructor: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/05_streamable_http_client_constructor\">GitHub</a></li><li>streamable http connect disconnect: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/06_streamable_http_connect_disconnect\">GitHub</a></li><li>mcpclient context manager: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/07_mcpclient_context_manager\">GitHub</a></li><li>instantiate stdio client: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/08_instantiate_stdio_client\">GitHub</a></li><li>wrap list tools: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/09_wrap_list_tools\">GitHub</a></li><li>implement use tool: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/10_implement_use_tool\">GitHub</a></li><li>receive progress notification: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/11_receive_progress_notification\">GitHub</a></li><li>make tool calls: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/12_make_tool_calls\">GitHub</a></li><li>wrap list resources: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/13_wrap_list_resources\">GitHub</a></li><li>get resource: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/14_get_resource\">GitHub</a></li><li>use resource: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/15_use_resource\">GitHub</a></li><li>get available prompts: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/16_get_available_prompts\">GitHub</a></li><li>load prompt: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/17_load_prompt\">GitHub</a></li><li>use prompt: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/18_use_prompt\">GitHub</a></li><li>calculator server: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/blob/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch3/calculator_server.py\">GitHub</a></li></ul><small>From kylestratis/ai_agents_mcp_examples at 719c1b7, MIT license. Use follows that license and the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch04.html#ch04",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341639553/preface01.html#id2",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 4",
+      "text": "12 examples in kylestratis/ai_agents_mcp_examples",
+      "html": "<ul><li>sampling callback: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch4/01_sampling_callback\">GitHub</a></li><li>providing roots: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch4/02_providing_roots\">GitHub</a></li><li>returning elicitations: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch4/03_returning_elicitations\">GitHub</a></li><li>authorizing oauth: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch4/04_authorizing_oauth\">GitHub</a></li><li>multiple models: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch4/05_multiple_models\">GitHub</a></li><li>registry resolution: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch4/06_registry_resolution\">GitHub</a></li><li>multiple servers: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch4/07_multiple_servers\">GitHub</a></li><li>per turn tool assembly: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch4/08_per_turn_tool_assembly\">GitHub</a></li><li>tool search: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch4/09_tool_search\">GitHub</a></li><li>recovering subscriptions: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch4/10_recovering_subscriptions\">GitHub</a></li><li>calculator server http: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/blob/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch4/calculator_server_http.py\">GitHub</a></li><li>calculator server: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/blob/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch4/calculator_server.py\">GitHub</a></li></ul><small>From kylestratis/ai_agents_mcp_examples at 719c1b7, MIT license. Use follows that license and the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch05.html#ch05",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341639553/preface01.html#id2",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 5",
+      "text": "16 examples in kylestratis/ai_agents_mcp_examples",
+      "html": "<ul><li>start low level server: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/01_start_low_level_server\">GitHub</a></li><li>low level list call tools: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/02_low_level_list_call_tools\">GitHub</a></li><li>low level structured output: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/03_low_level_structured_output\">GitHub</a></li><li>lifespan management: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/04_lifespan_management\">GitHub</a></li><li>minimal stdio server: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/05_minimal_stdio_server\">GitHub</a></li><li>structured output: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/06_structured_output\">GitHub</a></li><li>full tool: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/07_full_tool\">GitHub</a></li><li>simple prompt: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/08_simple_prompt\">GitHub</a></li><li>multiturn prompt: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/09_multiturn_prompt\">GitHub</a></li><li>tool use prompt: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/10_tool_use_prompt\">GitHub</a></li><li>resource prompt: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/11_resource_prompt\">GitHub</a></li><li>basic resource: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/12_basic_resource\">GitHub</a></li><li>resource template: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/13_resource_template\">GitHub</a></li><li>resource objects: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/14_resource_objects\">GitHub</a></li><li>handling errors: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/15_handling_errors\">GitHub</a></li><li>large resources: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch5/16_large_resources\">GitHub</a></li></ul><small>From kylestratis/ai_agents_mcp_examples at 719c1b7, MIT license. Use follows that license and the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch06.html#ch06",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341639553/preface01.html#id2",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 6",
+      "text": "12 examples in kylestratis/ai_agents_mcp_examples",
+      "html": "<ul><li>completions: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch6/01_completions\">GitHub</a></li><li>server icons: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch6/02_server_icons\">GitHub</a></li><li>context object server info: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch6/03_context_object_server_info\">GitHub</a></li><li>context object session info: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch6/04_context_object_session_info\">GitHub</a></li><li>context object logging: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch6/05_context_object_logging\">GitHub</a></li><li>progress notification: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch6/06_progress_notification\">GitHub</a></li><li>manual notifications: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch6/07_manual_notifications\">GitHub</a></li><li>low level pagination: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch6/08_low_level_pagination\">GitHub</a></li><li>elicitations server: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch6/09_elicitations_server\">GitHub</a></li><li>sampling: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch6/10_sampling\">GitHub</a></li><li>roots: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch6/11_roots\">GitHub</a></li><li>cancel request notification: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch6/12_cancel_request_notification\">GitHub</a></li></ul><small>From kylestratis/ai_agents_mcp_examples at 719c1b7, MIT license. Use follows that license and the book's Using Code Examples section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch07.html#ch07",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9798341639553/preface01.html#id2",
+        "covers": "Preface › Using Code Examples"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 7",
+      "text": "6 examples in kylestratis/ai_agents_mcp_examples",
+      "html": "<ul><li>simple evaluation: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch7/01_simple_evaluation\">GitHub</a></li><li>streamable http container client: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch7/02_streamable_http_container_client\">GitHub</a></li><li>mcp oauth resource server: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch7/03_mcp_oauth_resource_server\">GitHub</a></li><li>remote deployment prework: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch7/04_remote_deployment_prework\">GitHub</a></li><li>starlette mount: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch7/05_starlette_mount\">GitHub</a></li><li>remote deployment dockerfile: <a href=\"https://github.com/kylestratis/ai_agents_mcp_examples/tree/719c1b711fa3d84c2a75057ed41ac81cc63fcdbc/ch7/06_remote_deployment_dockerfile\">GitHub</a></li></ul><small>From kylestratis/ai_agents_mcp_examples at 719c1b7, MIT license. Use follows that license and the book's Using Code Examples section.</small>"
+    }
+  }
+]

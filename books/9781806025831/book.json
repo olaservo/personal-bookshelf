@@ -1,0 +1,865 @@
+{
+  "format": "personal-bookshelf/bundle@0",
+  "isbn": "9781806025831",
+  "origin": "community",
+  "authored_by": "Ola Hungerford (https://github.com/olaservo)",
+  "license": "CC-BY-4.0 (this bundle only; the book is not ours to license)",
+  "metadata": {
+    "title": "MCP Engineering Handbook",
+    "authors": [
+      "Peder Holdgaard Pedersen"
+    ],
+    "publisher": "Packt Publishing Ltd.",
+    "date": "2026-11-05",
+    "language": "en",
+    "rights": {
+      "copyright_year": 2026,
+      "copyright_holder": "Packt Publishing",
+      "isbn": "978-1-80602-583-1",
+      "license": "All rights reserved"
+    }
+  },
+  "source": {
+    "kind": "pdf",
+    "hash": "d0556d5eebd892e64e16281a6c30decde810f18ea1e346640c5d7390ac730cf4",
+    "date": "2026-11-05",
+    "identifier": "978-1-80602-583-1",
+    "signed": false
+  },
+  "policy": {
+    "source": "assumed",
+    "basis": "Our reading of the rights posture in skillbook-examples/ddia-v2/ATTRIBUTION.md. The publisher has not stated a policy.",
+    "permitted": [
+      "summaries in our own words",
+      "quizzes",
+      "rule tools",
+      "navigation skills",
+      "citations by locator"
+    ],
+    "not_permitted": [
+      "redistributing book text or figures"
+    ],
+    "verbatim_limit_words": 12,
+    "code": {
+      "source": "publisher",
+      "basis": "The repo's MIT license, and the book's Download the example code files section (book:9781806025831/preface#s-download-the-example-code-files).",
+      "permitted": [
+        "anything the MIT license allows, keeping its notice",
+        "answering a question by citing the book and quoting example code"
+      ],
+      "not_permitted": [
+        "removing the license notice"
+      ]
+    }
+  },
+  "chapters": [
+    {
+      "locator": "book:9781806025831/foreword#s-foreword",
+      "title": "Foreword",
+      "units": [
+        {
+          "locator": "book:9781806025831/foreword#s-foreword",
+          "title": "Foreword",
+          "hash": "3103482487cf48bccce7d57db06ed849c7724a2cc9e4866dbc135d690c62e26b"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781806025831/preface#h1_1",
+      "title": "Preface",
+      "units": [
+        {
+          "locator": "book:9781806025831/preface#h1_1",
+          "title": "Preface",
+          "hash": "5a9ac292494e1a2cd8a9d26f0315a49cefb73992dd09a806f17aebe3d0d0e146"
+        },
+        {
+          "locator": "book:9781806025831/preface#s-who-this-book-is-for",
+          "title": "Who this book is for",
+          "hash": "95b83e57068a8cff6d7b439391dca07b598d1d1cb2e3580af2640b44a0bd1d9b"
+        },
+        {
+          "locator": "book:9781806025831/preface#s-what-this-book-covers",
+          "title": "What this book covers",
+          "hash": "391abcdd1be84f6bd0b33bde29127d56aa46c4fa21e203f52631f15e2eb17c55"
+        },
+        {
+          "locator": "book:9781806025831/preface#s-to-get-the-most-out-of-this-book",
+          "title": "To get the most out of this book",
+          "hash": "7e14b695da9d2f778ee84cefe6a410f0340cd10daea2c2a695aeef3cb93caca4"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781806025831/ch01#h1_13",
+      "number": 1,
+      "title": "MCP Foundations — From Problem to Protocol",
+      "units": [
+        {
+          "locator": "book:9781806025831/ch01#h1_13",
+          "title": "MCP Foundations — From Problem to Protocol",
+          "hash": "9c4e47bba4817854af812ba5ee667b760c8c7a19d3afa5f32ae70e86dfe6e1af"
+        },
+        {
+          "locator": "book:9781806025831/ch01#h1_15",
+          "title": "Technical requirements",
+          "hash": "a5ab49d9860cc6e6bfdee0c45bf486845b4811317c0eb5a2ce7daa3da2947efb"
+        },
+        {
+          "locator": "book:9781806025831/ch01#h1_16",
+          "title": "1.1 From chatbots to agents",
+          "hash": "66cb02e640fbf960bf4c1030157d9fb7af1dae54512851a7233c9740181e3b9e"
+        },
+        {
+          "locator": "book:9781806025831/ch01#h1_17",
+          "title": "1.2 The context problem and MCP's solution",
+          "hash": "5b5cfa85391e5a98099366ea0b107314ca3ebefe81dc34758c08a962330669cf"
+        },
+        {
+          "locator": "book:9781806025831/ch01#h1_18",
+          "title": "1.3 The three pillars: Host, client, and server",
+          "hash": "83d902c7cbe2742b5a2b9f1d0b70a0c3ba06d5c5b8ef085756c4e7ea7df29265"
+        },
+        {
+          "locator": "book:9781806025831/ch01#h1_19",
+          "title": "1.4 Three actors: Model, application, and user",
+          "hash": "195ad0bfb7f290a450712d5a3707c90a422f38c7e94249460805077b2a840918"
+        },
+        {
+          "locator": "book:9781806025831/ch01#h1_20",
+          "title": "1.5 Two layers: Data and transport",
+          "hash": "59dd679b6db2df10c433e7054482eaac017ad3d91a248087d6c5b6d8ae6f3c8e"
+        },
+        {
+          "locator": "book:9781806025831/ch01#h1_21",
+          "title": "1.6 The feature lifecycle",
+          "hash": "7868cad237f5e42f0f73fd2d55067d2e69103674b1526966478d5e398fa08a6d"
+        },
+        {
+          "locator": "book:9781806025831/ch01#h1_22",
+          "title": "1.7 Your first MCP connection",
+          "hash": "8a6784ea8d740664bdbc89936b3028993c95727111d1c99aaafb383cbd0d6984"
+        },
+        {
+          "locator": "book:9781806025831/ch01#h1_23",
+          "title": "1.8 Wiring models to MCP: From protocol to implementation",
+          "hash": "f0a44b455518090ed83bc345fdfca65c8f912ed31359214fb9faa306e9c1f479"
+        },
+        {
+          "locator": "book:9781806025831/ch01#h1_24",
+          "title": "1.9 Capabilities",
+          "hash": "04ea0464ddbe102a2e7144283634a8674a960d9f8bd5f72415cd7dd05b603283"
+        },
+        {
+          "locator": "book:9781806025831/ch01#h1_25",
+          "title": "1.10 Summary",
+          "hash": "be43903c70b7dc404e98020503c6a0cd2cdb0debf896b07173dd3d84260f7a71"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781806025831/ch02#h1_26",
+      "number": 2,
+      "title": "Tools and Model-Directed Context",
+      "units": [
+        {
+          "locator": "book:9781806025831/ch02#h1_26",
+          "title": "Tools and Model-Directed Context",
+          "hash": "530c86350019762b7c06cfe5c150524b7f93bf15628dccc550e744d694841599"
+        },
+        {
+          "locator": "book:9781806025831/ch02#h1_28",
+          "title": "Technical requirements",
+          "hash": "de893e400279d9f66527a7105696fc3e5d07609ea01fdb330f6fd08e2f78b2e7"
+        },
+        {
+          "locator": "book:9781806025831/ch02#h1_29",
+          "title": "2.1 What a tool is",
+          "hash": "381dcc35abf5d0b12bcb3ef563a86599d5820bb3b90e92554c56ed129aee2bfc"
+        },
+        {
+          "locator": "book:9781806025831/ch02#h1_30",
+          "title": "2.2 The anatomy of a tool",
+          "hash": "aac43195c202b9ff14739951c887d2f09cde31f8dc53a7b8191424b4b9f87074"
+        },
+        {
+          "locator": "book:9781806025831/ch02#h1_33",
+          "title": "2.3 Mechanics: Flow, statelessness, and the sync constraint",
+          "hash": "9b9769e715b6c1db894287ab7536636549c01cd561ae7084e6e09c3045bc07db"
+        },
+        {
+          "locator": "book:9781806025831/ch02#h1_34",
+          "title": "2.4 Designing for models",
+          "hash": "bb9c890d7e5411894a773ca52cc8c814a0c1e96e0451dc9ca913f738e38cefee"
+        },
+        {
+          "locator": "book:9781806025831/ch02#h1_35",
+          "title": "2.5 Evaluating tools",
+          "hash": "00f7ecca1bd1fde68e4ad788ea7d20813dd14aa9682f974f1e34bd51aa164a53"
+        },
+        {
+          "locator": "book:9781806025831/ch02#h1_36",
+          "title": "2.6 Working with the grain",
+          "hash": "1ef8d1ae1e865abb066931f068ea79642d9f7500308dc72ff50eb89a7f9ec5df"
+        },
+        {
+          "locator": "book:9781806025831/ch02#h1_42",
+          "title": "2.7 Too many tools",
+          "hash": "7a84ece99cbbe4549f9dc44944618b9895ad3cf54b95b6bf7883df9d6f77b535"
+        },
+        {
+          "locator": "book:9781806025831/ch02#h1_45",
+          "title": "2.8 Structured output",
+          "hash": "897cfe735bf9f4969664ccd5e356bfec79b861d6829a7ca72eb78ab031d68e92"
+        },
+        {
+          "locator": "book:9781806025831/ch02#h1_47",
+          "title": "2.9 Configuration over code",
+          "hash": "823c7765b7e3a319c57e24834a74eac7f4aa935347c585f4752f70608c72d9f6"
+        },
+        {
+          "locator": "book:9781806025831/ch02#h1_48",
+          "title": "2.10 Summary",
+          "hash": "4d923bb5ae5b0697fa35a2cb1b5bcabd82f7a559a020d7266a256493bafbe876"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781806025831/ch03#h1_49",
+      "number": 3,
+      "title": "Resources and Application-Controlled Context",
+      "units": [
+        {
+          "locator": "book:9781806025831/ch03#h1_49",
+          "title": "Resources and Application-Controlled Context",
+          "hash": "df513f052e4e0c50eb5fdab3b89871962b02c948b591c314d25ce4efebde0413"
+        },
+        {
+          "locator": "book:9781806025831/ch03#h1_51",
+          "title": "Technical requirements",
+          "hash": "5a66d4490e8a77234fc635976e0d7911bfd9cdb6ecd65c8185abd700311e161d"
+        },
+        {
+          "locator": "book:9781806025831/ch03#h1_52",
+          "title": "3.1 The anatomy of a resource",
+          "hash": "9d2807a914d13e2b9ac16554d0f695844feb297238f2293d71d342c7bf2151bf"
+        },
+        {
+          "locator": "book:9781806025831/ch03#h1_55",
+          "title": "3.2 The coupling problem",
+          "hash": "2a9931bf94d450d5972145641f5f62c5da5c42ce5b7fefb6b1eac4332db1b64e"
+        },
+        {
+          "locator": "book:9781806025831/ch03#h1_56",
+          "title": "3.3 Host resource integration",
+          "hash": "7f3eaf5110957b81e83968ebf99123444788be6d1863b50ba0bcf407e2b86a38"
+        },
+        {
+          "locator": "book:9781806025831/ch03#h1_61",
+          "title": "3.4 Dynamic resources, caching, and change detection",
+          "hash": "cbdc33b17862da02fab22841b83cf9966ef3775536eedb79531d06eddfdfaf91"
+        },
+        {
+          "locator": "book:9781806025831/ch03#h1_66",
+          "title": "3.5 Resources: When to use them?",
+          "hash": "2857efab5d83e66385853ceba616b99a204b5c5e5aa01d8222945b48bbbb71f3"
+        },
+        {
+          "locator": "book:9781806025831/ch03#h1_69",
+          "title": "3.6 Metadata and implicit contracts",
+          "hash": "3244164daddca3f0f96c57a2b237e83f326d82ee325f5554cad868bf848a3b51"
+        },
+        {
+          "locator": "book:9781806025831/ch03#h1_70",
+          "title": "3.7 Summary",
+          "hash": "93144ce2d91bed37656d271b660a82d0a5133f8894bf2c75eac9af596f3b6fb2"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781806025831/ch04#h1_71",
+      "number": 4,
+      "title": "Transport and Communication",
+      "units": [
+        {
+          "locator": "book:9781806025831/ch04#h1_71",
+          "title": "Transport and Communication",
+          "hash": "df6d4f261b51ad3e611af3a0588e5ee4e5b4c8a841ef5d5172d271619f36c122"
+        },
+        {
+          "locator": "book:9781806025831/ch04#h1_73",
+          "title": "4.1 Transport mechanisms: stdio and Streamable HTTP",
+          "hash": "148ffff04c943ac6dfa0e1d0aaaac39941b66b01b929ea5b53e1d8986442d611"
+        },
+        {
+          "locator": "book:9781806025831/ch04#h1_77",
+          "title": "4.2 The stateless protocol core",
+          "hash": "ab6e601d4c63707387b632a8e026db5d999f327225a8a3bf849f3c5d2644f0d1"
+        },
+        {
+          "locator": "book:9781806025831/ch04#h1_82",
+          "title": "4.3 Server-to-client communication",
+          "hash": "7cb74649de28f4dc91f9fe1fd6cbaad5c44a65d8b546892b01e1f65c2167982b"
+        },
+        {
+          "locator": "book:9781806025831/ch04#h1_85",
+          "title": "4.4 Caching and change detection",
+          "hash": "2c21adeb17a625f08e0d4dee3524611b3aa4b8aa7b5612ba52cab2ab928e55dd"
+        },
+        {
+          "locator": "book:9781806025831/ch04#h1_86",
+          "title": "4.5 Versioning and backward compatibility",
+          "hash": "c68e9de590432e920e70abbf039cd046c9c4df58cdb70e2666f1c76886663541"
+        },
+        {
+          "locator": "book:9781806025831/ch04#h1_89",
+          "title": "4.6 Error handling",
+          "hash": "7d0e2de2d240e86d4a93cd6169f31f4b5028ddd857358b43449860015fa73504"
+        },
+        {
+          "locator": "book:9781806025831/ch04#h1_91",
+          "title": "4.7 Security at the transport layer",
+          "hash": "a6afb6d14f5f9b9f7aef4b835e78a087277f120c4ebd7f1de1d6f031c81c4c3c"
+        },
+        {
+          "locator": "book:9781806025831/ch04#h1_94",
+          "title": "4.8 Custom and future transports",
+          "hash": "17e1e9e64eedbf8ce235c4789af34c434e91c6442aa31d40de17a76b6f4e909e"
+        },
+        {
+          "locator": "book:9781806025831/ch04#h1_95",
+          "title": "4.9 Local versus remote: Architecture and lifecycle implications",
+          "hash": "cb417ed5e9f40d0a08aa9d9e85dbceb1c50c2aa9cdf98646e4d10e0b5c567ac2"
+        },
+        {
+          "locator": "book:9781806025831/ch04#h1_101",
+          "title": "4.10 Distribution strategies: From npx to Docker",
+          "hash": "72676d0b4637520cbe443e69092911c3740a904fb392131e2c3f9c2a9c5f4817"
+        },
+        {
+          "locator": "book:9781806025831/ch04#h1_105",
+          "title": "4.11 Summary",
+          "hash": "9ee5e1c7ae7fc6aed63187f6a475d194f6501d2fd797eedcabfd7dd8409700c4"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781806025831/ch05#h1_106",
+      "number": 5,
+      "title": "Building MCP Servers",
+      "units": [
+        {
+          "locator": "book:9781806025831/ch05#h1_106",
+          "title": "Building MCP Servers",
+          "hash": "4fa7697f77b57c2a7f30f690fc0bced3598d9cd73711a9a8aac10ab4d30d84a1"
+        },
+        {
+          "locator": "book:9781806025831/ch05#h1_108",
+          "title": "Technical requirements",
+          "hash": "bd2f96248cdc3e01d15bd0ea72a48ee1261b708ec248d6c9a5e4fb594f7ac6c1"
+        },
+        {
+          "locator": "book:9781806025831/ch05#h1_109",
+          "title": "5.1 Wrapping existing APIs: Three approaches",
+          "hash": "f443d60d3edbeed55098d539b05ec70051586d62af45be368e58d49ec5a523b7"
+        },
+        {
+          "locator": "book:9781806025831/ch05#h1_128",
+          "title": "5.2 Beyond API wrappers: Purpose-driven server design",
+          "hash": "fa4a4a50ac923998fee03d99dcdc10a0652659e3c5ae92d04e74e2b6d45a6fda"
+        },
+        {
+          "locator": "book:9781806025831/ch05#h1_133",
+          "title": "5.3 Interactivity: Elicitation, prompts, and completions",
+          "hash": "c437992a5ca31b4d9b648a0baf5f0307fb5f9f84cd9599bf9c76f09516b9c5fd"
+        },
+        {
+          "locator": "book:9781806025831/ch05#h1_137",
+          "title": "5.4 Custom handlers and middleware",
+          "hash": "66f28885cc8aab1132a699a9765a49fda852a797ad5abd0af6c251c8eb2f3201"
+        },
+        {
+          "locator": "book:9781806025831/ch05#h1_145",
+          "title": "5.5 Packaging and distributing with MCPB",
+          "hash": "55c83a0a55bc3b892078b035e732680cd131229cc93c3ba002776d8c2e19f420"
+        },
+        {
+          "locator": "book:9781806025831/ch05#h1_150",
+          "title": "5.6 Summary",
+          "hash": "f35c8198b58fb2b32816657a8f72ed60d5eaca5f0ccbfe85a1fd4ff4c368a5f6"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781806025831/ch06#h1_151",
+      "number": 6,
+      "title": "Implementing MCP Clients",
+      "units": [
+        {
+          "locator": "book:9781806025831/ch06#h1_151",
+          "title": "Implementing MCP Clients",
+          "hash": "358a6b4b960279c887f0f1094be27dc457945e2616f96c81ff416e041cac07d6"
+        },
+        {
+          "locator": "book:9781806025831/ch06#h1_153",
+          "title": "Technical requirements",
+          "hash": "dd40ff88e9fdfef49fa24347ee3309fe81b8a52bdea291b9ba2dec8e97d0022e"
+        },
+        {
+          "locator": "book:9781806025831/ch06#h1_154",
+          "title": "6.1 Understanding MCP client hosts",
+          "hash": "cee2c24abb6812fecdf635f401ed3563d078455c2561050197878ad3f3ebc063"
+        },
+        {
+          "locator": "book:9781806025831/ch06#h1_163",
+          "title": "6.2 Integrating with the model layer",
+          "hash": "2ffc46100fdb388ab0ea9664d616880932e0159869a11173ddae4ecab88a72c7"
+        },
+        {
+          "locator": "book:9781806025831/ch06#h1_190",
+          "title": "6.3 Connectivity and resilience",
+          "hash": "c677bbbb6924b2ef29a2c5da573499ca0fde3987ef2f5141147d8a2fc6999126"
+        },
+        {
+          "locator": "book:9781806025831/ch06#h1_203",
+          "title": "6.4 Security and safety at the client level",
+          "hash": "183de7969c2b118d76368cd98c3659b6f3f20d4b3299492789e47c140d36878d"
+        },
+        {
+          "locator": "book:9781806025831/ch06#h1_217",
+          "title": "6.5 Summary",
+          "hash": "469fb445b8ace5585570302077cd3dc336d7e54a8f6da661813dba7d6c13e6a1"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781806025831/ch07#h1_218",
+      "number": 7,
+      "title": "Extensions and MCP Apps",
+      "units": [
+        {
+          "locator": "book:9781806025831/ch07#h1_218",
+          "title": "Extensions and MCP Apps",
+          "hash": "0c545aee4a9084d8aa7b7c9b4df81c9c0125f62841a8a76eb491d1a4f5ecf716"
+        },
+        {
+          "locator": "book:9781806025831/ch07#h1_220",
+          "title": "Technical requirements",
+          "hash": "e19a03383f8127ab05faca23f174bcff2839f673e6ce975cbc01f207201f0f20"
+        },
+        {
+          "locator": "book:9781806025831/ch07#h1_221",
+          "title": "7.1 The extension framework",
+          "hash": "b1a7d025dee7fc6bb5b6fb5878cdd0f78f699247b1d6d5d1c4cb0a61a00ac3bc"
+        },
+        {
+          "locator": "book:9781806025831/ch07#h1_227",
+          "title": "7.2 The authentication extensions",
+          "hash": "1184bf5dfa4a5277ac011cb8c9c810a656cc90d430aebf92baeb4e80ed24c91a"
+        },
+        {
+          "locator": "book:9781806025831/ch07#h1_228",
+          "title": "7.3 The Tasks extension",
+          "hash": "cd14a1103cb995c48434ded0d7044b4638646b666b5c6446d2157e20638b4936"
+        },
+        {
+          "locator": "book:9781806025831/ch07#h1_236",
+          "title": "7.4 MCP Apps: The UI extension",
+          "hash": "e1c10bd3610f61ceccf13723ebd4b1a2b2a5e25dd7256a010a78876dfdbbcc56"
+        },
+        {
+          "locator": "book:9781806025831/ch07#h1_263",
+          "title": "7.5 Living with extensions",
+          "hash": "988f623f3973e69af29c6418dac45c1f226993d8f03d8f650cdef4cdc0f360a5"
+        },
+        {
+          "locator": "book:9781806025831/ch07#h1_267",
+          "title": "7.6 Living with the protocol",
+          "hash": "29ef3d91a99d42d5e844508689052df7e67e1fa477f5f27944184a7f1496b115"
+        },
+        {
+          "locator": "book:9781806025831/ch07#h1_271",
+          "title": "7.7 Summary",
+          "hash": "7a006c8f827cbe88524af922308864753fd3bd9bbc2895b92e9e55f95506d217"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781806025831/ch08#h1_272",
+      "number": 8,
+      "title": "MCP Architectures",
+      "units": [
+        {
+          "locator": "book:9781806025831/ch08#h1_272",
+          "title": "MCP Architectures",
+          "hash": "a40a743241a16ef22a2239a643c9dcc0dd84b080ab039540d89a70805517944b"
+        },
+        {
+          "locator": "book:9781806025831/ch08#h1_274",
+          "title": "8.1 What is an agent, really?",
+          "hash": "1899d7dbb67f8eb01621a94638468bac58a8078716993ec622e616d2caa676f5"
+        },
+        {
+          "locator": "book:9781806025831/ch08#h1_276",
+          "title": "8.2 MCP-driven architecture: The composable system",
+          "hash": "5f7623329d0357b34c73245f3e2cf33eb6a607134f3522332614fded42391aaa"
+        },
+        {
+          "locator": "book:9781806025831/ch08#h1_282",
+          "title": "8.3 Control, trust, and the architecture matrix",
+          "hash": "492c7bf9f5bfd61e052453a5f46cd4ff95bb8872f1d25a5d936f2c6a1f66350b"
+        },
+        {
+          "locator": "book:9781806025831/ch08#h1_289",
+          "title": "8.4 Where intelligence lives",
+          "hash": "2579a44d6f2447c021273ab010de8c33a41e1b35d9f808ba93e0715022a6b9f0"
+        },
+        {
+          "locator": "book:9781806025831/ch08#h1_290",
+          "title": "8.5 Inverting the protocol: Recursive and symmetric MCP",
+          "hash": "22e5b307285a6e2729881a9e04091a5de0e88bb461e9edd518800f4ed98af0e2"
+        },
+        {
+          "locator": "book:9781806025831/ch08#h1_306",
+          "title": "8.6 Progressive disclosure: Designing for model cognition",
+          "hash": "4e49f4c49ceb77d367637e4f76d95ac3cc8f951cc106e5cb830662632bcfed8e"
+        },
+        {
+          "locator": "book:9781806025831/ch08#h1_318",
+          "title": "8.7 Summary",
+          "hash": "4a9dce03d712407c46d86b70ead28f653739a1ffa6683085b0cb772e9294768a"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781806025831/ch09#h1_319",
+      "number": 9,
+      "title": "Authentication and Authorization",
+      "units": [
+        {
+          "locator": "book:9781806025831/ch09#h1_319",
+          "title": "Authentication and Authorization",
+          "hash": "cea169b95a20bb23b861b3ad6ed8605d6f1444afd9b65ac1b95ff4a1bb8bd604"
+        },
+        {
+          "locator": "book:9781806025831/ch09#h1_321",
+          "title": "Technical requirements",
+          "hash": "bc76cb3bd91a94e9cb50ff9c391c5edb046fe8b7c257e99a12983b7d997e8fc8"
+        },
+        {
+          "locator": "book:9781806025831/ch09#h1_322",
+          "title": "9.1 What does \"auth\" mean for MCP?",
+          "hash": "2e67b07ddb723f8b156a8dc54aca0016108ef571c21e5e937e52d458156d5784"
+        },
+        {
+          "locator": "book:9781806025831/ch09#h1_328",
+          "title": "9.2 OAuth 2.1: The standard path",
+          "hash": "d562e4062ebab60255c85b54e1678a1e9c1e5966f2f629bac41d4b218a01f34f"
+        },
+        {
+          "locator": "book:9781806025831/ch09#h1_337",
+          "title": "9.3 Client identity: From DCR to CIMD",
+          "hash": "eaab3e96c18e254db703d34e82b8a85edf3048b7c1d7765c9d7de09c36e4177f"
+        },
+        {
+          "locator": "book:9781806025831/ch09#h1_347",
+          "title": "9.4 Identity delegation",
+          "hash": "d9d25c51e922e0d9311b3409f7ce2051c6ac05107571a17a260bc93960dc1bb3"
+        },
+        {
+          "locator": "book:9781806025831/ch09#h1_353",
+          "title": "9.5 Cross-Application Authorization (XAA)",
+          "hash": "6a414aedce26a84f7d8fcd6ae12df34838c3b1e2877ce56ee9ad74fd2ce1ccb2"
+        },
+        {
+          "locator": "book:9781806025831/ch09#h1_358",
+          "title": "9.6 URL out-of-band elicitation: The escape hatch",
+          "hash": "eccd7d9a2584c440bac38ae0dfba1a035259c7b99b528bab1ca294b7910fb6cf"
+        },
+        {
+          "locator": "book:9781806025831/ch09#h1_363",
+          "title": "9.7 Enterprise integration and practical guidance",
+          "hash": "0c8d69ff4ed2c1a6da787056c280f23e2b52c0a37585f923060d31fdb5ce9585"
+        },
+        {
+          "locator": "book:9781806025831/ch09#h1_376",
+          "title": "9.8 Summary",
+          "hash": "abdf4f14ba4149b01147c364e001bd3b8d8a27d9aa67a9dd1a6c8afee3dce880"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781806025831/ch10#h1_377",
+      "number": 10,
+      "title": "Evaluation, Observability, and Operations",
+      "units": [
+        {
+          "locator": "book:9781806025831/ch10#h1_377",
+          "title": "Evaluation, Observability, and Operations",
+          "hash": "318fb4d0cb19d04f1710325781c2fda39b8267b3daa552cf809ce38423e79cdf"
+        },
+        {
+          "locator": "book:9781806025831/ch10#h1_379",
+          "title": "Technical requirements",
+          "hash": "c3935f795111c050566be8d212fbc47a1bae12b59e69e0b4d9e9c6bc53be6bb2"
+        },
+        {
+          "locator": "book:9781806025831/ch10#h1_380",
+          "title": "10.1 Evaluating MCP servers",
+          "hash": "fed4cdeb2975e6af71ef34ff9e4d80eb68b2138e604bcfb8bcd76cbc0add6e3e"
+        },
+        {
+          "locator": "book:9781806025831/ch10#h1_387",
+          "title": "10.2 Observability",
+          "hash": "308fffcdef9cf686799aaa7afbcfdef94b2cbe4cb3ff63a9ad36e62c11a45aa3"
+        },
+        {
+          "locator": "book:9781806025831/ch10#h1_396",
+          "title": "10.3 Deployment topologies and scaling",
+          "hash": "ba1d0270e37d72243dafb0c5299c89967ede0b4a42075e115ed76a91d90bd6a9"
+        },
+        {
+          "locator": "book:9781806025831/ch10#h1_402",
+          "title": "10.4 Gateways and proxies",
+          "hash": "5f295befb004b3391d0522e1caba4c75e5af123305e0d2983e60ff2d5d15a15c"
+        },
+        {
+          "locator": "book:9781806025831/ch10#h1_409",
+          "title": "10.5 Operational concerns",
+          "hash": "591744c7bf63bd8d62a484618192908579545147c6b95c6287c516a76324379f"
+        },
+        {
+          "locator": "book:9781806025831/ch10#h1_416",
+          "title": "10.6 Summary",
+          "hash": "e6da3669ff5a0a95f6c6661a58b61ddebbc0bc98658b7e7c28cd1d67c86542c7"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781806025831/ch11#h1_417",
+      "number": 11,
+      "title": "Security, Governance, and Safety",
+      "units": [
+        {
+          "locator": "book:9781806025831/ch11#h1_417",
+          "title": "Security, Governance, and Safety",
+          "hash": "8a5c2d481d855b964fe5027e65f205f3926e9f9a765bdc695a76afc2d3afe187"
+        },
+        {
+          "locator": "book:9781806025831/ch11#h1_419",
+          "title": "11.1 The MCP threat model",
+          "hash": "94a056bf21205037156b2def9533187d2cc3acf5a6073af018ec12ce737e99d1"
+        },
+        {
+          "locator": "book:9781806025831/ch11#h1_427",
+          "title": "11.2 Enforcement belongs to the host",
+          "hash": "18c7e2b5a2868417d6622e68ede739de1b8fe2a9bbe8a1cc7626a9cb8dfd309f"
+        },
+        {
+          "locator": "book:9781806025831/ch11#h1_435",
+          "title": "11.3 Registries and the supply chain",
+          "hash": "5a7eb9dd605b554a89c02bc2147778e5a1a236cdf42ef133293698ce7f157111"
+        },
+        {
+          "locator": "book:9781806025831/ch11#h1_440",
+          "title": "11.4 Safety and responsible AI",
+          "hash": "22aaf60504c69624577caf8dcdb3f2367ac9772a2358ff400222db32a6232c53"
+        },
+        {
+          "locator": "book:9781806025831/ch11#h1_446",
+          "title": "11.5 Summary",
+          "hash": "fa287bd09fd2eae8e2ce70e3a1329f2d33383b6905a42f873b15ad75d8a24429"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781806025831/ch12#h1_447",
+      "number": 12,
+      "title": "MCP in the Agentic AI Ecosystem",
+      "units": [
+        {
+          "locator": "book:9781806025831/ch12#h1_447",
+          "title": "MCP in the Agentic AI Ecosystem",
+          "hash": "b468a63dbcf4947839350763cdc1cebab2884597e765e554daa8dba3b29bb88e"
+        },
+        {
+          "locator": "book:9781806025831/ch12#h1_449",
+          "title": "Technical requirements",
+          "hash": "063fa0771b88fe6dc827cedf7a0e73acb655d8cef6a9becb265031a1b3d44f43"
+        },
+        {
+          "locator": "book:9781806025831/ch12#h1_450",
+          "title": "12.1 The agentic stack: Where MCP sits",
+          "hash": "db13db8abef3b34549b98729b64b4ed289a0be88fe118a0f5954046d9d709c1b"
+        },
+        {
+          "locator": "book:9781806025831/ch12#h1_451",
+          "title": "12.2 Harness engineering",
+          "hash": "35677114e457549b035de22140b165539fb202988ca47f5f455fc73777a44007"
+        },
+        {
+          "locator": "book:9781806025831/ch12#h1_452",
+          "title": "12.3 Agents as tools",
+          "hash": "c216f4a72fa5c509d1d27eec755b58e18634b25045e773ab58e6f9ef0e8ab7f0"
+        },
+        {
+          "locator": "book:9781806025831/ch12#h1_453",
+          "title": "12.4 Channels: When users live behind tools",
+          "hash": "f788ccabd054d8cb3b27db6145b941323d107aaee8be18d101d6017296e47ac1"
+        },
+        {
+          "locator": "book:9781806025831/ch12#h1_454",
+          "title": "12.5 Agent-to-agent protocols: A2A",
+          "hash": "a356c25502b0e9d30467a4dcd47b47710b42127450a6f31f29894d30d7585018"
+        },
+        {
+          "locator": "book:9781806025831/ch12#h1_455",
+          "title": "12.6 Skills and the context conventions",
+          "hash": "50c510b2f436e33f82fbda524e24ec813b47b1a5316ac61e31e7dca54b091365"
+        },
+        {
+          "locator": "book:9781806025831/ch12#h1_456",
+          "title": "12.7 Summary",
+          "hash": "2fe9266257ed5793f06fa0dce8b1395ccb2069eaeaaafe51cdfed41bb0a763da"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781806025831/ch13#h1_457",
+      "number": 13,
+      "title": "The Future of MCP",
+      "units": [
+        {
+          "locator": "book:9781806025831/ch13#h1_457",
+          "title": "The Future of MCP",
+          "hash": "20310cc07dd727355c2c15f901671860b350a6d107152e270b9a18e7825ad244"
+        },
+        {
+          "locator": "book:9781806025831/ch13#h1_459",
+          "title": "13.1 How MCP changes",
+          "hash": "9e6d8c2942f8f1cada25c48fc68a1c892ea8b87a5f757e5d16ce461705b2c266"
+        },
+        {
+          "locator": "book:9781806025831/ch13#h1_460",
+          "title": "13.2 What is incubating",
+          "hash": "a816f8050b206df608c885d9936c788dc9f7bb9694db03b5a85243ce890c9277"
+        },
+        {
+          "locator": "book:9781806025831/ch13#h1_463",
+          "title": "13.3 Identity and trust",
+          "hash": "bd8a7f0bf0e63f49f3aab04e6b2c57f78e3a02d893e0afb11430da4203c7cc61"
+        },
+        {
+          "locator": "book:9781806025831/ch13#h1_468",
+          "title": "13.4 The generation question",
+          "hash": "53b27c601b7a2c4be055828b8bba11735fc71219d9489c757adfe04ca3b2dece"
+        },
+        {
+          "locator": "book:9781806025831/ch13#h1_469",
+          "title": "13.5 The neighborhood",
+          "hash": "1661b4b85f72483384c0d5ace7e89bf50fb40eb3118cddf784d64fda77f91408"
+        },
+        {
+          "locator": "book:9781806025831/ch13#h1_470",
+          "title": "13.6 MCP will be declared dead again",
+          "hash": "9c0bc8bc8da4da7217d3c465e38935129e37524af07aac70cc483b96c2c0b11e"
+        },
+        {
+          "locator": "book:9781806025831/ch13#h1_471",
+          "title": "13.7 Go build something",
+          "hash": "1f995857183d6f7b9125ad17f6c768245245a4fbeff2e9570cd6fcab89d80ed4"
+        },
+        {
+          "locator": "book:9781806025831/ch13#h1_472",
+          "title": "13.8 Summary",
+          "hash": "998b8d1934814a47521d7d20f971687b83558262e9a7080ba952b034f27ca913"
+        }
+      ]
+    }
+  ],
+  "derivation": [
+    {
+      "step": "code",
+      "at": "2026-11-27T03:22:49.843Z",
+      "by": {
+        "tool": "personal-bookshelf/derive",
+        "version": "0.1.0"
+      },
+      "inputs": [
+        {
+          "source": "git:https://github.com/PacktPublishing/The-MCP-Engineer-Handbook@69a5f178a98b23399ee8b0e3d3df963c7eb1ae80"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "code.json",
+          "sha256": "e4a14aa3acb7b380815e88eafcc903bbb796646a9f75242b6ec463502673afa6"
+        },
+        {
+          "file": "overlays/code.json",
+          "sha256": "5cfc4f9f6ee71c0e70f4c255f9cdc434cb794eeb18514b877eadd54b224eed8e"
+        }
+      ]
+    },
+    {
+      "step": "author",
+      "at": "2026-11-27T03:39:25.312Z",
+      "by": "Claude Opus 5.5 for Ola Hungerford",
+      "inputs": [
+        {
+          "source": "sha256:d0556d5eebd892e64e16281a6c30decde810f18ea1e346640c5d7390ac730cf4"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "extensions/auth-strategy.ts",
+          "sha256": "ccca3505690ade063afa39ea49d628309e527043da4893ff380aa76433a43403"
+        },
+        {
+          "file": "extensions/freshness-pick.ts",
+          "sha256": "f9e708e2390ebacbf391581a680e0c03da599210d75267f6e686d0409935d243"
+        },
+        {
+          "file": "extensions/wrap-approach.ts",
+          "sha256": "3464c3c542cef7791ccafa9224d49e98e48000d29991d759257316f65a20fb5d"
+        },
+        {
+          "file": "index.md",
+          "sha256": "5ffb46b99931f81922b6762f7bf2dc1cf8ae6965cc198a4178c6d32372da93d7"
+        },
+        {
+          "file": "overlays/interactives.json",
+          "sha256": "b3af8eedd614c394d2bfcc3c64aecabce1863994987dfb5328604a12083c84e9"
+        },
+        {
+          "file": "overlays/quizzes.json",
+          "sha256": "b409fc510a2f4916e1693da64edaa79f8841176e9cb5cdd1a941ef6b76ef6c6b"
+        },
+        {
+          "file": "skills/mcp-engineering-handbook/SKILL.md",
+          "sha256": "30479d489eded71e954439bf7a1c0f68227df0a3ea01db57f9147075d9fc2b87"
+        }
+      ],
+      "note": "Book and chapter summaries, 39 quizzes (three per chapter, from the whole chapter), tool and widget overlays, the freshness_pick, wrap_approach and auth_strategy extensions, and the navigation skill, written by Claude (claude-opus-5-5) from the reader's copy. No summarize model call; summaries are recorded as by claude in index.md."
+    },
+    {
+      "step": "ingest",
+      "at": "2026-11-27T12:57:07.465Z",
+      "by": {
+        "tool": "personal-bookshelf/derive",
+        "version": "0.1.0"
+      },
+      "inputs": [
+        {
+          "source": "sha256:d0556d5eebd892e64e16281a6c30decde810f18ea1e346640c5d7390ac730cf4"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "book.json#chapters",
+          "sha256": "faf93a6cf7d1600cb46c64fa32c507cfad705ed11593a3872e1dba4df19710dd"
+        }
+      ]
+    }
+  ]
+}

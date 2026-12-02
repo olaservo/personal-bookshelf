@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+*.log
+memory/
+books/*.epub
+books/*.pdf
+trust.json
+sign/.venv/
+cache/

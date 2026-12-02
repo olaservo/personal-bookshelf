@@ -1,0 +1,4 @@
+# Bundle files are hashed in their derivation record, so their bytes must not change on checkout.
+books/** text eol=lf
+# bundle.c2pa is a binary C2PA manifest store.
+books/**/*.c2pa binary

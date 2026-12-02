@@ -1,0 +1,938 @@
+[
+  {
+    "anchor": "book:9798341666931/ch01.html#id195",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch01.html#id195",
+        "covers": "ch. 1 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What turns an LLM from a static predictor into an agent, in the book's framing?",
+      "options": [
+        "A larger context window",
+        "State, control flow and tool use around the model",
+        "Fine-tuning on agent transcripts",
+        "A higher sampling temperature"
+      ],
+      "answer": 1,
+      "explanation": "The chapter builds agents by wrapping the model in a loop with state, routing and tools, so it can act and react to feedback.",
+      "cite": {
+        "chapter": 1,
+        "section": "From LLMs to Agents: The Foundational Blueprint",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch01.html#id195",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch01.html#id195",
+        "covers": "ch. 1 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What do hierarchical state machines add over flat finite state machines?",
+      "options": [
+        "Faster token generation",
+        "Removing the need for tools",
+        "Unbounded autonomy",
+        "Less duplication and policies kept in one place"
+      ],
+      "answer": 3,
+      "explanation": "Nesting states lets shared behaviour live in a parent state instead of being copied into every step.",
+      "cite": {
+        "chapter": 1,
+        "section": "From LLMs to Agents: The Foundational Blueprint",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch01.html#id195",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch01.html#id195",
+        "covers": "ch. 1 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How does the chapter describe the autonomy of today's agents?",
+      "options": [
+        "Fully open-ended once deployed",
+        "Purely reactive, with no planning at all",
+        "They redesign their own architecture as they run",
+        "Orchestrated: they choose among predefined paths inside bounded workflows"
+      ],
+      "answer": 3,
+      "explanation": "Agents pick routes, call tools and reflect, but within workflows someone designed. The book treats those limits as what makes them safe to ship.",
+      "cite": {
+        "chapter": 1,
+        "section": "From LLMs to Agents: The Foundational Blueprint",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch02.html#id196",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch02.html#id196",
+        "covers": "ch. 2 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Besides the model itself, where does the chapter say much of an agent's intelligence comes from?",
+      "options": [
+        "The vector database",
+        "Its training data size",
+        "Its architecture: how reasoning, action and oversight are structured",
+        "The user interface"
+      ],
+      "answer": 2,
+      "explanation": "The chapter argues that patterns such as reasoning loops, guardrails and multi-agent orchestration shape capability as much as the LLM does.",
+      "cite": {
+        "chapter": 2,
+        "section": "Architectures and Patterns: Planning, Reactivity, and Multi-Agent Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch02.html#id196",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch02.html#id196",
+        "covers": "ch. 2 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Interrupts, approval gates and review steps are examples of what?",
+      "options": [
+        "Tree search",
+        "Human-in-the-loop guardrails",
+        "Swarm handoffs",
+        "KV caching"
+      ],
+      "answer": 1,
+      "explanation": "They put a person at decision points where mistakes are costly, trading some autonomy for trust.",
+      "cite": {
+        "chapter": 2,
+        "section": "Architectures and Patterns: Planning, Reactivity, and Multi-Agent Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch02.html#id196",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch02.html#id196",
+        "covers": "ch. 2 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which multi-agent setup lets peers hand work to each other without a central coordinator?",
+      "options": [
+        "Hierarchical",
+        "Swarm",
+        "Single ReAct agent",
+        "Supervisor"
+      ],
+      "answer": 1,
+      "explanation": "Supervisor and hierarchical designs route work through a manager. A swarm passes control directly between peers.",
+      "cite": {
+        "chapter": 2,
+        "section": "Architectures and Patterns: Planning, Reactivity, and Multi-Agent Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch03.html#id197",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch03.html#id197",
+        "covers": "ch. 3 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What role does the KL term play when training agents with GRPO or GSPO?",
+      "options": [
+        "It replaces the reward model",
+        "It speeds up inference",
+        "It rewards longer answers",
+        "It keeps the updated policy from drifting too far, for stability"
+      ],
+      "answer": 3,
+      "explanation": "The chapter calls KL the safety rope: it limits how far each update moves the policy from the reference.",
+      "cite": {
+        "chapter": 3,
+        "section": "Advanced Planning, Reasoning, and Scalable Execution in Agents",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch03.html#id197",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch03.html#id197",
+        "covers": "ch. 3 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does test-time compute let a smaller model do?",
+      "options": [
+        "Use a larger vocabulary",
+        "Skip tool calls",
+        "Improve by spending more inference on exploring and refining candidate solutions",
+        "Train itself without rewards"
+      ],
+      "answer": 2,
+      "explanation": "More thinking at inference, organized by search such as MCTS, can close part of the gap with bigger models.",
+      "cite": {
+        "chapter": 3,
+        "section": "Advanced Planning, Reasoning, and Scalable Execution in Agents",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch03.html#id197",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch03.html#id197",
+        "covers": "ch. 3 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How does AB-MCTS decide between exploring wider and refining deeper?",
+      "options": [
+        "A fixed ratio set by the user",
+        "Bayesian updates: explore when uncertain, refine when confident",
+        "It always goes depth-first",
+        "Random choice at each node"
+      ],
+      "answer": 1,
+      "explanation": "Adaptive branching uses Bayesian estimates to choose breadth or depth per step.",
+      "cite": {
+        "chapter": 3,
+        "section": "Advanced Planning, Reasoning, and Scalable Execution in Agents",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch04.html#id198",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch04.html#id198",
+        "covers": "ch. 4 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "In the chapter's team analogy, which models play the analysts that check relevance?",
+      "options": [
+        "Encoder-only models",
+        "Mixture-of-experts models",
+        "Diffusion models",
+        "Decoder-only models"
+      ],
+      "answer": 0,
+      "explanation": "Decoders generate and plan, encoders analyse and verify, MoE models add specialist capacity, and reasoning models deliberate.",
+      "cite": {
+        "chapter": 4,
+        "section": "Models Behind the Agents: Capabilities and Optimization",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch04.html#id198",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch04.html#id198",
+        "covers": "ch. 4 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What is the trade-off of KV caching?",
+      "options": [
+        "Less memory but slower generation",
+        "Better reasoning but no streaming",
+        "Lower accuracy for higher speed",
+        "Higher throughput at the cost of more memory"
+      ],
+      "answer": 3,
+      "explanation": "Reusing stored keys and values avoids recomputation during generation, but the cache takes memory.",
+      "cite": {
+        "chapter": 4,
+        "section": "Models Behind the Agents: Capabilities and Optimization",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch04.html#id198",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch04.html#id198",
+        "covers": "ch. 4 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What path does the chapter suggest for open versus closed models?",
+      "options": [
+        "Pick one and never switch",
+        "Self-host from day one",
+        "Never use managed APIs",
+        "Start on managed APIs, then move to self-hosted open models as the team matures"
+      ],
+      "answer": 3,
+      "explanation": "A hybrid path lets you iterate quickly first and gain cost and data-sovereignty control later.",
+      "cite": {
+        "chapter": 4,
+        "section": "Models Behind the Agents: Capabilities and Optimization",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch05.html#id199",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch05.html#id199",
+        "covers": "ch. 5 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "According to the chapter, what usually breaks first in production agent systems?",
+      "options": [
+        "The model's intelligence",
+        "Everything around the model: contracts, schemas, tool calls and handoffs",
+        "The GPU",
+        "The tokenizer"
+      ],
+      "answer": 1,
+      "explanation": "Weak boundaries between agents, tools and systems amplify failures once agents are chained.",
+      "cite": {
+        "chapter": 5,
+        "section": "From Prototypes to Production: Contracts, Tools, and Reliable Execution",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch05.html#id199",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch05.html#id199",
+        "covers": "ch. 5 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Where do schema violations found at generation time belong in the retry design?",
+      "options": [
+        "In a fast, bounded inner loop at generation",
+        "Nowhere: they should not be retried",
+        "In a manual review queue",
+        "In the outer loop with infrastructure failures"
+      ],
+      "answer": 0,
+      "explanation": "The chapter separates retries by failure mode: schema errors retry quickly in the inner loop, while timeouts and side effects stay with the outer loop.",
+      "cite": {
+        "chapter": 5,
+        "section": "From Prototypes to Production: Contracts, Tools, and Reliable Execution",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch05.html#id199",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch05.html#id199",
+        "covers": "ch. 5 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does checkpointing buy you in a multi-step pipeline?",
+      "options": [
+        "Automatic schema generation",
+        "Lower model temperature",
+        "Smaller prompts",
+        "Resuming from the last stable node instead of paying for upstream reasoning again"
+      ],
+      "answer": 3,
+      "explanation": "A crash or failure resumes from saved state, so expensive earlier steps are not rerun.",
+      "cite": {
+        "chapter": 5,
+        "section": "From Prototypes to Production: Contracts, Tools, and Reliable Execution",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch06.html#id200",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch06.html#id200",
+        "covers": "ch. 6 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does path validation do for an agent's filesystem access?",
+      "options": [
+        "Caches file contents",
+        "Encrypts every file",
+        "Turns implicit access into an explicit, checked contract",
+        "Gives the agent root access"
+      ],
+      "answer": 2,
+      "explanation": "Only paths that pass validation can be touched, so access is a stated boundary.",
+      "cite": {
+        "chapter": 6,
+        "section": "Secure Execution and Tool Governance",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch06.html#id200",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch06.html#id200",
+        "covers": "ch. 6 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Why does programmatic tool calling raise the risk level?",
+      "options": [
+        "It needs more tokens",
+        "Prompt injection can turn into code execution if the runtime is not constrained",
+        "It disables logging",
+        "It only works with closed models"
+      ],
+      "answer": 1,
+      "explanation": "When the agent writes code to drive tools, injected instructions can become running code.",
+      "cite": {
+        "chapter": 6,
+        "section": "Secure Execution and Tool Governance",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch06.html#id200",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch06.html#id200",
+        "covers": "ch. 6 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How does a capability-scoped interpreter contain that risk?",
+      "options": [
+        "It denies host access by default and exposes only the governed functions you provide",
+        "It asks the user before every line",
+        "It strips comments from the code",
+        "It runs code on the host with full access"
+      ],
+      "answer": 0,
+      "explanation": "Code can reach only the explicit capabilities it was handed.",
+      "cite": {
+        "chapter": 6,
+        "section": "Secure Execution and Tool Governance",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch07.html#id202",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch07.html#id202",
+        "covers": "ch. 7 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How does the chapter recast the MVP phase?",
+      "options": [
+        "As the final architecture",
+        "As a marketing exercise",
+        "As a throwaway demo",
+        "As a diagnostic lab for testing, observing and refining how the agent behaves"
+      ],
+      "answer": 3,
+      "explanation": "The MVP is a harness for learning real behaviour through a test, observe, refine loop.",
+      "cite": {
+        "chapter": 7,
+        "section": "Deploying Agents in Real Products",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch07.html#id202",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch07.html#id202",
+        "covers": "ch. 7 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What do circuit breakers enforce in a hardened agent?",
+      "options": [
+        "Prompt templates",
+        "Output formatting",
+        "Execution limits",
+        "User authentication"
+      ],
+      "answer": 2,
+      "explanation": "They stop runaway loops and calls once limits are hit.",
+      "cite": {
+        "chapter": 7,
+        "section": "Deploying Agents in Real Products",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch07.html#id202",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch07.html#id202",
+        "covers": "ch. 7 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What design stance sums up the chapter's hardening steps?",
+      "options": [
+        "Hope the model behaves",
+        "Design for failure, contain it early and recover explicitly",
+        "Add more prompts until it works",
+        "Avoid fallbacks to keep things simple"
+      ],
+      "answer": 1,
+      "explanation": "Pruning, breakers, checkpoints, validation and fallback tiers all assume failure and plan for it.",
+      "cite": {
+        "chapter": 7,
+        "section": "Deploying Agents in Real Products",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch08.html#id203",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch08.html#id203",
+        "covers": "ch. 8 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Why are public benchmarks not enough on their own?",
+      "options": [
+        "They cannot show how a model behaves inside your architecture with your tools, prompts and users",
+        "They only cover vision",
+        "They require fine-tuning",
+        "They are too slow"
+      ],
+      "answer": 0,
+      "explanation": "Benchmarks help shortlist models, but reliability depends on the system the model runs in.",
+      "cite": {
+        "chapter": 8,
+        "section": "Foundational Evaluation and Operational Observation of Agentic Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch08.html#id203",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch08.html#id203",
+        "covers": "ch. 8 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What separates early threat testing from behavioural stress testing?",
+      "options": [
+        "Threat testing only runs after deployment",
+        "There is no difference",
+        "Threat testing looks for architectural weaknesses such as tool misuse or adversarial manipulation",
+        "Threat testing measures latency"
+      ],
+      "answer": 2,
+      "explanation": "Stress testing watches reactions to realistic and edge-case scenarios. Threat testing probes the design for exploitable weaknesses.",
+      "cite": {
+        "chapter": 8,
+        "section": "Foundational Evaluation and Operational Observation of Agentic Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch08.html#id203",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch08.html#id203",
+        "covers": "ch. 8 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What closes the improvement loop after deployment?",
+      "options": [
+        "Turning off logging",
+        "Freezing the prompts",
+        "Production traces and observability feeding new evaluation scenarios",
+        "Switching to a larger model"
+      ],
+      "answer": 2,
+      "explanation": "Edge cases and signals seen in production become future test cases.",
+      "cite": {
+        "chapter": 8,
+        "section": "Foundational Evaluation and Operational Observation of Agentic Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch09.html#id204",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch09.html#id204",
+        "covers": "ch. 9 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Where does the chapter source realistic benchmark cases?",
+      "options": [
+        "Synthetic random prompts",
+        "Production traces",
+        "Public leaderboards only",
+        "Model cards"
+      ],
+      "answer": 1,
+      "explanation": "Turning real traces into cases makes benchmarks reflect actual system behaviour.",
+      "cite": {
+        "chapter": 9,
+        "section": "Customized and Advanced Evaluation of Agentic Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch09.html#id204",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch09.html#id204",
+        "covers": "ch. 9 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "For a coding agent, what defines correctness in a repository-based benchmark?",
+      "options": [
+        "Passing tests",
+        "Code length",
+        "Number of commits",
+        "A judge model's opinion"
+      ],
+      "answer": 0,
+      "explanation": "The repo becomes an executable benchmark, so passing tests replaces subjective judgment.",
+      "cite": {
+        "chapter": 9,
+        "section": "Customized and Advanced Evaluation of Agentic Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch09.html#id204",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch09.html#id204",
+        "covers": "ch. 9 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does trajectory-based evaluation show that pass/fail scoring hides?",
+      "options": [
+        "The prompt's token count",
+        "Which GPU was used",
+        "The model's parameter count",
+        "How the agent reached its result"
+      ],
+      "answer": 3,
+      "explanation": "Many multimodal and long-horizon failures are procedural, so the path matters, not only the outcome.",
+      "cite": {
+        "chapter": 9,
+        "section": "Customized and Advanced Evaluation of Agentic Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch10.html#id205",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch10.html#id205",
+        "covers": "ch. 10 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which memory type records what happened in past interactions?",
+      "options": [
+        "Working",
+        "Semantic",
+        "Episodic",
+        "Procedural"
+      ],
+      "answer": 2,
+      "explanation": "Semantic holds what is known, episodic what happened, and procedural how the system should behave.",
+      "cite": {
+        "chapter": 10,
+        "section": "Agent Memory: How Persistence Turns Agents into Evolving Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch10.html#id205",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch10.html#id205",
+        "covers": "ch. 10 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does time travel through a checkpointer help with?",
+      "options": [
+        "Cutting token cost",
+        "Debugging, by replaying and inspecting earlier states in a thread",
+        "Sharing memory across users",
+        "Encrypting memory"
+      ],
+      "answer": 1,
+      "explanation": "Replaying from saved checkpoints lets you see where a run went wrong.",
+      "cite": {
+        "chapter": 10,
+        "section": "Agent Memory: How Persistence Turns Agents into Evolving Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch10.html#id205",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch10.html#id205",
+        "covers": "ch. 10 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Without memory hygiene such as summarization, validation and contradiction control, what happens?",
+      "options": [
+        "Memory becomes noisy, stale and harmful",
+        "The agent gets faster",
+        "Memory is deleted automatically",
+        "Nothing changes"
+      ],
+      "answer": 0,
+      "explanation": "Stored information needs upkeep or it starts to mislead the agent.",
+      "cite": {
+        "chapter": 10,
+        "section": "Agent Memory: How Persistence Turns Agents into Evolving Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch11.html#id206",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch11.html#id206",
+        "covers": "ch. 11 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Why do single-call cost estimates fail for agents?",
+      "options": [
+        "Tokens are free on self-hosted models",
+        "Agents never retry",
+        "APIs charge per session",
+        "Steps, retries, reflection and growing context multiply spend"
+      ],
+      "answer": 3,
+      "explanation": "Real workflows make many calls, so per-call prices understate production cost.",
+      "cite": {
+        "chapter": 11,
+        "section": "From Compute to Cost: Designing Efficient Agentic Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch11.html#id206",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch11.html#id206",
+        "covers": "ch. 11 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How can a more expensive GPU lower total cost?",
+      "options": [
+        "By avoiding KV caches",
+        "It cannot",
+        "Through better utilization, higher throughput and more efficient attention",
+        "By using fewer tokens per answer"
+      ],
+      "answer": 2,
+      "explanation": "Total cost depends on throughput per dollar, not the hourly price alone.",
+      "cite": {
+        "chapter": 11,
+        "section": "From Compute to Cost: Designing Efficient Agentic Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch11.html#id206",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch11.html#id206",
+        "covers": "ch. 11 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does memoizing planner calls do?",
+      "options": [
+        "Forces replanning every time",
+        "Retrieves earlier solved states instead of reasoning again, lowering cost and latency",
+        "Increases randomness",
+        "Removes the need for tools"
+      ],
+      "answer": 1,
+      "explanation": "Skipping redundant reasoning flattens the cost curve and makes behaviour more consistent.",
+      "cite": {
+        "chapter": 11,
+        "section": "From Compute to Cost: Designing Efficient Agentic Systems",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch12.html#id208",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch12.html#id208",
+        "covers": "ch. 12 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How does the chapter frame prompt injection, tool misuse, exfiltration and memory poisoning?",
+      "options": [
+        "As propagation paths that move across layers",
+        "As purely model-level problems",
+        "As solved by input filtering",
+        "As isolated bugs"
+      ],
+      "answer": 0,
+      "explanation": "Failures travel through the model, orchestration, tool and memory layers before they cause visible harm.",
+      "cite": {
+        "chapter": 12,
+        "section": "Threat Modeling for AI Agents",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch12.html#id208",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch12.html#id208",
+        "covers": "ch. 12 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does red teaming add to a threat model?",
+      "options": [
+        "A replacement for guardrails",
+        "Faster inference",
+        "Nothing beyond documentation",
+        "Checking under realistic conditions whether the threat model's assumptions hold"
+      ],
+      "answer": 3,
+      "explanation": "Testing multi-step runs, tools, external data and memory turns security into a feedback loop.",
+      "cite": {
+        "chapter": 12,
+        "section": "Threat Modeling for AI Agents",
+        "heading": "Conclusion"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341666931/ch12.html#id208",
+    "sources": [
+      {
+        "locator": "book:9798341666931/ch12.html#id208",
+        "covers": "ch. 12 › Conclusion"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does a runtime guardrail such as LlamaFirewall scan?",
+      "options": [
+        "GPU utilization",
+        "Only model weights",
+        "User input, tool-returned content and trust-sensitive developer requests",
+        "Only network packets"
+      ],
+      "answer": 2,
+      "explanation": "It is a last layer that inspects inputs before they shape downstream behaviour.",
+      "cite": {
+        "chapter": 12,
+        "section": "Threat Modeling for AI Agents",
+        "heading": "Conclusion"
+      }
+    }
+  }
+]

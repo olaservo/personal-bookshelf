@@ -1,0 +1,587 @@
+{
+  "repo": "kylestratis/ai_agents_mcp_examples",
+  "commit": "719c1b711fa3d84c2a75057ed41ac81cc63fcdbc",
+  "license": "MIT",
+  "permission": {
+    "locator": "book:9798341639553/preface01.html#id2",
+    "covers": "Preface › Using Code Examples"
+  },
+  "files": [
+    {
+      "chapter": 3,
+      "path": "ch3/01_host_no_client/agent.py",
+      "blob_sha": "3b9586036fca4a77b778e7ba48d5850596535c17",
+      "size": 815
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/02_host_w_client_interface/agent.py",
+      "blob_sha": "3b9586036fca4a77b778e7ba48d5850596535c17",
+      "size": 815
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/02_host_w_client_interface/client.py",
+      "blob_sha": "f0d652e870529d8f7a3fa0ffce8a95ba68e5f76f",
+      "size": 708
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/03_stdio_client_constructor/agent.py",
+      "blob_sha": "3b9586036fca4a77b778e7ba48d5850596535c17",
+      "size": 815
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/03_stdio_client_constructor/client.py",
+      "blob_sha": "62ec7434921a973342eda257407dc5bb87f788ed",
+      "size": 1169
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/04_connect_disconnect_stdio/agent.py",
+      "blob_sha": "3b9586036fca4a77b778e7ba48d5850596535c17",
+      "size": 815
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/04_connect_disconnect_stdio/client.py",
+      "blob_sha": "d3fa768077a50cdcfa658582d14bef50dd9a6605",
+      "size": 1820
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/05_streamable_http_client_constructor/agent.py",
+      "blob_sha": "3b9586036fca4a77b778e7ba48d5850596535c17",
+      "size": 815
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/05_streamable_http_client_constructor/client.py",
+      "blob_sha": "774c37459ca4e476e8a10c7d416f3d2cb8ad1910",
+      "size": 979
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/06_streamable_http_connect_disconnect/agent.py",
+      "blob_sha": "3b9586036fca4a77b778e7ba48d5850596535c17",
+      "size": 815
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/06_streamable_http_connect_disconnect/client.py",
+      "blob_sha": "698faba1906319ee00b41de0755fa3819f75573d",
+      "size": 2013
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/07_mcpclient_context_manager/agent.py",
+      "blob_sha": "3b9586036fca4a77b778e7ba48d5850596535c17",
+      "size": 815
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/07_mcpclient_context_manager/client.py",
+      "blob_sha": "5d7bf33f96f4cc76446a66ded7539d4f5aa61eaf",
+      "size": 2209
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/08_instantiate_stdio_client/agent.py",
+      "blob_sha": "b40e8e5394995312cccd1abfd20d4d4ee56158bc",
+      "size": 1202
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/08_instantiate_stdio_client/client.py",
+      "blob_sha": "9cfc28fd5ab91a7094f153663c87b8c0066754da",
+      "size": 2016
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/09_wrap_list_tools/agent.py",
+      "blob_sha": "bd1dfffeef9f3c605327aa2799be762a8f99b207",
+      "size": 1376
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/09_wrap_list_tools/client.py",
+      "blob_sha": "b65df0bb0ca6155daff20e28e907f7c739a04085",
+      "size": 2504
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/10_implement_use_tool/agent.py",
+      "blob_sha": "bd1dfffeef9f3c605327aa2799be762a8f99b207",
+      "size": 1376
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/10_implement_use_tool/client.py",
+      "blob_sha": "bd413bd3aaff2c89853327f0468129f1bf7677fe",
+      "size": 3451
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/11_receive_progress_notification/agent.py",
+      "blob_sha": "73f8f1112985b272f8f4efe8d92dd43ae2063a56",
+      "size": 1638
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/11_receive_progress_notification/client.py",
+      "blob_sha": "f84374d3473e9ca117c51b4d16ecda387c236e0d",
+      "size": 3591
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/12_make_tool_calls/agent.py",
+      "blob_sha": "6f805167f2f9a6b315f4306660126a7ccec0b898",
+      "size": 3664
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/12_make_tool_calls/client.py",
+      "blob_sha": "f84374d3473e9ca117c51b4d16ecda387c236e0d",
+      "size": 3591
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/13_wrap_list_resources/agent.py",
+      "blob_sha": "6f805167f2f9a6b315f4306660126a7ccec0b898",
+      "size": 3664
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/13_wrap_list_resources/client.py",
+      "blob_sha": "51dc9c98a1355d646c6a6456318d64f3deac47ab",
+      "size": 4441
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/14_get_resource/agent.py",
+      "blob_sha": "6f805167f2f9a6b315f4306660126a7ccec0b898",
+      "size": 3664
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/14_get_resource/client.py",
+      "blob_sha": "43913e95036459002a474bb6871d6f920465c935",
+      "size": 4930
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/15_use_resource/agent.py",
+      "blob_sha": "531b67f15c440bdd676dc7a773fcb2d4ce99919d",
+      "size": 9131
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/15_use_resource/client.py",
+      "blob_sha": "43913e95036459002a474bb6871d6f920465c935",
+      "size": 4930
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/16_get_available_prompts/agent.py",
+      "blob_sha": "531b67f15c440bdd676dc7a773fcb2d4ce99919d",
+      "size": 9131
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/16_get_available_prompts/client.py",
+      "blob_sha": "d71e62166df3aea6c49dbe95bba6e9a230f208d7",
+      "size": 5292
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/17_load_prompt/agent.py",
+      "blob_sha": "531b67f15c440bdd676dc7a773fcb2d4ce99919d",
+      "size": 9131
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/17_load_prompt/client.py",
+      "blob_sha": "ab3c89524e09f418a55f40fd982a30e7f0f46932",
+      "size": 5948
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/18_use_prompt/agent.py",
+      "blob_sha": "ba6a19de751effffa8816ec0ecab65490742a3b2",
+      "size": 12090
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/18_use_prompt/client.py",
+      "blob_sha": "ab3c89524e09f418a55f40fd982a30e7f0f46932",
+      "size": 5948
+    },
+    {
+      "chapter": 3,
+      "path": "ch3/calculator_server.py",
+      "blob_sha": "c7cb3bbe5c0965abe02982448014cc6a917a3d14",
+      "size": 9140
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/01_sampling_callback/agent.py",
+      "blob_sha": "33faad38e98770789cb5eccb6d7f243092f59830",
+      "size": 12127
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/01_sampling_callback/client.py",
+      "blob_sha": "e19b252df210d99aef749f552162392175bd22b8",
+      "size": 7979
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/02_providing_roots/agent.py",
+      "blob_sha": "950d8f4d9694356a23dae3f907a6379b17692f03",
+      "size": 12222
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/02_providing_roots/client.py",
+      "blob_sha": "6178c56916828d139e477b2ac007f7d93d759c4a",
+      "size": 8861
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/03_returning_elicitations/agent.py",
+      "blob_sha": "950d8f4d9694356a23dae3f907a6379b17692f03",
+      "size": 12222
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/03_returning_elicitations/client.py",
+      "blob_sha": "8c3d9e770c538131ac3ee804d4b6bcfd2069592d",
+      "size": 15532
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/04_authorizing_oauth/agent.py",
+      "blob_sha": "d4889f59d5080b7c78ed18a7ae176a2b6bce61cb",
+      "size": 14922
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/04_authorizing_oauth/client.py",
+      "blob_sha": "938866c072f28e745ed1eb824facf37eedc0ff10",
+      "size": 16258
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/05_multiple_models/agent.py",
+      "blob_sha": "a86fc71bd06d5d1a7326a2f364092390d80a58e8",
+      "size": 12455
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/05_multiple_models/client.py",
+      "blob_sha": "04aa0811b76c1b961ded6302df43520e2501e275",
+      "size": 15572
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/05_multiple_models/internal_tool.py",
+      "blob_sha": "75f6043795bd30a980cecf85279c1851e1fb174b",
+      "size": 735
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/06_registry_resolution/agent.py",
+      "blob_sha": "982a182a4fe94bcc2ff59dae61d9b127956c9dbe",
+      "size": 3405
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/06_registry_resolution/client.py",
+      "blob_sha": "8c3d9e770c538131ac3ee804d4b6bcfd2069592d",
+      "size": 15532
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/07_multiple_servers/agent.py",
+      "blob_sha": "73ea92acd0f645afcc0012df34efcd6d1d9fff75",
+      "size": 13686
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/07_multiple_servers/client.py",
+      "blob_sha": "26919d08a0e86b5ba147a5771fd171c0a38821fc",
+      "size": 14720
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/07_multiple_servers/internal_tool.py",
+      "blob_sha": "507f0695d0e73a4318d850cea9fb1b2c1cf91468",
+      "size": 710
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/08_per_turn_tool_assembly/agent.py",
+      "blob_sha": "31e9dba0443a67dc9604b1b7b5ac289f3d10f756",
+      "size": 12374
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/08_per_turn_tool_assembly/client.py",
+      "blob_sha": "28648f89a9e4065ef885130e86c5c30787507423",
+      "size": 15629
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/09_tool_search/agent.py",
+      "blob_sha": "8279547103f24299e830d038bda16e4f54ed28a5",
+      "size": 14731
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/09_tool_search/client.py",
+      "blob_sha": "28648f89a9e4065ef885130e86c5c30787507423",
+      "size": 15629
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/10_recovering_subscriptions/agent.py",
+      "blob_sha": "07b0df50afe5ec0f58b0fa1dec0e631daff28887",
+      "size": 12656
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/10_recovering_subscriptions/client.py",
+      "blob_sha": "16a7501f731c2d1bf935874a3d01cc5a7733671d",
+      "size": 17369
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/calculator_server_http.py",
+      "blob_sha": "d7280de53d7077c07219526b5f7ad7c4d3db8e5c",
+      "size": 408
+    },
+    {
+      "chapter": 4,
+      "path": "ch4/calculator_server.py",
+      "blob_sha": "8080c40b2f32bf13e7b535bb7dab3ee6c6a43d0c",
+      "size": 9590
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/01_start_low_level_server/server.py",
+      "blob_sha": "53a70e88acbe6a2268e3487aa9721af3cccda1a4",
+      "size": 897
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/02_low_level_list_call_tools/server.py",
+      "blob_sha": "eed82fa06e276a7a58fa8873a2d42b311086db54",
+      "size": 2474
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/03_low_level_structured_output/server.py",
+      "blob_sha": "f8ed9f3e14d6b9a19d179e15c0c9b5f6028f938f",
+      "size": 3308
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/04_lifespan_management/server.py",
+      "blob_sha": "5ffb63e5767aa1ae8301d3e9fbff8722b1ee015b",
+      "size": 4171
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/05_minimal_stdio_server/server.py",
+      "blob_sha": "79dc36d4b76ca5cf9b6b71e88ee5775fbba99db2",
+      "size": 219
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/06_structured_output/server.py",
+      "blob_sha": "373017e0252bfc12209896fd590c5b0d2ffbb700",
+      "size": 1246
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/07_full_tool/server.py",
+      "blob_sha": "b956c58a21d6f85d70289795db25275251d2f2ed",
+      "size": 2492
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/08_simple_prompt/server.py",
+      "blob_sha": "d0068fe8cb57f801b95dd5ab5b0f372ea0d99a48",
+      "size": 881
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/09_multiturn_prompt/server.py",
+      "blob_sha": "6ce2f54a6f30456580c40344a6cd53dea65fa5bd",
+      "size": 762
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/10_tool_use_prompt/server.py",
+      "blob_sha": "6db5f87b6d411106729510d3735b5a3db5cdce3d",
+      "size": 1277
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/11_resource_prompt/server.py",
+      "blob_sha": "7a2ef9b3b98bdbde9e75e439dce7f03113402380",
+      "size": 1292
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/12_basic_resource/server.py",
+      "blob_sha": "4d08a794e19657e7cb2419bb9a303c5b095b2722",
+      "size": 511
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/13_resource_template/server.py",
+      "blob_sha": "a8c65ce569e3bd2f3caa0858eb25240d1de4bbc3",
+      "size": 747
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/14_resource_objects/server.py",
+      "blob_sha": "5547f3a58757a1c1f3eb32ba0e624421b5ba30e3",
+      "size": 932
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/15_handling_errors/server.py",
+      "blob_sha": "04907bd947824c0676edbb47077d1bce3d6c21fb",
+      "size": 779
+    },
+    {
+      "chapter": 5,
+      "path": "ch5/16_large_resources/server.py",
+      "blob_sha": "2215bd9b29b01f6b09d80a9ca6a0d403c12f8cfb",
+      "size": 755
+    },
+    {
+      "chapter": 6,
+      "path": "ch6/01_completions/server.py",
+      "blob_sha": "6e719936958c928f66c3e49dc108fd9302979787",
+      "size": 2738
+    },
+    {
+      "chapter": 6,
+      "path": "ch6/02_server_icons/server.py",
+      "blob_sha": "e5f50328da5459c5fd14812ab2cbea6bfa5008da",
+      "size": 1007
+    },
+    {
+      "chapter": 6,
+      "path": "ch6/03_context_object_server_info/server.py",
+      "blob_sha": "5d55b3cf15cd8a4eda0bebbb8554e5e197094b12",
+      "size": 1260
+    },
+    {
+      "chapter": 6,
+      "path": "ch6/04_context_object_session_info/server.py",
+      "blob_sha": "12e33ff368cfb3f9f42f81d5de1660ce762b6886",
+      "size": 1146
+    },
+    {
+      "chapter": 6,
+      "path": "ch6/05_context_object_logging/server.py",
+      "blob_sha": "105fccbb3bd7804c918720bed911b43a32735cb4",
+      "size": 796
+    },
+    {
+      "chapter": 6,
+      "path": "ch6/06_progress_notification/server.py",
+      "blob_sha": "bd57b767dd28d5d99c8a4ecc2907f44607cdf6cf",
+      "size": 707
+    },
+    {
+      "chapter": 6,
+      "path": "ch6/07_manual_notifications/server.py",
+      "blob_sha": "a90da6c46bcd7b7fb6d08b023fface38f24bd281",
+      "size": 983
+    },
+    {
+      "chapter": 6,
+      "path": "ch6/08_low_level_pagination/server.py",
+      "blob_sha": "7c9349051ab2c0bf9fd7fe9c09db1c075876b772",
+      "size": 3134
+    },
+    {
+      "chapter": 6,
+      "path": "ch6/09_elicitations_server/server.py",
+      "blob_sha": "f4ca2044e0b3c9397f0fcdacbaee42c65e4c22e5",
+      "size": 2506
+    },
+    {
+      "chapter": 6,
+      "path": "ch6/10_sampling/server.py",
+      "blob_sha": "83ee7cbe71c260b6d558bc3d27f72aa8c1869c5d",
+      "size": 1672
+    },
+    {
+      "chapter": 6,
+      "path": "ch6/11_roots/server.py",
+      "blob_sha": "45454b721066300ce632f50f78f758179937a39a",
+      "size": 1413
+    },
+    {
+      "chapter": 6,
+      "path": "ch6/12_cancel_request_notification/server.py",
+      "blob_sha": "17dbb469ecfcc2b74b8994049ad154f32c16f362",
+      "size": 1348
+    },
+    {
+      "chapter": 7,
+      "path": "ch7/01_simple_evaluation/server.py",
+      "blob_sha": "87ade23cc70f432f0eb60e42b2348c85811e6d8b",
+      "size": 1162
+    },
+    {
+      "chapter": 7,
+      "path": "ch7/01_simple_evaluation/test.py",
+      "blob_sha": "b3bdd4c376351ea7b8083b9953f0855f7ddae34b",
+      "size": 2376
+    },
+    {
+      "chapter": 7,
+      "path": "ch7/02_streamable_http_container_client/client.py",
+      "blob_sha": "5e54f44e7d587f8854d65fe1ee9b6bc200112228",
+      "size": 485
+    },
+    {
+      "chapter": 7,
+      "path": "ch7/03_mcp_oauth_resource_server/server.py",
+      "blob_sha": "6ba7daaf74895723a6b0db4825c5b6fec7e5078a",
+      "size": 977
+    },
+    {
+      "chapter": 7,
+      "path": "ch7/04_remote_deployment_prework/server.py",
+      "blob_sha": "fbd5b3dd444045f62e23183c22a384afc6393c58",
+      "size": 2057
+    },
+    {
+      "chapter": 7,
+      "path": "ch7/05_starlette_mount/server.py",
+      "blob_sha": "fed259c0bcc83eb6066cb77f220c4977bbb1b9f7",
+      "size": 3096
+    },
+    {
+      "chapter": 7,
+      "path": "ch7/06_remote_deployment_dockerfile/Dockerfile",
+      "blob_sha": "950f55bb6d4e9b92e069742bcc66ea184020c291",
+      "size": 448
+    },
+    {
+      "chapter": 7,
+      "path": "ch7/06_remote_deployment_dockerfile/server.py",
+      "blob_sha": "6372e7bd1acc651f0ea60a841531f3319d6f49ac",
+      "size": 2543
+    }
+  ]
+}

@@ -1,0 +1,1094 @@
+[
+  {
+    "anchor": "book:9781098119065/ch01.html#id592",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch01.html#id592",
+        "covers": "ch. 1 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How do data warehouses and data lakes typically receive their data?",
+      "options": [
+        "Directly from end users",
+        "Via ETL feeds from operational systems",
+        "By replaying application logs",
+        "Through a shared cache"
+      ],
+      "answer": 1,
+      "explanation": "Operational (OLTP) systems feed analytical (OLAP) systems through ETL.",
+      "cite": {
+        "chapter": 1,
+        "section": "Trade-Offs in Data Systems Architecture",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch01.html#id592",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch01.html#id592",
+        "covers": "ch. 1 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which architectural change does the chapter name as an example of what cloud native approaches bring?",
+      "options": [
+        "Separating storage and compute",
+        "Replacing SQL with document stores",
+        "Removing the need for backups",
+        "Running everything on one machine"
+      ],
+      "answer": 0,
+      "explanation": "The chapter singles out the separation of storage and compute as a way cloud native approaches change data system architecture.",
+      "cite": {
+        "chapter": 1,
+        "section": "Trade-Offs in Data Systems Architecture",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch01.html#id592",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch01.html#id592",
+        "covers": "ch. 1 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What is the chapter's advice about making a system distributed?",
+      "options": [
+        "Distribute from day one to avoid a rewrite later",
+        "Don't rush into it if the system can stay on a single machine",
+        "Only distribute analytical workloads",
+        "Distribution is required by privacy regulations"
+      ],
+      "answer": 1,
+      "explanation": "Cloud systems are inherently distributed, but the chapter advises against going distributed when a single machine will do.",
+      "cite": {
+        "chapter": 1,
+        "section": "Trade-Offs in Data Systems Architecture",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch02.html#sec_introduction_summary",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch02.html#sec_introduction_summary",
+        "covers": "ch. 2 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which metric does the chapter recommend for measuring response time?",
+      "options": [
+        "The arithmetic mean",
+        "Percentiles",
+        "The fastest observed request",
+        "Requests per second"
+      ],
+      "answer": 1,
+      "explanation": "Response time percentiles describe performance; throughput describes load. Both feed into SLAs.",
+      "cite": {
+        "chapter": 2,
+        "section": "Defining Nonfunctional Requirements",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch02.html#sec_introduction_summary",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch02.html#sec_introduction_summary",
+        "covers": "ch. 2 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Why are software faults often harder to handle than hardware faults?",
+      "options": [
+        "They cannot be detected",
+        "They are strongly correlated across nodes",
+        "They only occur under low load",
+        "They are always caused by operators"
+      ],
+      "answer": 1,
+      "explanation": "Hardware faults tend to be independent; software faults hit many nodes at once because the same bug runs everywhere.",
+      "cite": {
+        "chapter": 2,
+        "section": "Defining Nonfunctional Requirements",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch02.html#sec_introduction_summary",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch02.html#sec_introduction_summary",
+        "covers": "ch. 2 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What is scalability, as the chapter defines it?",
+      "options": [
+        "Handling more load while keeping performance the same",
+        "Running on more than one machine",
+        "Having no single point of failure",
+        "Minimising operational cost"
+      ],
+      "answer": 0,
+      "explanation": "Scalability focuses on keeping performance steady as load grows, for example by splitting work into independent parts.",
+      "cite": {
+        "chapter": 2,
+        "section": "Defining Nonfunctional Requirements",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch03.html#id66",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch03.html#id66",
+        "covers": "ch. 3 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which data model targets use cases where anything may be related to everything and queries traverse many hops?",
+      "options": [
+        "Document model",
+        "Relational star schema",
+        "Graph data model",
+        "DataFrames"
+      ],
+      "answer": 2,
+      "explanation": "Graph models suit highly interconnected data; recursive queries in Cypher, SPARQL or Datalog follow the hops.",
+      "cite": {
+        "chapter": 3,
+        "section": "Data Models and Query Languages",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch03.html#id66",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch03.html#id66",
+        "covers": "ch. 3 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "In event sourcing, how are efficient queries supported?",
+      "options": [
+        "By indexing the event log directly",
+        "By translating the log into read-optimised materialised views (CQRS)",
+        "By storing events in a document database",
+        "By deleting old events"
+      ],
+      "answer": 1,
+      "explanation": "The append-only log is good for writes; CQRS derives read-optimised views from it.",
+      "cite": {
+        "chapter": 3,
+        "section": "Data Models and Query Languages",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch03.html#id66",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch03.html#id66",
+        "covers": "ch. 3 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does the chapter say about schemas in nonrelational data models?",
+      "options": [
+        "They have no schema at all",
+        "The schema is explicit and enforced on write",
+        "The schema is usually implicit, assumed on read",
+        "They require a schema registry"
+      ],
+      "answer": 2,
+      "explanation": "Nonrelational stores typically don't enforce a schema, but the application still assumes one: schema-on-read rather than schema-on-write.",
+      "cite": {
+        "chapter": 3,
+        "section": "Data Models and Query Languages",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch04.html#id95",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch04.html#id95",
+        "covers": "ch. 4 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which storage layout do analytical systems generally use to reduce the data a scan must read?",
+      "options": [
+        "Row-oriented pages",
+        "Column-oriented storage with compression",
+        "Hash tables in memory",
+        "Append-only logs"
+      ],
+      "answer": 1,
+      "explanation": "Column-oriented storage with compression minimises disk reads for queries that scan many records.",
+      "cite": {
+        "chapter": 4,
+        "section": "Storage and Retrieval",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch04.html#id95",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch04.html#id95",
+        "covers": "ch. 4 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which of these belongs to the log-structured school of storage engines?",
+      "options": [
+        "B-trees",
+        "LSM-trees",
+        "Heap files",
+        "R-trees"
+      ],
+      "answer": 1,
+      "explanation": "LSM-trees, SSTables, RocksDB and Cassandra are log-structured; B-trees are update-in-place.",
+      "cite": {
+        "chapter": 4,
+        "section": "Storage and Retrieval",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch04.html#id95",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch04.html#id95",
+        "covers": "ch. 4 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "As a rule of thumb, which approach tends to give better read throughput and lower response times?",
+      "options": [
+        "Log-structured storage",
+        "B-trees",
+        "They are identical",
+        "Vector indexes"
+      ],
+      "answer": 1,
+      "explanation": "Log-structured engines tend to win on write throughput; B-trees tend to be better for reads.",
+      "cite": {
+        "chapter": 4,
+        "section": "Storage and Retrieval",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch05.html#id405",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch05.html#id405",
+        "covers": "ch. 5 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does backward compatibility mean for data encodings?",
+      "options": [
+        "Old code can read new data",
+        "New code can read old data",
+        "Data is never changed",
+        "Both sides use the same language"
+      ],
+      "answer": 1,
+      "explanation": "Backward compatibility: new code reads old data. Forward compatibility: old code reads new data. Rolling upgrades need both.",
+      "cite": {
+        "chapter": 5,
+        "section": "Encoding and Evolution",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch05.html#id405",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch05.html#id405",
+        "covers": "ch. 5 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which encoding family provides compact encoding with clearly defined compatibility semantics?",
+      "options": [
+        "Language-specific serialisation",
+        "JSON and CSV",
+        "Binary schema-driven formats like Protocol Buffers and Avro",
+        "XML with DTDs"
+      ],
+      "answer": 2,
+      "explanation": "Schema-driven binary formats are compact and define forward and backward compatibility, at the cost of not being human-readable.",
+      "cite": {
+        "chapter": 5,
+        "section": "Encoding and Evolution",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch05.html#id405",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch05.html#id405",
+        "covers": "ch. 5 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Why do rolling upgrades force you to care about encoding compatibility?",
+      "options": [
+        "Because all nodes are restarted at once",
+        "Because different nodes run different versions of the code at the same time",
+        "Because the database schema is dropped",
+        "Because JSON is not allowed"
+      ],
+      "answer": 1,
+      "explanation": "During a rolling upgrade some nodes run the new version and some the old, so data flowing between them must be readable by both.",
+      "cite": {
+        "chapter": 5,
+        "section": "Encoding and Evolution",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch06.html#id156",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch06.html#id156",
+        "covers": "ch. 6 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "In single-leader replication, where do clients send writes?",
+      "options": [
+        "To any replica",
+        "To the single leader",
+        "To a quorum of nodes",
+        "To the nearest follower"
+      ],
+      "answer": 1,
+      "explanation": "All writes go to the leader, which streams changes to followers. Reads can go to any replica but may be stale.",
+      "cite": {
+        "chapter": 6,
+        "section": "Replication",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch06.html#id156",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch06.html#id156",
+        "covers": "ch. 6 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What can happen if a leader fails and an asynchronously updated follower is promoted?",
+      "options": [
+        "Nothing; replication is exactly-once",
+        "Recently committed writes may be lost",
+        "The old leader keeps serving reads",
+        "Followers become read-only forever"
+      ],
+      "answer": 1,
+      "explanation": "Asynchronous replication means the new leader may not have received the last committed writes.",
+      "cite": {
+        "chapter": 6,
+        "section": "Replication",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch06.html#id156",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch06.html#id156",
+        "covers": "ch. 6 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which consistency model says users should always see data they submitted themselves?",
+      "options": [
+        "Monotonic reads",
+        "Consistent prefix reads",
+        "Read-after-write consistency",
+        "Linearizability"
+      ],
+      "answer": 2,
+      "explanation": "Read-after-write consistency. Monotonic reads prevent going back in time; consistent prefix reads preserve causal order.",
+      "cite": {
+        "chapter": 6,
+        "section": "Replication",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch07.html#id173",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch07.html#id173",
+        "covers": "ch. 7 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What is the goal of sharding?",
+      "options": [
+        "To keep a full copy of the data on every node",
+        "To spread data and query load evenly and avoid hot spots",
+        "To make transactions serializable",
+        "To compress cold data"
+      ],
+      "answer": 1,
+      "explanation": "Sharding splits a dataset across machines so that data and load are spread evenly, without nodes that take disproportionate load.",
+      "cite": {
+        "chapter": 7,
+        "section": "Sharding",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch07.html#id173",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch07.html#id173",
+        "covers": "ch. 7 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How is a key-range sharded dataset typically rebalanced?",
+      "options": [
+        "By rehashing every key",
+        "By splitting a shard's range in two when it gets too big",
+        "By adding a coordination service",
+        "By copying all shards to the new node"
+      ],
+      "answer": 1,
+      "explanation": "Key-range shards split into subranges when they grow too big; hash sharding usually moves whole pre-created shards between nodes.",
+      "cite": {
+        "chapter": 7,
+        "section": "Sharding",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch07.html#id173",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch07.html#id173",
+        "covers": "ch. 7 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Why put the first part of a compound key in the partition key and sort by the rest?",
+      "options": [
+        "It makes hashing faster",
+        "It keeps efficient range queries among records sharing the partition key",
+        "It avoids needing secondary indexes",
+        "It guarantees global ordering"
+      ],
+      "answer": 1,
+      "explanation": "Records with the same partition key land in the same shard, sorted by the rest of the key, so range queries within that key stay efficient.",
+      "cite": {
+        "chapter": 7,
+        "section": "Sharding",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch08.html#id226",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch08.html#id226",
+        "covers": "ch. 8 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which anomaly is prevented only by serializable isolation?",
+      "options": [
+        "Dirty reads",
+        "Read skew",
+        "Write skew",
+        "Dirty writes"
+      ],
+      "answer": 2,
+      "explanation": "Write skew: a transaction decides based on something it read, and the premise is stale by the time it writes. Only serializable isolation prevents it.",
+      "cite": {
+        "chapter": 8,
+        "section": "Transactions",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch08.html#id226",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch08.html#id226",
+        "covers": "ch. 8 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How is snapshot isolation usually implemented?",
+      "options": [
+        "Two-phase locking",
+        "Multiversion concurrency control (MVCC)",
+        "Stored procedures on one core",
+        "Index-range locks"
+      ],
+      "answer": 1,
+      "explanation": "Snapshot isolation lets a transaction read a consistent snapshot, usually via MVCC.",
+      "cite": {
+        "chapter": 8,
+        "section": "Transactions",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch08.html#id226",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch08.html#id226",
+        "covers": "ch. 8 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which serializability approach is optimistic, letting transactions proceed and aborting at commit if the execution was not serializable?",
+      "options": [
+        "Actual serial execution",
+        "Two-phase locking",
+        "Serializable snapshot isolation (SSI)",
+        "Two-phase commit"
+      ],
+      "answer": 2,
+      "explanation": "SSI checks at commit time and aborts non-serializable executions; 2PL blocks instead. 2PC is about atomic commit, not isolation.",
+      "cite": {
+        "chapter": 8,
+        "section": "Transactions",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch09.html#id260",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch09.html#id260",
+        "covers": "ch. 9 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does the chapter call the defining characteristic of distributed systems?",
+      "options": [
+        "High throughput",
+        "Partial failures",
+        "Eventual consistency",
+        "Shared memory"
+      ],
+      "answer": 1,
+      "explanation": "Some parts of the system may fail, go slow or stop responding while the rest keeps working. Software must tolerate that.",
+      "cite": {
+        "chapter": 9,
+        "section": "The Trouble with Distributed Systems",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch09.html#id260",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch09.html#id260",
+        "covers": "ch. 9 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What do most distributed algorithms rely on to decide whether a remote node is still available?",
+      "options": [
+        "A global failure detector",
+        "Timeouts",
+        "The node's clock",
+        "A shared lock"
+      ],
+      "answer": 1,
+      "explanation": "Timeouts, which cannot tell a network failure from a node failure and can falsely suspect a slow node.",
+      "cite": {
+        "chapter": 9,
+        "section": "The Trouble with Distributed Systems",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch09.html#id260",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch09.html#id260",
+        "covers": "ch. 9 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Is the unreliability of networks, clocks and processes an inevitable law of nature?",
+      "options": [
+        "Yes, it cannot be avoided",
+        "No, but hard real-time guarantees are expensive and lower hardware utilisation",
+        "No, NTP solves it",
+        "Yes, for any system with more than one node"
+      ],
+      "answer": 1,
+      "explanation": "Bounded delays and hard real-time guarantees are possible but costly, so most non-safety-critical systems choose cheap and unreliable.",
+      "cite": {
+        "chapter": 9,
+        "section": "The Trouble with Distributed Systems",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch10.html#id288",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch10.html#id288",
+        "covers": "ch. 10 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does linearizability guarantee?",
+      "options": [
+        "Every replica answers reads instantly",
+        "Replicated data appears as a single copy with operations acting on it atomically",
+        "Causal order without a total order",
+        "That IDs are always increasing"
+      ],
+      "answer": 1,
+      "explanation": "Linearizability lets every client treat the data as one copy updated in a single order, and the price is poor performance when network delays are large.",
+      "cite": {
+        "chapter": 10,
+        "section": "Consistency and Consensus",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch10.html#id288",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch10.html#id288",
+        "covers": "ch. 10 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which of these is NOT reducible to consensus, according to the chapter?",
+      "options": [
+        "Locks and leases",
+        "Uniqueness constraints",
+        "Lamport clock ordering",
+        "Atomic transaction commit"
+      ],
+      "answer": 2,
+      "explanation": "Logical clocks give causality-consistent ordering but not linearizability. Locks, uniqueness constraints, shared logs and atomic commit are all equivalent to consensus.",
+      "cite": {
+        "chapter": 10,
+        "section": "Consistency and Consensus",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch10.html#id288",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch10.html#id288",
+        "covers": "ch. 10 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How does the chapter characterise Raft and Paxos?",
+      "options": [
+        "Leaderless replication with quorums",
+        "Single-leader replication with built-in automatic leader election and failover",
+        "Multi-leader replication with CRDTs",
+        "Two-phase commit across databases"
+      ],
+      "answer": 1,
+      "explanation": "Consensus algorithms are essentially single-leader replication that elects a new leader automatically, without losing committed writes or allowing split brain.",
+      "cite": {
+        "chapter": 10,
+        "section": "Consistency and Consensus",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch11.html#id310",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch11.html#id310",
+        "covers": "ch. 11 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which operation does the chapter describe as foundational for grouping, joining and aggregation in batch jobs?",
+      "options": [
+        "The shuffle",
+        "Checkpointing",
+        "Log compaction",
+        "Two-phase commit"
+      ],
+      "answer": 0,
+      "explanation": "The shuffle algorithm moves records with the same key to the same place, which is what grouping, joining and aggregation need.",
+      "cite": {
+        "chapter": 11,
+        "section": "Batch Processing",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch11.html#id310",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch11.html#id310",
+        "covers": "ch. 11 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What distinguishes a workflow orchestrator from a job orchestrator?",
+      "options": [
+        "It runs on a single machine",
+        "It manages the lifecycle of a collection of jobs in a dependency graph",
+        "It replaces MapReduce",
+        "It stores the input files"
+      ],
+      "answer": 1,
+      "explanation": "Job orchestrators schedule tasks and allocate cluster resources; workflow orchestrators manage graphs of jobs and their dependencies.",
+      "cite": {
+        "chapter": 11,
+        "section": "Batch Processing",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch11.html#id310",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch11.html#id310",
+        "covers": "ch. 11 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Why did batch frameworks add SQL and DataFrame APIs?",
+      "options": [
+        "To replace distributed filesystems",
+        "To make jobs more accessible and easier to optimise automatically",
+        "To support streaming",
+        "To avoid the shuffle"
+      ],
+      "answer": 1,
+      "explanation": "High-level query languages let the framework decide how to execute a job efficiently on a cluster.",
+      "cite": {
+        "chapter": 11,
+        "section": "Batch Processing",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch12.html#id351",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch12.html#id351",
+        "covers": "ch. 12 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How does a log-based message broker achieve parallelism?",
+      "options": [
+        "By assigning individual messages to consumers",
+        "Through sharding, with each shard's messages going to one consumer in order",
+        "By deleting acknowledged messages",
+        "By randomising delivery order"
+      ],
+      "answer": 1,
+      "explanation": "Log-based brokers keep order within a shard and let consumers track an offset; AMQP/JMS brokers assign individual messages instead.",
+      "cite": {
+        "chapter": 12,
+        "section": "Stream Processing",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch12.html#id351",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch12.html#id351",
+        "covers": "ch. 12 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "In a stream-table join, what keeps the local copy of the table up to date?",
+      "options": [
+        "Periodic full reloads",
+        "A database changelog consumed as a stream",
+        "The activity events themselves",
+        "A distributed transaction"
+      ],
+      "answer": 1,
+      "explanation": "One input is activity events, the other is the database changelog; each event is enriched by querying the local table copy.",
+      "cite": {
+        "chapter": 12,
+        "section": "Stream Processing",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch12.html#id351",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch12.html#id351",
+        "covers": "ch. 12 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What is the key difference between fault tolerance in batch and stream processing?",
+      "options": [
+        "Stream processors never fail",
+        "A stream process runs continuously, so you cannot just discard all its output and restart",
+        "Batch jobs cannot be retried",
+        "Streams have no partial output"
+      ],
+      "answer": 1,
+      "explanation": "Both discard partial output of failed tasks, but a long-running stream needs finer-grained recovery: microbatching, checkpointing, transactions or idempotent writes.",
+      "cite": {
+        "chapter": 12,
+        "section": "Stream Processing",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch13.html#id595",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch13.html#id595",
+        "covers": "ch. 13 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "In the dataflow approach, what is a system of record?",
+      "options": [
+        "A cache of derived data",
+        "The source from which other data is derived through transformations",
+        "The message broker",
+        "A read-only replica"
+      ],
+      "answer": 1,
+      "explanation": "Some systems hold the authoritative data; indexes, views, models and summaries are derived from them asynchronously.",
+      "cite": {
+        "chapter": 13,
+        "section": "A Philosophy of Streaming Systems",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch13.html#id595",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch13.html#id595",
+        "covers": "ch. 13 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does 'unbundling the database' mean in this chapter?",
+      "options": [
+        "Splitting one database into shards",
+        "Composing an application from loosely coupled components that do what a database does internally",
+        "Removing transactions",
+        "Running the database in the browser"
+      ],
+      "answer": 1,
+      "explanation": "Dataflow applications recreate the database's internal machinery (indexes, views) as separate, loosely coupled components.",
+      "cite": {
+        "chapter": 13,
+        "section": "A Philosophy of Streaming Systems",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch13.html#id595",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch13.html#id595",
+        "covers": "ch. 13 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How does the chapter propose enforcing integrity constraints scalably?",
+      "options": [
+        "Distributed transactions across all systems",
+        "End-to-end request IDs for idempotence and asynchronous constraint checking",
+        "Locking every affected record",
+        "Synchronous replication to every region"
+      ],
+      "answer": 1,
+      "explanation": "Idempotent operations plus asynchronous checks avoid most coordination; clients either wait for the check or proceed and risk an apology.",
+      "cite": {
+        "chapter": 13,
+        "section": "A Philosophy of Streaming Systems",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch14.html#id596",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch14.html#id596",
+        "covers": "ch. 14 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which of these harms does the chapter list as a risk of data-intensive applications?",
+      "options": [
+        "Decisions that seriously affect people's lives and are hard to appeal",
+        "Slower query performance",
+        "Higher cloud bills",
+        "Schema drift"
+      ],
+      "answer": 0,
+      "explanation": "The chapter names hard-to-appeal decisions, discrimination and exploitation, normalised surveillance and exposure of intimate information.",
+      "cite": {
+        "chapter": 14,
+        "section": "Doing the Right Thing",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch14.html#id596",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch14.html#id596",
+        "covers": "ch. 14 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "According to the chapter, what should engineers remember about their work?",
+      "options": [
+        "That correctness is the only responsibility",
+        "That they carry a responsibility for the kind of world their software creates",
+        "That ethics is a legal department concern",
+        "That data is neutral"
+      ],
+      "answer": 1,
+      "explanation": "Software and data have large impact; engineers should work toward a world that treats people with humanity and respect.",
+      "cite": {
+        "chapter": 14,
+        "section": "Doing the Right Thing",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch14.html#id596",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch14.html#id596",
+        "covers": "ch. 14 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which pair of chapters covers replication and sharding respectively, in the book's recap?",
+      "options": [
+        "Chapters 4 and 5",
+        "Chapters 6 and 7",
+        "Chapters 8 and 9",
+        "Chapters 11 and 12"
+      ],
+      "answer": 1,
+      "explanation": "Chapter 6 is replication (single-leader, multi-leader, leaderless); chapter 7 is sharding (rebalancing, routing, secondary indexes).",
+      "cite": {
+        "chapter": 14,
+        "section": "Doing the Right Thing",
+        "heading": "Summary"
+      }
+    }
+  }
+]

@@ -1,0 +1,704 @@
+[
+  {
+    "anchor": "book:9798341639553/ch01.html#id202",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch01.html#id202",
+        "covers": "ch. 1 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Before MCP, supporting 3 models and 4 tools meant writing how many connectors?",
+      "options": [
+        "3",
+        "7",
+        "12",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "Each model needed its own connector to each tool: M × N = 12. MCP reduces that to M + N = 7.",
+      "cite": {
+        "chapter": 1,
+        "section": "Agentic AI and MCP",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch01.html#id202",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch01.html#id202",
+        "covers": "ch. 1 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How does the chapter define an agent?",
+      "options": [
+        "Any program that calls an LLM",
+        "An LLM that directs its own actions in a reason-act-observe loop using the tools available to it",
+        "A fixed chain of prompts run in order",
+        "A model fine-tuned for tool use"
+      ],
+      "answer": 1,
+      "explanation": "The chapter follows Anthropic's definition: the LLM drives the loop and decides what to do, unlike a code-driven workflow.",
+      "cite": {
+        "chapter": 1,
+        "section": "Agentic AI and MCP",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch01.html#id202",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch01.html#id202",
+        "covers": "ch. 1 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How does the chapter position A2A and ACP relative to MCP?",
+      "options": [
+        "As direct replacements for MCP",
+        "As complementary agent-to-agent protocols",
+        "As deprecated predecessors of MCP",
+        "As MCP transports"
+      ],
+      "answer": 1,
+      "explanation": "Their goals are complementary to MCP's; MCP connects agents to tools, and by the chapter's account has the largest community.",
+      "cite": {
+        "chapter": 1,
+        "section": "Agentic AI and MCP",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch02.html#id203",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch02.html#id203",
+        "covers": "ch. 2 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which earlier protocol was the main architectural inspiration for MCP?",
+      "options": [
+        "REST",
+        "The Language Server Protocol (LSP)",
+        "gRPC",
+        "SOAP"
+      ],
+      "answer": 1,
+      "explanation": "Host application, client, separate server processes and JSON-RPC all come from LSP; MCP adds remote servers and host-agnosticism.",
+      "cite": {
+        "chapter": 2,
+        "section": "An Introduction to the Model Context Protocol",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch02.html#id203",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch02.html#id203",
+        "covers": "ch. 2 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Where did Anthropic donate MCP to keep it vendor-neutral?",
+      "options": [
+        "The Linux Foundation's Agentic AI Foundation",
+        "The Apache Software Foundation",
+        "The W3C",
+        "The OpenAPI Initiative"
+      ],
+      "answer": 0,
+      "explanation": "The donation to the Agentic AI Foundation is meant to keep MCP neutral across vendors and services.",
+      "cite": {
+        "chapter": 2,
+        "section": "An Introduction to the Model Context Protocol",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch02.html#id203",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch02.html#id203",
+        "covers": "ch. 2 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does the chapter say about wrapping a REST API one endpoint per tool?",
+      "options": [
+        "It is the recommended starting point",
+        "It is an antipattern: fewer tools, each encoding a full action, work better",
+        "It is required by the specification",
+        "It only works for GraphQL APIs"
+      ],
+      "answer": 1,
+      "explanation": "Every tool's name and description lands in the model's context on every call; many small endpoints confuse the model and burn tokens.",
+      "cite": {
+        "chapter": 2,
+        "section": "An Introduction to the Model Context Protocol",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch03.html#id204",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch03.html#id204",
+        "covers": "ch. 3 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Why does the chapter wrap the SDK's Client class in its own MCPClient class?",
+      "options": [
+        "The SDK Client cannot be used directly",
+        "To pre- and postprocess server data and control when connections open and close",
+        "To avoid writing async code",
+        "To support stdio only"
+      ],
+      "answer": 1,
+      "explanation": "The wrapper lets the host process inputs and outputs before they touch the application and manage long-lived stdio connections explicitly.",
+      "cite": {
+        "chapter": 3,
+        "section": "Making an Intelligent Application Agentic with MCP Clients",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch03.html#id204",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch03.html#id204",
+        "covers": "ch. 3 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "When a client connects over stdio, how does the server run?",
+      "options": [
+        "As a remote HTTP service",
+        "As a subprocess launched by the client, talking over standard input and output",
+        "Inside the host's browser sandbox",
+        "As a thread inside the host process"
+      ],
+      "answer": 1,
+      "explanation": "The client spawns the server and exchanges messages over its stdin and stdout.",
+      "cite": {
+        "chapter": 3,
+        "section": "Making an Intelligent Application Agentic with MCP Clients",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch03.html#id204",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch03.html#id204",
+        "covers": "ch. 3 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which transport does the chapter say suits servers that cannot run alongside the host?",
+      "options": [
+        "stdio",
+        "Streamable HTTP",
+        "Server-Sent Events only",
+        "WebSocket"
+      ],
+      "answer": 1,
+      "explanation": "Remote and hosted servers use Streamable HTTP, which also lets the operator control access, auth and the execution environment.",
+      "cite": {
+        "chapter": 3,
+        "section": "Making an Intelligent Application Agentic with MCP Clients",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch04.html#id206",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch04.html#id206",
+        "covers": "ch. 4 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Since the 2026-07-28 specification, how does a server get a sampling result or user input from the client?",
+      "options": [
+        "By sending a request straight to the client",
+        "Through the Multi Round-Trip Request pattern: the tool call returns an input-required result and the client follows up",
+        "Over a separate WebSocket channel",
+        "It cannot"
+      ],
+      "answer": 1,
+      "explanation": "Server-initiated requests are gone; the server returns an InputRequiredResult and the client's callback supplies what is needed.",
+      "cite": {
+        "chapter": 4,
+        "section": "MCP Clients: Advanced Use and Best Practices",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch04.html#id206",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch04.html#id206",
+        "covers": "ch. 4 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which client capabilities does the chapter say are being deprecated?",
+      "options": [
+        "Tools and prompts",
+        "Sampling and roots",
+        "Elicitation",
+        "OAuth"
+      ],
+      "answer": 1,
+      "explanation": "Sampling, roots and protocol logging are on their way out; clients may keep supporting them for older servers.",
+      "cite": {
+        "chapter": 4,
+        "section": "MCP Clients: Advanced Use and Best Practices",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch04.html#id206",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch04.html#id206",
+        "covers": "ch. 4 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What is the preferred way for a new client to register with an authorization server?",
+      "options": [
+        "Dynamic client registration",
+        "A hosted Client ID Metadata Document (CIMD)",
+        "A static shared secret",
+        "An API key in the URL"
+      ],
+      "answer": 1,
+      "explanation": "The CIMD URL is the client_id; the SDK falls back to dynamic client registration for servers that do not support CIMD yet.",
+      "cite": {
+        "chapter": 4,
+        "section": "MCP Clients: Advanced Use and Best Practices",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch05.html#id207",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch05.html#id207",
+        "covers": "ch. 5 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What is the default way to build a server with v2 of the Python SDK?",
+      "options": [
+        "The low-level Server API",
+        "MCPServer, the decorator-based class formerly called FastMCP",
+        "FastAPI",
+        "A REST gateway"
+      ],
+      "answer": 1,
+      "explanation": "MCPServer covers nearly all use cases; the low-level API is for when you need to own the protocol responses yourself.",
+      "cite": {
+        "chapter": 5,
+        "section": "Building MCP Servers: Providing Tools, Prompts, and Resources to Applications",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch05.html#id207",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch05.html#id207",
+        "covers": "ch. 5 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Where does MCPServer get a tool's structured output schema?",
+      "options": [
+        "You write JSON Schema by hand",
+        "From the tool function's return type annotation",
+        "It cannot return structured output",
+        "From the docstring"
+      ],
+      "answer": 1,
+      "explanation": "The high-level API generates the output schema from type hints; the low-level API needs the schema declared in list_tools.",
+      "cite": {
+        "chapter": 5,
+        "section": "Building MCP Servers: Providing Tools, Prompts, and Resources to Applications",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch05.html#id207",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch05.html#id207",
+        "covers": "ch. 5 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does the chapter recommend instead of autogenerating a server from a REST API?",
+      "options": [
+        "Expose every endpoint as a tool",
+        "Design a small set of end-to-end tools from agent stories",
+        "Use GraphQL instead",
+        "Skip tools and expose only resources"
+      ],
+      "answer": 1,
+      "explanation": "Agent stories, like user stories, describe what an agent needs to do; each tool should encode a full action.",
+      "cite": {
+        "chapter": 5,
+        "section": "Building MCP Servers: Providing Tools, Prompts, and Resources to Applications",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch06.html#id208",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch06.html#id208",
+        "covers": "ch. 6 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Completions can autocomplete arguments for which primitives?",
+      "options": [
+        "Any tool argument",
+        "Prompt and resource template arguments",
+        "Only file paths",
+        "Session identifiers"
+      ],
+      "answer": 1,
+      "explanation": "Completions are limited to prompts and resource templates the server provides.",
+      "cite": {
+        "chapter": 6,
+        "section": "Building MCP Servers: Advanced Use with Utilities and Integrating Client Capabilities",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch06.html#id208",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch06.html#id208",
+        "covers": "ch. 6 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What must a request carry for the server to send progress notifications about it?",
+      "options": [
+        "A progressToken in params._meta",
+        "A session ID header",
+        "A stream flag",
+        "Nothing; progress is always sent"
+      ],
+      "answer": 0,
+      "explanation": "The notification echoes the token so the client can match progress to the request. Sending progress is optional either way.",
+      "cite": {
+        "chapter": 6,
+        "section": "Building MCP Servers: Advanced Use with Utilities and Integrating Client Capabilities",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch06.html#id208",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch06.html#id208",
+        "covers": "ch. 6 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Under the 2026-07-28 spec, how does a server use elicitation, sampling or roots?",
+      "options": [
+        "It sends a request to the client",
+        "Through resolvers in a return-and-retry flow",
+        "Through log messages",
+        "Through completions"
+      ],
+      "answer": 1,
+      "explanation": "The server returns what it needs, the client supplies it, and the call is retried; sampling and roots are deprecated on top of that.",
+      "cite": {
+        "chapter": 6,
+        "section": "Building MCP Servers: Advanced Use with Utilities and Integrating Client Capabilities",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch07.html#id210",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch07.html#id210",
+        "covers": "ch. 7 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which three capabilities make up the Lethal Trifecta?",
+      "options": [
+        "Access to private data, exposure to untrusted content, communication with third parties",
+        "Tools, prompts and resources",
+        "stdio, Streamable HTTP and SSE",
+        "Sampling, roots and elicitation"
+      ],
+      "answer": 0,
+      "explanation": "Together they let a prompt injection read private data and send it out; remove any one and the trifecta is broken.",
+      "cite": {
+        "chapter": 7,
+        "section": "Testing, Securing, and Sharing Your MCP Server",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch07.html#id210",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch07.html#id210",
+        "covers": "ch. 7 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "In MCP Colors, what does a red label mean?",
+      "options": [
+        "The tool takes a critical action",
+        "The tool handles untrusted content",
+        "The tool reads private data",
+        "The tool is deprecated"
+      ],
+      "answer": 1,
+      "explanation": "Red is untrusted content, blue is critical actions; all data is treated as private, so there is no third colour.",
+      "cite": {
+        "chapter": 7,
+        "section": "Testing, Securing, and Sharing Your MCP Server",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch07.html#id210",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch07.html#id210",
+        "covers": "ch. 7 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "How does the Python SDK let a server verify OAuth access tokens?",
+      "options": [
+        "A TokenVerifier implementation plus AuthSettings passed to the server",
+        "A Starlette middleware only",
+        "Tokens are trusted as presented",
+        "By forwarding them to the third-party API"
+      ],
+      "answer": 0,
+      "explanation": "verify_token returns the validated AccessToken or None; AuthSettings configures the authorization server.",
+      "cite": {
+        "chapter": 7,
+        "section": "Testing, Securing, and Sharing Your MCP Server",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch08.html#id211",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch08.html#id211",
+        "covers": "ch. 8 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What structurally distinguishes a notification from a request?",
+      "options": [
+        "A notification has no id field",
+        "A notification has no method field",
+        "A notification uses HTTP GET",
+        "A notification carries a result"
+      ],
+      "answer": 0,
+      "explanation": "Notifications are one-way and must not be answered, so they cannot carry an id.",
+      "cite": {
+        "chapter": 8,
+        "section": "Connecting Clients and Servers: MCP Transports",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch08.html#id211",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch08.html#id211",
+        "covers": "ch. 8 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "A tool function raises an exception on the server. How does that reach the client?",
+      "options": [
+        "As a JSON-RPC error response",
+        "As a connection failure",
+        "As a result response with isError set to true",
+        "It is dropped"
+      ],
+      "answer": 2,
+      "explanation": "Application-layer errors travel as results so the model can read the message and correct itself; error responses are for protocol-level problems.",
+      "cite": {
+        "chapter": 8,
+        "section": "Connecting Clients and Servers: MCP Transports",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch08.html#id211",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch08.html#id211",
+        "covers": "ch. 8 › Summary"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "According to the chapter's decision table, which question most decides the transport?",
+      "options": [
+        "Latency",
+        "Production versus development: production means Streamable HTTP",
+        "Programming language",
+        "Message size"
+      ],
+      "answer": 1,
+      "explanation": "For anything in production there is no other choice besides a custom transport; stdio is for development, personal projects and local tooling.",
+      "cite": {
+        "chapter": 8,
+        "section": "Connecting Clients and Servers: MCP Transports",
+        "heading": "Summary"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch09.html#id124",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch09.html#id124",
+        "covers": "ch. 9 › What Comes Next For MCP?"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "In the MCP Tasks extension, which state pauses a task until the client supplies something?",
+      "options": [
+        "working",
+        "input_required",
+        "completed",
+        "cancelled"
+      ],
+      "answer": 1,
+      "explanation": "A task starts working, may pass in and out of input_required, and ends completed, failed or cancelled.",
+      "cite": {
+        "chapter": 9,
+        "section": "Wrapping Up: Tools to Help You Build, MCP Extensions, and Contributing to MCP",
+        "heading": "What Comes Next For MCP?"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch09.html#id124",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch09.html#id124",
+        "covers": "ch. 9 › What Comes Next For MCP?"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which SEP tracks require a prototype and conformance tests before approval?",
+      "options": [
+        "Informational and Process",
+        "Standards and Extensions",
+        "All four tracks",
+        "None of them"
+      ],
+      "answer": 1,
+      "explanation": "Standards and Extensions SEPs change the protocol or its extensions, so they need a reference implementation and a conformance test.",
+      "cite": {
+        "chapter": 9,
+        "section": "Wrapping Up: Tools to Help You Build, MCP Extensions, and Contributing to MCP",
+        "heading": "What Comes Next For MCP?"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch09.html#id124",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch09.html#id124",
+        "covers": "ch. 9 › What Comes Next For MCP?"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What is a subregistry?",
+      "options": [
+        "A mirror of npm",
+        "A registry that consumes the official registry's data, implements the Registry OpenAPI spec, and curates or annotates it",
+        "A private GitHub organization",
+        "A server's tool list"
+      ],
+      "answer": 1,
+      "explanation": "Subregistries can also add their own entries and metadata in _meta, such as ratings or a security team's vetting status.",
+      "cite": {
+        "chapter": 9,
+        "section": "Wrapping Up: Tools to Help You Build, MCP Extensions, and Contributing to MCP",
+        "heading": "What Comes Next For MCP?"
+      }
+    }
+  }
+]

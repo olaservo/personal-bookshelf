@@ -1,0 +1,779 @@
+{
+  "repo": "PacktPublishing/The-MCP-Engineer-Handbook",
+  "commit": "69a5f178a98b23399ee8b0e3d3df963c7eb1ae80",
+  "license": "MIT",
+  "permission": {
+    "locator": "book:9781806025831/preface#s-download-the-example-code-files",
+    "covers": "Preface › To get the most out of this book › Download the example code files"
+  },
+  "files": [
+    {
+      "chapter": 1,
+      "path": "chapter01/client/csharp/AlternativeProviders.cs",
+      "blob_sha": "4f22054585f5f78743b54bba415ecaa00faa7ad7",
+      "size": 1154
+    },
+    {
+      "chapter": 1,
+      "path": "chapter01/client/csharp/Program.cs",
+      "blob_sha": "86c539dbb94d5a5293ba5ba3be06b1129a1a5d7c",
+      "size": 1829
+    },
+    {
+      "chapter": 1,
+      "path": "chapter01/http-server/csharp/Program.cs",
+      "blob_sha": "5a4ad660af029679144edd6c628eb915bf230d29",
+      "size": 2291
+    },
+    {
+      "chapter": 1,
+      "path": "chapter01/http-server/python/server.py",
+      "blob_sha": "29e4a281d6dbab6071a7c422fa2bf932738aae0a",
+      "size": 1041
+    },
+    {
+      "chapter": 1,
+      "path": "chapter01/http-server/typescript/src/server.ts",
+      "blob_sha": "1db9a3cefdd77d41398fefa5efb5552a2a1bfb3a",
+      "size": 2153
+    },
+    {
+      "chapter": 1,
+      "path": "chapter01/stdio-server/csharp/Program.cs",
+      "blob_sha": "77fbcbd6357f47006d3a4055ffbcee3607b3a311",
+      "size": 989
+    },
+    {
+      "chapter": 1,
+      "path": "chapter01/stdio-server/python/server.py",
+      "blob_sha": "6b662e82bf4f6a9b47d8b53acd7699cbf600769f",
+      "size": 515
+    },
+    {
+      "chapter": 1,
+      "path": "chapter01/stdio-server/typescript/src/server.ts",
+      "blob_sha": "586b48faf58333245712d7e0c4bf07ba3db1ea66",
+      "size": 1002
+    },
+    {
+      "chapter": 2,
+      "path": "chapter02/long-running-operation/csharp-client/Program.cs",
+      "blob_sha": "5d4ce37127fa84b8c5e245362cf67f0c6a6e9e7f",
+      "size": 1455
+    },
+    {
+      "chapter": 2,
+      "path": "chapter02/long-running-operation/csharp/Program.cs",
+      "blob_sha": "c04c33e7e84bc51be763c4312edad7439b70ed62",
+      "size": 11075
+    },
+    {
+      "chapter": 2,
+      "path": "chapter02/long-running-operation/python/server.py",
+      "blob_sha": "4f187db373e361124b3b1faa83473082d71c841d",
+      "size": 8516
+    },
+    {
+      "chapter": 2,
+      "path": "chapter02/long-running-operation/typescript/src/server.ts",
+      "blob_sha": "97bedecae4b29cdb696892de3d34de9e9b561a9e",
+      "size": 9460
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/demo-resource-server/csharp/Program.cs",
+      "blob_sha": "85b938c2606eb25dd1ec1c460cdbb67ce9e4ae94",
+      "size": 14052
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/demo-resource-server/python/server.py",
+      "blob_sha": "ef2f443e5ad527278358fb4e55801521ebfc0ee3",
+      "size": 10273
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/demo-resource-server/typescript/src/server.ts",
+      "blob_sha": "8dc8ed10e8dfa0d8b232e1df5a74011e6c665327",
+      "size": 11079
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/model-resource-client/csharp/Program.cs",
+      "blob_sha": "fc5b1770cc5c8ac87f0b84aa92121dcbe5c63505",
+      "size": 5750
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/model-resource-client/csharp/ResourceTools.cs",
+      "blob_sha": "1c4e88235f6d5f0b9192cfd37f4e3bf3d46f0a02",
+      "size": 4991
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/model-resource-client/csharp/ScriptedChatClient.cs",
+      "blob_sha": "801332805e3d0ba4e37c16dd9be77d01be51a0b1",
+      "size": 4171
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/model-resource-client/python/host.py",
+      "blob_sha": "395236754c68a6e874584f8f994409eccea655b8",
+      "size": 6092
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/model-resource-client/python/resource_tools.py",
+      "blob_sha": "2d08e5b4524ce4b4674c73d153ec9e0b4ad76c7c",
+      "size": 5306
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/model-resource-client/python/scripted_chat_model.py",
+      "blob_sha": "a8d9da91656fac81653f7f54898ccc47e1c5250d",
+      "size": 4227
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/model-resource-client/typescript/src/host.ts",
+      "blob_sha": "1a4c962d2dd19f791d4ebc949588e8e8d55dd729",
+      "size": 5697
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/model-resource-client/typescript/src/resource-tools.ts",
+      "blob_sha": "3961526da6fac9992e82d20968c9905c396a8c95",
+      "size": 4922
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/model-resource-client/typescript/src/scripted-chat-client.ts",
+      "blob_sha": "046afb59867598463f74bab87bdba23d3ff7ae7f",
+      "size": 3710
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-client-host/csharp/HostileServer.cs",
+      "blob_sha": "d9cf2bf1489567c07a4b31692f73bb745dc8eadf",
+      "size": 2658
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-client-host/csharp/HostPolicy.cs",
+      "blob_sha": "d758649313384cf2fa559948644393e27ff74d4e",
+      "size": 1383
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-client-host/csharp/Program.cs",
+      "blob_sha": "6cea4975c363e701f2088bb2788a46db9db8d168",
+      "size": 14795
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-client-host/csharp/ScriptedChatClient.cs",
+      "blob_sha": "def572a93cf96d77c556a9b3eca930d022e935f9",
+      "size": 3276
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-client-host/python/host_policy.py",
+      "blob_sha": "3f32e23bd08302837c24efd6395ca33cdb49e88a",
+      "size": 1087
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-client-host/python/host.py",
+      "blob_sha": "d213f9c99a60043f56846d264b4fffc912fa3b42",
+      "size": 13928
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-client-host/python/hostile_server.py",
+      "blob_sha": "ca0e722bbaa1080d5692a119117662a1cfca6832",
+      "size": 989
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-client-host/python/scripted_chat_model.py",
+      "blob_sha": "50f311d6fbb29700fe8e68f69f15c604499ca97b",
+      "size": 3541
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-client-host/typescript/src/host-policy.ts",
+      "blob_sha": "10492b1a5e6307b160c6487f3a34ba83429c9564",
+      "size": 1136
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-client-host/typescript/src/host.ts",
+      "blob_sha": "7b974c2f116dbef7ccf25f8f3e74442398e6ecd9",
+      "size": 13705
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-client-host/typescript/src/hostile-server.ts",
+      "blob_sha": "6010b2954d53a1fad3256d538ee55332d9124b7b",
+      "size": 1712
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-client-host/typescript/src/scripted-chat-client.ts",
+      "blob_sha": "1c368a3067f04130fd637d9f6af611bc1d97d936",
+      "size": 3206
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-link-client/csharp/Program.cs",
+      "blob_sha": "28ffcb182813385f7d23fbd9393421071b62f661",
+      "size": 22317
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-link-client/python/client.py",
+      "blob_sha": "ff8d4a9ed77f2a3b7d07d401807552877978a33d",
+      "size": 22384
+    },
+    {
+      "chapter": 3,
+      "path": "chapter03/resource-link-client/typescript/src/client.ts",
+      "blob_sha": "1b8c95b59166f04c67829e341d6f8c98f34b754c",
+      "size": 22235
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/completions/csharp-client/Program.cs",
+      "blob_sha": "edb098d87db5a2acd18c4728f76b6da9bd6c8370",
+      "size": 958
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/completions/csharp/Program.cs",
+      "blob_sha": "9ccf50cbd3eef3c71a1fc9605f7810c10bc296f6",
+      "size": 2592
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/completions/python/client.py",
+      "blob_sha": "19796da41a42edd2a36e46b151bb867f9e53dd34",
+      "size": 807
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/completions/python/server.py",
+      "blob_sha": "d7078dcfe34f4a96593173ad9288adb6a377c7ca",
+      "size": 1817
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/completions/typescript/src/client.ts",
+      "blob_sha": "e6fd88b0e3653513793730027711b0b7a105241e",
+      "size": 991
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/completions/typescript/src/server.ts",
+      "blob_sha": "dc9c938506b07149c5a639c8e0f2531c41be23d9",
+      "size": 1609
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/csharp-filters/DocumentTools.cs",
+      "blob_sha": "a01cdb2bf90b8999417aef0ab1bc0c786d9359cb",
+      "size": 3607
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/csharp-filters/Program.cs",
+      "blob_sha": "016d00462b99fdb8344e9539d946c7545f1d7c35",
+      "size": 3057
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/low-level-handlers/csharp/Program.cs",
+      "blob_sha": "344b7f5fc0091e62809296fab76211609710ea85",
+      "size": 3625
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/low-level-handlers/python/handler_wrapper.py",
+      "blob_sha": "440c313c028e8aaf7cca9c4d9095c1b07b7a2df0",
+      "size": 3402
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/low-level-handlers/python/middleware_example.py",
+      "blob_sha": "ed25b05dcd7fb99d9d4c3ebf9a1cecf5b68a1361",
+      "size": 1716
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/low-level-handlers/python/server.py",
+      "blob_sha": "25a7687d71044fb43e64c6d709ab1fce5acfc206",
+      "size": 3132
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/low-level-handlers/typescript/src/server.ts",
+      "blob_sha": "a1d6831bb978b64ea2105ebcd4266de68099486d",
+      "size": 2843
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/mcpb-bundle/server/index.js",
+      "blob_sha": "bf98863b2afb88fc2bdd5fac9529915122e176d2",
+      "size": 1898
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/preview-before-execute/csharp/DocumentStore.cs",
+      "blob_sha": "6af693159994c565b0be86e23e221d79101d2627",
+      "size": 4043
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/preview-before-execute/csharp/FindReplacePlanner.cs",
+      "blob_sha": "8c1d85239c2868f7cb332a4a804ed088f272d414",
+      "size": 4098
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/preview-before-execute/csharp/FindReplaceTools.cs",
+      "blob_sha": "33c1dd0f33e824d1a83562bf25b7f946e57df2ce",
+      "size": 7902
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/preview-before-execute/csharp/PreviewStore.cs",
+      "blob_sha": "575d64653c0d4667f5bff371b585aa350cf04a46",
+      "size": 1828
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/preview-before-execute/csharp/Program.cs",
+      "blob_sha": "f3c1be0444c8670c12b52bd597f49fe94c6e3b7e",
+      "size": 580
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/preview-before-execute/python/document_store.py",
+      "blob_sha": "1a342bc676700d2cef2aef18553b779143a7df53",
+      "size": 4078
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/preview-before-execute/python/find_replace_planner.py",
+      "blob_sha": "c7ab8eee8546e47bd85557b354036a6457749305",
+      "size": 3530
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/preview-before-execute/python/preview_store.py",
+      "blob_sha": "3c15d3c8ee535b91566f715ae7cd47429949ed57",
+      "size": 1735
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/preview-before-execute/python/server.py",
+      "blob_sha": "022eb69a7adfe34d7e3521ea4a89ffee3821741b",
+      "size": 7974
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/preview-before-execute/typescript/src/documentStore.ts",
+      "blob_sha": "cfb182df7e6530d530bbc4528247b93f6e3740fc",
+      "size": 3538
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/preview-before-execute/typescript/src/findReplacePlanner.ts",
+      "blob_sha": "77bb0925dbd1fbac05fd64ef4d763e9c9172505c",
+      "size": 3628
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/preview-before-execute/typescript/src/previewStore.ts",
+      "blob_sha": "a83b03891339b5239ec4c7f62d39daed962dad77",
+      "size": 1626
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/preview-before-execute/typescript/src/server.ts",
+      "blob_sha": "5ff5edd1012d014fb1ace3658e00da21b952195d",
+      "size": 8505
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/progressive-disclosure/csharp/EndpointTools.cs",
+      "blob_sha": "b369c4b0e9f238c8d5b8b7b8a629850d701741b0",
+      "size": 10187
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/progressive-disclosure/csharp/Manifest.cs",
+      "blob_sha": "c29e88165ea73346047760d8015ab9d9f1dc4f0f",
+      "size": 4927
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/progressive-disclosure/csharp/Program.cs",
+      "blob_sha": "86bc6d85af4fcbdf673af4920586237078df13a3",
+      "size": 1530
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/progressive-disclosure/csharp/SimulatedApi.cs",
+      "blob_sha": "269e8d8423269ff84873686ae8ebfd566c451c03",
+      "size": 26439
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/progressive-disclosure/python/http_server.py",
+      "blob_sha": "56030ec28d3c7327fb9592695285ec77487a8bb0",
+      "size": 225
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/progressive-disclosure/python/server.py",
+      "blob_sha": "961862803325302be3a6a4fb5a13a5219955964b",
+      "size": 33684
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/progressive-disclosure/typescript/src/api.ts",
+      "blob_sha": "7b169e289b76ce230de535f29f264952ce093702",
+      "size": 18698
+    },
+    {
+      "chapter": 5,
+      "path": "chapter05/progressive-disclosure/typescript/src/server.ts",
+      "blob_sha": "d6863b1e647d16b1a9f52315f7fdd11f40aa47a2",
+      "size": 13144
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/mrtr-client/check-bounds.sh",
+      "blob_sha": "a62e3915da99d6b086d806285d01f97e034bde2c",
+      "size": 5176
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/mrtr-client/csharp/DemoServer/Program.cs",
+      "blob_sha": "0c22c8a3efda66afbf634bbc97469e8466bc0885",
+      "size": 11504
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/mrtr-client/csharp/MrtrClient/InputHandler.cs",
+      "blob_sha": "2f1b3de3eca63abc403c0068de36eddf4780b57f",
+      "size": 16341
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/mrtr-client/csharp/MrtrClient/ManualLoop.cs",
+      "blob_sha": "646cdc46d611cb04afe9b8297ef68c7ef00318c8",
+      "size": 7014
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/mrtr-client/csharp/MrtrClient/Program.cs",
+      "blob_sha": "c96fff8012dab7d3c259233b857c4853eb7af122",
+      "size": 6432
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/mrtr-client/python/demo_server.py",
+      "blob_sha": "f3a811b5ed35a4b75867d05179b86882e59bb6d2",
+      "size": 9128
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/mrtr-client/python/input_handler.py",
+      "blob_sha": "c6a6cdadf3f6d8131f7c6942147679872d5f50cd",
+      "size": 12107
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/mrtr-client/python/mrtr_client.py",
+      "blob_sha": "52c1a64ea780cc2cd321ed277ce81a67d345fe87",
+      "size": 7283
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/mrtr-client/python/native.py",
+      "blob_sha": "a665b229a5a265f3cbd7b7eca7245c23f8723b29",
+      "size": 3689
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/mrtr-client/typescript/src/demo-server.ts",
+      "blob_sha": "b88440af7eb1c409089083e73c0fb011af056002",
+      "size": 6962
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/mrtr-client/typescript/src/input-handler.ts",
+      "blob_sha": "7f40faab6e97127709bf44c6383bf24bab0edbb6",
+      "size": 11776
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/mrtr-client/typescript/src/mrtr-client.ts",
+      "blob_sha": "150f060b6565a07b7bb6e73293ca2521a84404f0",
+      "size": 6796
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/mrtr-client/typescript/src/native.ts",
+      "blob_sha": "99e51f615ce42547b9c0aa91846dd792804cbd5d",
+      "size": 3580
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/schema-mapping/csharp/DemoServer/Program.cs",
+      "blob_sha": "b85537c487c2982ea869f72e11ea2ae0fbbea937",
+      "size": 8626
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/schema-mapping/csharp/MapTools/Program.cs",
+      "blob_sha": "41a932f5865ae706e10703a9a84d90d4c8e08136",
+      "size": 21599
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/schema-mapping/python/demo_server.py",
+      "blob_sha": "f0ebd0108319f25969cfd7b89223ed66a8d19316",
+      "size": 6825
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/schema-mapping/python/map_tools.py",
+      "blob_sha": "24c16c7f3ed749a2af9df7f94d951ed6e20db6de",
+      "size": 17946
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/schema-mapping/typescript/src/demo-server.ts",
+      "blob_sha": "f6c7a61c2afe1c69ffa15634fd221eaad8d902df",
+      "size": 5708
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/schema-mapping/typescript/src/map-tools.ts",
+      "blob_sha": "2d8f15dd1b05a1a947d80039ad633f621d3026ed",
+      "size": 16275
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/task-injection/csharp/ReportServer/Program.cs",
+      "blob_sha": "a1fd1a048a36374587346728cc8885eb8ba321a8",
+      "size": 2706
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/task-injection/csharp/TaskInjectionHost/Program.cs",
+      "blob_sha": "7609324fbc1741b1328e712947022470240b09c1",
+      "size": 12391
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/task-injection/csharp/TaskInjectionHost/ScriptedChatClient.cs",
+      "blob_sha": "1c5526abce8faee84ec6cb859f39a9dc394003f8",
+      "size": 4866
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/task-injection/python/host.py",
+      "blob_sha": "ab49b4d6f3a76d3ddc4f53772bfd255089b9baa0",
+      "size": 10596
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/task-injection/python/report_server.py",
+      "blob_sha": "9a3262ac9791da5b730e0168101929c20816e94b",
+      "size": 2244
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/task-injection/python/scripted_chat_model.py",
+      "blob_sha": "b62862e4f5c9f3eda5622c57f76fc5220a1791b8",
+      "size": 4856
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/task-injection/typescript/src/host.ts",
+      "blob_sha": "1e9948f2cb0925f1ef1d1bfa719d94bbe327512c",
+      "size": 10693
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/task-injection/typescript/src/report-server.ts",
+      "blob_sha": "cd8f79e337ba80f8d590d26e9e7e422cab573deb",
+      "size": 2620
+    },
+    {
+      "chapter": 6,
+      "path": "chapter06/task-injection/typescript/src/scripted-chat-model.ts",
+      "blob_sha": "aa5e9f509a66fee8ddc542c7159df07a2d9932f8",
+      "size": 4651
+    },
+    {
+      "chapter": 7,
+      "path": "chapter07/health-dashboard/src/server.ts",
+      "blob_sha": "527eccefdd8913ff503072e1939c2d8b5cbf81cf",
+      "size": 4071
+    },
+    {
+      "chapter": 7,
+      "path": "chapter07/health-dashboard/src/view/dashboard.ts",
+      "blob_sha": "ab3ed2816fec26cc79deb80c389f691ec2807092",
+      "size": 3631
+    },
+    {
+      "chapter": 7,
+      "path": "chapter07/tasks-polling/csharp-client/Program.cs",
+      "blob_sha": "9062b80381084a1edf631853668813831d9d796b",
+      "size": 3653
+    },
+    {
+      "chapter": 7,
+      "path": "chapter07/tasks-polling/csharp/Program.cs",
+      "blob_sha": "c94d3a17e37b700efdd7712a04b90ad88828fccf",
+      "size": 1675
+    },
+    {
+      "chapter": 9,
+      "path": "chapter09/stepup-client/csharp/FakeAuthServer/Program.cs",
+      "blob_sha": "3e3ade21091a39540af47cfeea1c4e25dddf686a",
+      "size": 3079
+    },
+    {
+      "chapter": 9,
+      "path": "chapter09/stepup-client/csharp/ReportsServer/Program.cs",
+      "blob_sha": "a90440f00cb8dee81eb09a90e5121355b91c311b",
+      "size": 6823
+    },
+    {
+      "chapter": 9,
+      "path": "chapter09/stepup-client/csharp/StepUpClient/Program.cs",
+      "blob_sha": "ccfd064236577147c1e0c7c8564cd20ae9ad73d7",
+      "size": 11776
+    },
+    {
+      "chapter": 9,
+      "path": "chapter09/token-validation/csharp/Program.cs",
+      "blob_sha": "204637441d987d101ec627e5671de82d9bce0f0c",
+      "size": 9853
+    },
+    {
+      "chapter": 9,
+      "path": "chapter09/token-validation/csharp/ReportTools.cs",
+      "blob_sha": "c2ed8cabac3018d4f1c474a83181b4653fd9b069",
+      "size": 1650
+    },
+    {
+      "chapter": 10,
+      "path": "chapter10/eval-harness/csharp/DocsServer/DocsTools.cs",
+      "blob_sha": "fe10804481b9b83675d60ae6faf296b59cc4e988",
+      "size": 4779
+    },
+    {
+      "chapter": 10,
+      "path": "chapter10/eval-harness/csharp/DocsServer/Program.cs",
+      "blob_sha": "5ed568581d90e7efb2e51e7dfe6c216e256da466",
+      "size": 761
+    },
+    {
+      "chapter": 10,
+      "path": "chapter10/eval-harness/csharp/DocsServer/ToolOrder.cs",
+      "blob_sha": "92236951b9490b6a966fa76b258dc9108d869f8f",
+      "size": 1288
+    },
+    {
+      "chapter": 10,
+      "path": "chapter10/eval-harness/csharp/EvalHarness/EvalTasks.cs",
+      "blob_sha": "a5cc3933bd4e07fb3e270223c77d76bb1544cc06",
+      "size": 6389
+    },
+    {
+      "chapter": 10,
+      "path": "chapter10/eval-harness/csharp/EvalHarness/MockToolSurface.cs",
+      "blob_sha": "24c74248448820a0dac1f612c1a7d3a8d7666de6",
+      "size": 3028
+    },
+    {
+      "chapter": 10,
+      "path": "chapter10/eval-harness/csharp/EvalHarness/Program.cs",
+      "blob_sha": "0fc0e9b14d09b0f9de0962f40bd05d5d09813305",
+      "size": 11602
+    },
+    {
+      "chapter": 10,
+      "path": "chapter10/eval-harness/csharp/EvalHarness/ScriptedChatClient.cs",
+      "blob_sha": "2420af27ecd83da59e99ae013a95fd9e7ba5398f",
+      "size": 5433
+    },
+    {
+      "chapter": 10,
+      "path": "chapter10/eval-harness/typescript/src/eval.ts",
+      "blob_sha": "5bb0cc091d64867da9dc1d9b401ad7b4c38c4b1f",
+      "size": 3763
+    },
+    {
+      "chapter": 10,
+      "path": "chapter10/mcp-proxy/csharp/Program.cs",
+      "blob_sha": "e8483a6a4a947da569eadf6debb889caf2160f2a",
+      "size": 6582
+    },
+    {
+      "chapter": 10,
+      "path": "chapter10/mcp-proxy/demo.sh",
+      "blob_sha": "9a71f8a9a0fbae13ec22bd721f0a58cd59b50654",
+      "size": 3380
+    },
+    {
+      "chapter": 10,
+      "path": "chapter10/otel-wiring/csharp/ArchiveTools.cs",
+      "blob_sha": "8d41cc264826b626a93874765eb4c8f65cc18496",
+      "size": 2055
+    },
+    {
+      "chapter": 10,
+      "path": "chapter10/otel-wiring/csharp/Program.cs",
+      "blob_sha": "02117fbdee134b781f1bcbe31fad4057fbf0af94",
+      "size": 7147
+    },
+    {
+      "chapter": 12,
+      "path": "chapter12/agent-as-mcp/python/server.py",
+      "blob_sha": "53a970442d77e950fc9f082db865de07cd77cdc0",
+      "size": 1534
+    },
+    {
+      "chapter": 12,
+      "path": "chapter12/channel-pattern/csharp/ChannelHost/Program.cs",
+      "blob_sha": "daaaa92be2322633716164ae4dd8843b999fe15d",
+      "size": 8544
+    },
+    {
+      "chapter": 12,
+      "path": "chapter12/channel-pattern/csharp/ChannelHost/ScriptedChatClient.cs",
+      "blob_sha": "6b38faee1501aef867c9cc3aa85989004919d475",
+      "size": 2222
+    },
+    {
+      "chapter": 12,
+      "path": "chapter12/channel-pattern/csharp/ChannelServer/Program.cs",
+      "blob_sha": "f309a4ed17ffb3b5d211ac0a5261d3e9f7f2f9f4",
+      "size": 6310
+    },
+    {
+      "chapter": 12,
+      "path": "chapter12/channel-pattern/csharp/Chat/Program.cs",
+      "blob_sha": "7282cd6e86928f1e0bda15efe78c73d2de6fc23a",
+      "size": 1771
+    }
+  ]
+}

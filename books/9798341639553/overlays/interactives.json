@@ -1,0 +1,249 @@
+[
+  {
+    "anchor": "book:9798341639553/ch01.html#id9",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch01.html#id9",
+        "covers": "ch. 1 › The Model Context Protocol’s Role in Agentic AI"
+      }
+    ],
+    "block": {
+      "type": "widget",
+      "name": "mxn-connectors",
+      "title": "M × N connectors",
+      "params": {
+        "m": 3,
+        "n": 4
+      },
+      "cite": {
+        "chapter": 1,
+        "section": "Agentic AI and MCP",
+        "heading": "The Model Context Protocol's Role in Agentic AI"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch07.html#id88",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch07.html#id88",
+        "covers": "ch. 7 › Keeping Your Server Secure › The Lethal Trifecta"
+      }
+    ],
+    "block": {
+      "type": "tool",
+      "tool": "trifecta_check",
+      "title": "Lethal Trifecta check",
+      "description": "Describe a tool, workflow or whole server. Get whether the trifecta is complete, which capability to remove, and the layer 1, 2 and 3 mitigations the chapter pairs with it.",
+      "fields": [
+        {
+          "name": "privateData",
+          "label": "Reads private data",
+          "type": "select",
+          "default": "yes",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "untrustedContent",
+          "label": "Ingests untrusted content",
+          "type": "select",
+          "default": "yes",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "thirdParties",
+          "label": "Communicates with third parties",
+          "type": "select",
+          "default": "yes",
+          "options": [
+            "no",
+            "yes"
+          ]
+        }
+      ],
+      "cite": {
+        "chapter": 7,
+        "section": "Keeping Your Server Secure",
+        "heading": "The Lethal Trifecta"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch07.html#id89",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch07.html#id89",
+        "covers": "ch. 7 › Keeping Your Server Secure › MCP Colors"
+      }
+    ],
+    "block": {
+      "type": "tool",
+      "tool": "mcp_color",
+      "title": "MCP Colors label",
+      "description": "Label one tool on its own: red for untrusted content, blue for critical actions. The tool warns when a server would mix the two.",
+      "fields": [
+        {
+          "name": "untrustedContent",
+          "label": "Handles untrusted content",
+          "type": "select",
+          "default": "yes",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "criticalAction",
+          "label": "Takes a critical action",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "serverHasRed",
+          "label": "Server already has a red tool",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "serverHasBlue",
+          "label": "Server already has a blue tool",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        }
+      ],
+      "cite": {
+        "chapter": 7,
+        "section": "Keeping Your Server Secure",
+        "heading": "MCP Colors"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch08.html#id94",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch08.html#id94",
+        "covers": "ch. 8 › The Foundation of MCP Transports: Messaging with JSON-RPC › Response Messages"
+      }
+    ],
+    "block": {
+      "type": "widget",
+      "name": "json-rpc-classifier",
+      "title": "JSON-RPC message classifier",
+      "cite": {
+        "chapter": 8,
+        "section": "The Foundation of MCP Transports: Messaging with JSON-RPC",
+        "heading": "Response Messages"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch08.html#id140",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch08.html#id140",
+        "covers": "ch. 8 › Transports: Built-in and Custom › The Right Transport for Your Use Case"
+      }
+    ],
+    "block": {
+      "type": "tool",
+      "tool": "transport_pick",
+      "title": "Transport picker",
+      "description": "Answer the questions from Table 8-3. Get stdio or Streamable HTTP, the rows that decided it, and the security checklist for that transport.",
+      "fields": [
+        {
+          "name": "remote",
+          "label": "Runs remotely or needs network exposure",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "auth",
+          "label": "Needs authentication",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "scale",
+          "label": "Needs horizontal scaling",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "lowLatency",
+          "label": "Sub-millisecond latency is critical",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "production",
+          "label": "Production deployment",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        }
+      ],
+      "cite": {
+        "chapter": 8,
+        "section": "Transports: Built-in and Custom",
+        "heading": "The Right Transport for Your Use Case"
+      }
+    }
+  },
+  {
+    "anchor": "book:9798341639553/ch09.html#id122",
+    "sources": [
+      {
+        "locator": "book:9798341639553/ch09.html#id122",
+        "covers": "ch. 9 › MCP Extensions › MCP Tasks"
+      }
+    ],
+    "block": {
+      "type": "widget",
+      "name": "task-state-machine",
+      "title": "Task state machine",
+      "cite": {
+        "chapter": 9,
+        "section": "MCP Extensions",
+        "heading": "MCP Tasks"
+      }
+    }
+  }
+]

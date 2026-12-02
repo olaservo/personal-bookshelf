@@ -1,0 +1,315 @@
+[
+  {
+    "anchor": "book:9781806025831/ch03#h2_65",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch03#h2_65",
+        "covers": "ch. 3 › 3.4.4 Choosing a freshness strategy"
+      }
+    ],
+    "block": {
+      "type": "tool",
+      "tool": "freshness_pick",
+      "title": "Resource freshness plan",
+      "description": "Describe a resource. Get its shape (template or static), cacheScope, a ttlMs guide, and whether it needs notifications or digests, as the chapter layers them.",
+      "fields": [
+        {
+          "name": "parameterized",
+          "label": "Addressed by an open-ended URI (IDs, dates, queries)",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "changeRate",
+          "label": "Changes",
+          "type": "select",
+          "default": "occasionally",
+          "options": [
+            "rarely",
+            "occasionally",
+            "constantly"
+          ]
+        },
+        {
+          "name": "immediate",
+          "label": "Clients must see changes at once",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "perCaller",
+          "label": "Varies by caller",
+          "type": "select",
+          "default": "unsure",
+          "options": [
+            "no",
+            "yes",
+            "unsure"
+          ]
+        },
+        {
+          "name": "consistentSet",
+          "label": "Part of a set read together",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "interim",
+          "label": "An interim or retry result in a multi round-trip exchange",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        }
+      ],
+      "cite": {
+        "chapter": 3,
+        "section": "Resources and Application-Controlled Context",
+        "heading": "3.4.4 Choosing a freshness strategy"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch04#h2_90",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch04#h2_90",
+        "covers": "ch. 4 › 4.6.1 Error codes"
+      }
+    ],
+    "block": {
+      "type": "widget",
+      "name": "json-rpc-classifier",
+      "title": "JSON-RPC message classifier",
+      "cite": {
+        "chapter": 4,
+        "section": "Transport and Communication",
+        "heading": "4.6.1 Error codes"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch05#h2_127",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch05#h2_127",
+        "covers": "ch. 5 › 5.1.5 Choosing an approach"
+      }
+    ],
+    "block": {
+      "type": "tool",
+      "tool": "wrap_approach",
+      "title": "API wrapping approach",
+      "description": "Describe the API you want to wrap. Get progressive disclosure, one tool per endpoint, logical operations or a hybrid, with the trade-offs the chapter gives.",
+      "fields": [
+        {
+          "name": "apiSize",
+          "label": "API size",
+          "type": "select",
+          "default": "large",
+          "options": [
+            "small",
+            "medium",
+            "large"
+          ]
+        },
+        {
+          "name": "complexPayloads",
+          "label": "Deeply nested request bodies",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "changesOften",
+          "label": "API changes often",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "workflowsKnown",
+          "label": "User workflows known in advance",
+          "type": "select",
+          "default": "yes",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "perEndpointControl",
+          "label": "Auth or audit needs one tool per endpoint",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "prototype",
+          "label": "Quick first version",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "openEnded",
+          "label": "Model must combine operations you did not plan",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "metadataAutomated",
+          "label": "Endpoint metadata generated automatically",
+          "type": "select",
+          "default": "yes",
+          "options": [
+            "no",
+            "yes"
+          ]
+        }
+      ],
+      "cite": {
+        "chapter": 5,
+        "section": "Building MCP Servers",
+        "heading": "5.1.5 Choosing an approach"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch07#h1_228",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch07#h1_228",
+        "covers": "ch. 7 › 7.3 The Tasks extension"
+      }
+    ],
+    "block": {
+      "type": "widget",
+      "name": "task-state-machine",
+      "title": "Task state machine",
+      "cite": {
+        "chapter": 7,
+        "section": "Extensions and MCP Apps",
+        "heading": "7.3 The Tasks extension"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch09#h2_374",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch09#h2_374",
+        "covers": "ch. 9 › 9.7.5 Choosing an auth strategy"
+      }
+    ],
+    "block": {
+      "type": "tool",
+      "tool": "auth_strategy",
+      "title": "Auth strategy",
+      "description": "Describe the server and its clients. Get the client-to-server grant, client registration advice, the downstream path, and the rules that hold on every path.",
+      "fields": [
+        {
+          "name": "deployment",
+          "label": "Deployment",
+          "type": "select",
+          "default": "remote or beyond a trust boundary",
+          "options": [
+            "local stdio, single user",
+            "internal network, known clients, low sensitivity",
+            "remote or beyond a trust boundary"
+          ]
+        },
+        {
+          "name": "prototype",
+          "label": "Prototype",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "userPresent",
+          "label": "A user is present",
+          "type": "select",
+          "default": "yes",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "enterpriseSso",
+          "label": "Enterprise-managed users (SSO)",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "mixedClients",
+          "label": "Several kinds of clients (users, enterprise, services)",
+          "type": "select",
+          "default": "no",
+          "options": [
+            "no",
+            "yes"
+          ]
+        },
+        {
+          "name": "downstream",
+          "label": "Downstream access as the user",
+          "type": "select",
+          "default": "none",
+          "options": [
+            "none",
+            "same IdP or exchange configured",
+            "another organization's IdP",
+            "OAuth, no exchange set up",
+            "needs a browser step",
+            "PAT or API key only",
+            "no OAuth at all"
+          ]
+        }
+      ],
+      "cite": {
+        "chapter": 9,
+        "section": "Authentication and Authorization",
+        "heading": "9.7.5 Choosing an auth strategy"
+      }
+    }
+  }
+]

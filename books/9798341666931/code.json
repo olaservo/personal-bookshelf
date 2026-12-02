@@ -1,0 +1,221 @@
+{
+  "repo": "Nicolepcx/ai-agents-the-definitive-guide",
+  "commit": "a1ff481c87cc3784c9c920c8e315b3341f57e563",
+  "license": null,
+  "permission": {
+    "locator": "book:9798341666931/preface01.html#id191",
+    "covers": "Preface › Using Code Examples"
+  },
+  "files": [
+    {
+      "chapter": 1,
+      "path": "CH01/ch01_code_examples.ipynb",
+      "blob_sha": "84f1ad33d38ebbfccf2b449d22497c0e908fd212",
+      "size": 38103
+    },
+    {
+      "chapter": 2,
+      "path": "CH02/ch02_CoT.ipynb",
+      "blob_sha": "ee57c886e0e57f307b66b930c99cd1d62fb380f5",
+      "size": 60152
+    },
+    {
+      "chapter": 2,
+      "path": "CH02/ch02_hierarchical_agent_teams.ipynb",
+      "blob_sha": "9ecee3ced82cd7e0bc34ec1c4d8a091ae4ae2d76",
+      "size": 141392
+    },
+    {
+      "chapter": 2,
+      "path": "CH02/ch02_HITL.ipynb",
+      "blob_sha": "b294b344a8758ce56d8ec93e98b8ce9a678df274",
+      "size": 51399
+    },
+    {
+      "chapter": 2,
+      "path": "CH02/ch02_react.ipynb",
+      "blob_sha": "720ecda488ae09e40456baf7c3e7419d8c7cf5c3",
+      "size": 39219
+    },
+    {
+      "chapter": 2,
+      "path": "CH02/ch02_swarms.ipynb",
+      "blob_sha": "fa3b5a580573d663c5e6babb5f744d2758ce00d7",
+      "size": 305055
+    },
+    {
+      "chapter": 2,
+      "path": "CH02/ch02_ToT.ipynb",
+      "blob_sha": "b62feaafeeb04cb4cc364b59a3c38e66e05fa5cf",
+      "size": 49465
+    },
+    {
+      "chapter": 3,
+      "path": "CH03/ch03_ART_RULER.ipynb",
+      "blob_sha": "d770276f85d5d5c3f2dcacb5683dd1f8f89ff5eb",
+      "size": 493149
+    },
+    {
+      "chapter": 3,
+      "path": "CH03/ch03_RULER_cat_poems.ipynb",
+      "blob_sha": "7e3535876d8d5b45bfac07bbffa4ddbf2d8fba6e",
+      "size": 35146
+    },
+    {
+      "chapter": 3,
+      "path": "CH03/ch03_TreeQuest.ipynb",
+      "blob_sha": "6b48d7df671b890e4a03f8631da17a0053ef2807",
+      "size": 30450
+    },
+    {
+      "chapter": 4,
+      "path": "CH04/ch04_supervisor_agent_team.ipynb",
+      "blob_sha": "bac5f71523919f3e17e7ec442ab2a5f5f3dab850",
+      "size": 97983
+    },
+    {
+      "chapter": 5,
+      "path": "CH05/ch05_deep_agents.ipynb",
+      "blob_sha": "1453c425f15c9402e1c0a1317e19307359b09967",
+      "size": 26380
+    },
+    {
+      "chapter": 5,
+      "path": "CH05/ch05_mcp_langgraph.ipynb",
+      "blob_sha": "7613f6c3bd89bda1d4a75ff52a058a866af987c5",
+      "size": 65327
+    },
+    {
+      "chapter": 5,
+      "path": "CH05/ch05_product_reliability_rule.ipynb",
+      "blob_sha": "2971f368ea2c5529b79edc2cbc071df5591320ac",
+      "size": 32566
+    },
+    {
+      "chapter": 5,
+      "path": "CH05/ch05_pydantic_agent_consistency.ipynb",
+      "blob_sha": "405fb972a6a203fe5b9c8fd9444287e76e8e094a",
+      "size": 71205
+    },
+    {
+      "chapter": 6,
+      "path": "ch06/ch06_A2A_MCP_Governed.ipynb",
+      "blob_sha": "aea80417dda3a02cd3ebc597b17f1f2533f65f2c",
+      "size": 136610
+    },
+    {
+      "chapter": 6,
+      "path": "ch06/ch06_langgraph_E2B.ipynb",
+      "blob_sha": "a6ea9b6577512c4da275ddd7fd5aee575d8706c8",
+      "size": 159756
+    },
+    {
+      "chapter": 6,
+      "path": "ch06/ch06_MCP_server_composio.ipynb",
+      "blob_sha": "2f8e1dfa68db3f44b59156408976e7e5b0ec37d2",
+      "size": 59458
+    },
+    {
+      "chapter": 6,
+      "path": "ch06/ch06_programmatic_tool_calling_monty.ipynb",
+      "blob_sha": "83eccb2d12e430a0fcdb5cc2a481775c5f6f0177",
+      "size": 26612
+    },
+    {
+      "chapter": 7,
+      "path": "ch07/ch07_hardening_backbone.ipynb",
+      "blob_sha": "9bced79e94ac86aea8a586da952b77acb16af635",
+      "size": 67824
+    },
+    {
+      "chapter": 7,
+      "path": "ch07/ch07_inference_backends.ipynb",
+      "blob_sha": "2c00e5748d38d77053dcfe9425ec6d50612df481",
+      "size": 70222
+    },
+    {
+      "chapter": 7,
+      "path": "ch07/ch07_model_fallback.ipynb",
+      "blob_sha": "83c6fa083f904fe3bd36449ea247a68383e224c9",
+      "size": 120900
+    },
+    {
+      "chapter": 8,
+      "path": "ch08/ch08_eval_harness.ipynb",
+      "blob_sha": "f1aa1b96fd80ccac7aa36e7f436eefa5e75068b6",
+      "size": 79073
+    },
+    {
+      "chapter": 8,
+      "path": "ch08/ch08_OWASP_ASI_2026.ipynb",
+      "blob_sha": "75c8230c342432a9228129cb4acc523c48f13d87",
+      "size": 1019389
+    },
+    {
+      "chapter": 9,
+      "path": "ch09/ch09_agentvista.ipynb",
+      "blob_sha": "8f2f902dfbe13b1a907471dc696cd414e90b4e97",
+      "size": 1140933
+    },
+    {
+      "chapter": 9,
+      "path": "ch09/ch09_example_external_evaluation_pipelines_Langfuse.ipynb",
+      "blob_sha": "ed6dc461a2e21ce2dd8c16077ffa243ab17f8ea0",
+      "size": 726518
+    },
+    {
+      "chapter": 9,
+      "path": "ch09/ch09_example_external_evaluation_pipelines_langsmith.ipynb",
+      "blob_sha": "a58d215f22e15eae16d5a42c714a83e20db10509",
+      "size": 727005
+    },
+    {
+      "chapter": 9,
+      "path": "ch09/ch09_ruler_trace_answer_ranking_langsmith.ipynb",
+      "blob_sha": "5a7822f7644a4043ff2319b2b854bbc998c21f9f",
+      "size": 39677
+    },
+    {
+      "chapter": 10,
+      "path": "ch10/ch10_agent_memory_langgraph.ipynb",
+      "blob_sha": "1a11d437a824765d5edff9ababa7ea1cf29ae15f",
+      "size": 123053
+    },
+    {
+      "chapter": 10,
+      "path": "ch10/ch10_memory_no_memory.ipynb",
+      "blob_sha": "c253048790ef7d4949cde24c81e8b88e09583083",
+      "size": 17523
+    },
+    {
+      "chapter": 10,
+      "path": "ch10/ch10_memory_topologies.ipynb",
+      "blob_sha": "de44255f909e4e6821a80878ae02134ad0df989e",
+      "size": 8135
+    },
+    {
+      "chapter": 11,
+      "path": "ch11/ch11_agent_cost_estimator_based_on_topology.ipynb",
+      "blob_sha": "366f3d46d187a369735e8507df168d4bfd345619",
+      "size": 203959
+    },
+    {
+      "chapter": 11,
+      "path": "ch11/ch11_memoizing_swarm_research_engine.ipynb",
+      "blob_sha": "f52967a7b82db91f555e693f50e0fbfa9cdd3416",
+      "size": 603338
+    },
+    {
+      "chapter": 11,
+      "path": "ch11/ch11_memory_footprint_throughput_and_GPU_requirements.ipynb",
+      "blob_sha": "117101a56042abbc7886c3b4a2922e419f7c6d39",
+      "size": 67287
+    },
+    {
+      "chapter": 12,
+      "path": "ch12/ch12_LlamaFirewall.ipynb",
+      "blob_sha": "e76b055b4ae1be1d5b4d3fc16452d64b911fd809",
+      "size": 157059
+    }
+  ]
+}

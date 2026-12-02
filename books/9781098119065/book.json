@@ -1,0 +1,729 @@
+{
+  "format": "oreilly-bookshelf/bundle@0",
+  "isbn": "9781098119065",
+  "origin": "community",
+  "authored_by": "Ola Hungerford (https://github.com/olaservo)",
+  "license": "CC-BY-4.0 (this bundle only; the book is not ours to license)",
+  "metadata": {
+    "title": "Designing Data-Intensive Applications",
+    "authors": [
+      "Martin Kleppmann",
+      "Chris Riccomini"
+    ],
+    "publisher": "O'Reilly Media, Inc.",
+    "date": "2026-02-18",
+    "language": "en",
+    "rights": {
+      "copyright_year": 2026,
+      "copyright_holder": "Martin Kleppmann and Chris Riccomini",
+      "isbn": "978-1-098-11906-5",
+      "license": "All rights reserved"
+    }
+  },
+  "source": {
+    "hash": "5dc11eecec36195911f3ac63268e175375a428251e67194b7ab309af068d42f5",
+    "date": "2026-02-18",
+    "identifier": "9781449373320",
+    "signed": false
+  },
+  "policy": {
+    "source": "assumed",
+    "basis": "Our reading of the rights posture in skillbook-examples/ddia-v2/ATTRIBUTION.md. The publisher has not stated a policy.",
+    "permitted": [
+      "summaries in our own words",
+      "quizzes",
+      "rule tools",
+      "navigation skills",
+      "citations by locator"
+    ],
+    "not_permitted": [
+      "redistributing book text or figures"
+    ],
+    "verbatim_limit_words": 12
+  },
+  "chapters": [
+    {
+      "locator": "book:9781098119065/preface01.html#preface",
+      "title": "Preface",
+      "units": [
+        {
+          "locator": "book:9781098119065/preface01.html#preface",
+          "title": "Preface",
+          "hash": "58006eb7043d1e2a09a645356d8a4fd6d62b3b5bdf032c935388a4aa4872fc3b"
+        },
+        {
+          "locator": "book:9781098119065/preface01.html#id585",
+          "title": "Who Should Read This Book?",
+          "hash": "6103fe30f5d299a9ca3fddc019b427ae7249130eeb359a10da29495bf3bca9f9"
+        },
+        {
+          "locator": "book:9781098119065/preface01.html#id586",
+          "title": "What’s New in the Second Edition?",
+          "hash": "31bc66f0d6085c11b67e106f7891cb7a6aadb077a86fb8861e8d6b06395d723f"
+        },
+        {
+          "locator": "book:9781098119065/preface01.html#id587",
+          "title": "References and Further Reading",
+          "hash": "72f7de7e2400df80ce5f13e12315921a542915080a557ca85da8fe7c224ae014"
+        },
+        {
+          "locator": "book:9781098119065/preface01.html#id588",
+          "title": "Conventions Used in This Book",
+          "hash": "8d5f40c05ada1d5b4ad7cc2329566c0d77f9db88f2150b552bbe55f94c9ed585"
+        },
+        {
+          "locator": "book:9781098119065/preface01.html#id589",
+          "title": "O’Reilly Online Learning",
+          "hash": "e159d6eca96929f61b265cc6ab7c4f135913dad01e50d74d5cf741749b3af42d"
+        },
+        {
+          "locator": "book:9781098119065/preface01.html#id590",
+          "title": "How to Contact Us",
+          "hash": "7a4cbd9679c7ebf33bcfa2ff082fec116bf5fafbf2be504f30ed490933c3c8d3"
+        },
+        {
+          "locator": "book:9781098119065/preface01.html#id591",
+          "title": "Acknowledgments",
+          "hash": "08a4a25384004a5705b431ea3693feebfb92faa539b39f03eb6da35a6a8c334f"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/ch01.html#ch_tradeoffs",
+      "number": 1,
+      "title": "Trade-Offs in Data Systems Architecture",
+      "units": [
+        {
+          "locator": "book:9781098119065/ch01.html#ch_tradeoffs",
+          "title": "Trade-Offs in Data Systems Architecture",
+          "hash": "64076f235e212f89a041417724fa7c3423b55730826aff655bf592fcf19dec69"
+        },
+        {
+          "locator": "book:9781098119065/ch01.html#sec_introduction_analytics",
+          "title": "Operational Versus Analytical Systems",
+          "hash": "d82f614ccc04b09d985813547b770d713002dcb7928b20c10609e8eb76f8c352"
+        },
+        {
+          "locator": "book:9781098119065/ch01.html#sec_introduction_cloud",
+          "title": "Cloud Versus Self-Hosting",
+          "hash": "706e96fd63e015beffbccc1330ebfbc0060343cc99ff514031c93e838c3fd4da"
+        },
+        {
+          "locator": "book:9781098119065/ch01.html#sec_introduction_distributed",
+          "title": "Distributed Versus Single-Node Systems",
+          "hash": "dfd63b70660abebae7a8b3afe9d5b527f97efa84f094d66cd010844d86753ddf"
+        },
+        {
+          "locator": "book:9781098119065/ch01.html#sec_introduction_compliance",
+          "title": "Data Systems, Law, and Society",
+          "hash": "435cf66c2f5670cb10571c03e2de3490dde844d465c91eba23c562e403bfb6a9"
+        },
+        {
+          "locator": "book:9781098119065/ch01.html#id592",
+          "title": "Summary",
+          "hash": "f08a5fe7a7f66ad6bcb40da218f94b32c0796c0fddc923667072288bec7c5a93"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/ch02.html#ch_nonfunctional",
+      "number": 2,
+      "title": "Defining Nonfunctional Requirements",
+      "units": [
+        {
+          "locator": "book:9781098119065/ch02.html#ch_nonfunctional",
+          "title": "Defining Nonfunctional Requirements",
+          "hash": "cf12498321018b5076cd5f12b4d3a05eac1740637c367ce333603e7444833f97"
+        },
+        {
+          "locator": "book:9781098119065/ch02.html#sec_introduction_twitter",
+          "title": "Case Study: Social Network Home Timelines",
+          "hash": "43b995c43f6b7956627f73b02cbeab3715e0b47ec071d10f54d36fe6aa5f5479"
+        },
+        {
+          "locator": "book:9781098119065/ch02.html#sec_introduction_percentiles",
+          "title": "Describing Performance",
+          "hash": "19d6dcaf99da0cfb872e0b2e4a8c579c4a7d8383190b076a4b1ba68118d0f3be"
+        },
+        {
+          "locator": "book:9781098119065/ch02.html#sec_introduction_reliability",
+          "title": "Reliability and Fault Tolerance",
+          "hash": "c2f74edd34e605ce0261299c8ce1964abc9f64241e9ccca645f6b7b34d96573e"
+        },
+        {
+          "locator": "book:9781098119065/ch02.html#sec_introduction_scalability",
+          "title": "Scalability",
+          "hash": "bb7209c5d3c5dd3aec1b4ab1819d56b1bfe220ee9fb64cd3b5b607649c72565b"
+        },
+        {
+          "locator": "book:9781098119065/ch02.html#sec_introduction_maintainability",
+          "title": "Maintainability",
+          "hash": "17348d608061a199d6367a2599c3b5f488df5d2c34fecfa4a51e5005ba40f219"
+        },
+        {
+          "locator": "book:9781098119065/ch02.html#sec_introduction_summary",
+          "title": "Summary",
+          "hash": "d532ee4b964167f96780a48b9bdaf127a2bf60edeb5b18e46a76a5cbff5d69c0"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/ch03.html#ch_datamodels",
+      "number": 3,
+      "title": "Data Models and Query Languages",
+      "units": [
+        {
+          "locator": "book:9781098119065/ch03.html#ch_datamodels",
+          "title": "Data Models and Query Languages",
+          "hash": "b03ca0d63fe96666a9ae80107d4ace236a74a0c9cf77eef018f23e1c4e890657"
+        },
+        {
+          "locator": "book:9781098119065/ch03.html#sec_datamodels_history",
+          "title": "Relational Versus Document Models",
+          "hash": "ae2f82849a0fcb87f4df9c52adaeca21e0169c8ceed0d5c29a5ca936eec14941"
+        },
+        {
+          "locator": "book:9781098119065/ch03.html#sec_datamodels_graph",
+          "title": "Graph-Like Data Models",
+          "hash": "7dc81a313f012994d1146eff2193bfcb0b2b586fe24c7238d4c1c615351d0f67"
+        },
+        {
+          "locator": "book:9781098119065/ch03.html#sec_datamodels_events",
+          "title": "Event Sourcing and CQRS",
+          "hash": "a2218c91328b6400bf9ad7ed99f6411b66edbac33f0efad1105630e9c7100115"
+        },
+        {
+          "locator": "book:9781098119065/ch03.html#sec_datamodels_dataframes",
+          "title": "DataFrames, Matrices, and Arrays",
+          "hash": "93d0770f93e82cef370028a3ba5704979d520b732d31ba5b0a4cf249fc7023fe"
+        },
+        {
+          "locator": "book:9781098119065/ch03.html#id66",
+          "title": "Summary",
+          "hash": "7ceba8fcaac0fa6939b1923620ae9d6684e178e308decc7b8083ef02fef9d476"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/ch04.html#ch_storage",
+      "number": 4,
+      "title": "Storage and Retrieval",
+      "units": [
+        {
+          "locator": "book:9781098119065/ch04.html#ch_storage",
+          "title": "Storage and Retrieval",
+          "hash": "cf8df942ac5d42b712472d728392a68e9bad8848fa78a117a3b8f27ef7f4aed2"
+        },
+        {
+          "locator": "book:9781098119065/ch04.html#sec_storage_oltp",
+          "title": "Storage and Indexing for OLTP",
+          "hash": "e45418c128b670372aebe07fa100c3c1c748c4fd83a3a3d2f3ba356cbf908cca"
+        },
+        {
+          "locator": "book:9781098119065/ch04.html#sec_storage_analytics",
+          "title": "Data Storage for Analytics",
+          "hash": "b70e1353ef0a937e60fdd6dc6361e549d992dada2a85856e1d484763e41f3970"
+        },
+        {
+          "locator": "book:9781098119065/ch04.html#sec_storage_multidimensional",
+          "title": "Multidimensional and Full-Text Indexes",
+          "hash": "a353719b0da353bf9a3f00b5d0a3803261c1938c3ed322e6ac258e896aee043c"
+        },
+        {
+          "locator": "book:9781098119065/ch04.html#id95",
+          "title": "Summary",
+          "hash": "88958b876751931e744c5c6f10fb06d548e55945225b8a8133468cb0534c8d49"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/ch05.html#ch_encoding",
+      "number": 5,
+      "title": "Encoding and Evolution",
+      "units": [
+        {
+          "locator": "book:9781098119065/ch05.html#ch_encoding",
+          "title": "Encoding and Evolution",
+          "hash": "51c520389e118a4f9278ebc59d35d21117b38d55970324571001493479dd4377"
+        },
+        {
+          "locator": "book:9781098119065/ch05.html#sec_encoding_formats",
+          "title": "Formats for Encoding Data",
+          "hash": "434b56f4f50683fbd64fe16e1ba45fc543fa09d49654ed0ccf1881c4305a6693"
+        },
+        {
+          "locator": "book:9781098119065/ch05.html#sec_encoding_dataflow",
+          "title": "Modes of Dataflow",
+          "hash": "9084faa7009694d86e21adbde2026d0eda9cca032262afba84828e51d1961fff"
+        },
+        {
+          "locator": "book:9781098119065/ch05.html#id405",
+          "title": "Summary",
+          "hash": "9e9c0a53a601a5dd8adc65fe5082b571d9da2d5bed915d22971d5a8e5a02fbce"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/ch06.html#ch_replication",
+      "number": 6,
+      "title": "Replication",
+      "units": [
+        {
+          "locator": "book:9781098119065/ch06.html#ch_replication",
+          "title": "Replication",
+          "hash": "298c3018036e940e127913128cda1134792e14f63546325fc77a62942c4a139a"
+        },
+        {
+          "locator": "book:9781098119065/ch06.html#sec_replication_leader",
+          "title": "Single-Leader Replication",
+          "hash": "26c6c4f2c805a584ac810cd826a54c346291ccd9b5da37016748e2607d7e98e3"
+        },
+        {
+          "locator": "book:9781098119065/ch06.html#sec_replication_multi_leader",
+          "title": "Multi-Leader Replication",
+          "hash": "f21b0de3a9c278e8e26488dd45a20308646beb221454a0ef9bb2f187dd3c80ec"
+        },
+        {
+          "locator": "book:9781098119065/ch06.html#sec_replication_leaderless",
+          "title": "Leaderless Replication",
+          "hash": "5947bd2614105d192318f0fa2af5816c5009f048aa1355b2281d0343b5a2b035"
+        },
+        {
+          "locator": "book:9781098119065/ch06.html#id156",
+          "title": "Summary",
+          "hash": "8caaed8828542a362d1a59bcfbcd4fb0f43f7bdaf9655152d621e8434639986c"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/ch07.html#ch_sharding",
+      "number": 7,
+      "title": "Sharding",
+      "units": [
+        {
+          "locator": "book:9781098119065/ch07.html#ch_sharding",
+          "title": "Sharding",
+          "hash": "74e8febeebb76518989fe5d23d0cadf1fd7c21105a2517cdda00a9912d8c729c"
+        },
+        {
+          "locator": "book:9781098119065/ch07.html#sec_sharding_reasons",
+          "title": "Pros and Cons of Sharding",
+          "hash": "589023fd931a6727e72a3f720dfd08a31d9ae8c2850096ec08cee7b084d2931f"
+        },
+        {
+          "locator": "book:9781098119065/ch07.html#sec_sharding_multitenancy",
+          "title": "Sharding for Multitenancy",
+          "hash": "59c70803fcf39e967e94e83ce4563c16189edca41582c6d6037e139db6dba80d"
+        },
+        {
+          "locator": "book:9781098119065/ch07.html#sec_sharding_key_value",
+          "title": "Sharding of Key-Value Data",
+          "hash": "afd1c360c1acd51f20172bd8ba7f932d67bbb3adf5392b6aee06adf812e09dea"
+        },
+        {
+          "locator": "book:9781098119065/ch07.html#sec_sharding_routing",
+          "title": "Request Routing",
+          "hash": "d0b4ad5097123d111aa3d65a190c0bf22d4f86378e48a7e8f411401c5a9b42e5"
+        },
+        {
+          "locator": "book:9781098119065/ch07.html#sec_sharding_secondary_indexes",
+          "title": "Sharding and Secondary Indexes",
+          "hash": "c4c2222f45edabf2780ad9ab8d9817b37ff60eb0741f5c3e56331dc6a15ac1d2"
+        },
+        {
+          "locator": "book:9781098119065/ch07.html#id173",
+          "title": "Summary",
+          "hash": "4727eb7fc80341072fdd9b8bf17d24a97d4ae2fff9dc5522bbbd03dadfbcfaab"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/ch08.html#ch_transactions",
+      "number": 8,
+      "title": "Transactions",
+      "units": [
+        {
+          "locator": "book:9781098119065/ch08.html#ch_transactions",
+          "title": "Transactions",
+          "hash": "689e122a4b88a1db3db1b504d686d902b4cde91939781f328be7a375516015f4"
+        },
+        {
+          "locator": "book:9781098119065/ch08.html#sec_transactions_overview",
+          "title": "What Exactly Is a Transaction?",
+          "hash": "959b4f043987de59b7b955fd755735bf4d58dc53c18addb85235e4163d0270ce"
+        },
+        {
+          "locator": "book:9781098119065/ch08.html#sec_transactions_isolation_levels",
+          "title": "Weak Isolation Levels",
+          "hash": "03966fc6db931e80be423b385549ea8b2974d2e924b31fd8001bab3c086492a7"
+        },
+        {
+          "locator": "book:9781098119065/ch08.html#sec_transactions_serializability",
+          "title": "Serializability",
+          "hash": "32fb4e0246ad2ebb00f32657fa7512d410808bc2444ae7e1d6ca0ab34644c1b6"
+        },
+        {
+          "locator": "book:9781098119065/ch08.html#sec_transactions_distributed",
+          "title": "Distributed Transactions",
+          "hash": "208d5bc0b05427d0602f6f7fe7ebe7e20280f0cd04594e7ea64d7eba0b5cc6ab"
+        },
+        {
+          "locator": "book:9781098119065/ch08.html#id226",
+          "title": "Summary",
+          "hash": "87f60d6bc2fdf04a8dab46ead96342a20575a8f832478b4335a4399f3684ca45"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/ch09.html#ch_distributed",
+      "number": 9,
+      "title": "The Trouble with Distributed Systems",
+      "units": [
+        {
+          "locator": "book:9781098119065/ch09.html#ch_distributed",
+          "title": "The Trouble with Distributed Systems",
+          "hash": "35e89186a5739f837fcea2cb2c2573fe32ba4273d5fbde35d4e61204b58ad9c3"
+        },
+        {
+          "locator": "book:9781098119065/ch09.html#sec_distributed_partial_failure",
+          "title": "Faults and Partial Failures",
+          "hash": "4d5b4b10cf6040f54afcb33bed5b9841ca410253642bdca43249f9db2c3ca5b2"
+        },
+        {
+          "locator": "book:9781098119065/ch09.html#sec_distributed_networks",
+          "title": "Unreliable Networks",
+          "hash": "be9f257fd28c6a76658dd077d7203a2447089292ad50e3c6d94cc20d888691ee"
+        },
+        {
+          "locator": "book:9781098119065/ch09.html#sec_distributed_clocks",
+          "title": "Unreliable Clocks",
+          "hash": "f9f42b1671c70f7585ab612e3fb29ebcbdb7e4f8701067e0e4bc9160e57ee4d4"
+        },
+        {
+          "locator": "book:9781098119065/ch09.html#sec_distributed_truth",
+          "title": "Knowledge, Truth, and Lies",
+          "hash": "ba3254d80a711fa73dda951291b0274bc72e2862fd2caadcb452b4b74ae071d6"
+        },
+        {
+          "locator": "book:9781098119065/ch09.html#id260",
+          "title": "Summary",
+          "hash": "163fada13f33c4e1d212326b269c38387016f338227f8d54691b4f27a09f965d"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/ch10.html#ch_consistency",
+      "number": 10,
+      "title": "Consistency and Consensus",
+      "units": [
+        {
+          "locator": "book:9781098119065/ch10.html#ch_consistency",
+          "title": "Consistency and Consensus",
+          "hash": "d1096fa085baf3962f5ddbc918a779d67cf04e7ee8066774b7fea90f281293b8"
+        },
+        {
+          "locator": "book:9781098119065/ch10.html#sec_consistency_linearizability",
+          "title": "Linearizability",
+          "hash": "0186e1c0746b243f90736a98e159953e508544bf7d263089f83553081deb30de"
+        },
+        {
+          "locator": "book:9781098119065/ch10.html#sec_consistency_logical",
+          "title": "ID Generators and Logical Clocks",
+          "hash": "6087cfa06db6a31f12679146fe000ff5f11f4b53de4c71b37ccb2d6e3f3c896d"
+        },
+        {
+          "locator": "book:9781098119065/ch10.html#sec_consistency_consensus",
+          "title": "Consensus",
+          "hash": "17ff4f0a16c2721e09113779473ab49188674914c5909fb716d478f4aedab92e"
+        },
+        {
+          "locator": "book:9781098119065/ch10.html#id288",
+          "title": "Summary",
+          "hash": "c61bda6d941afc8a21e6ad0bdcc5803788c486c5d07ba9b7bde6890cd14a9c96"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/ch11.html#ch_batch",
+      "number": 11,
+      "title": "Batch Processing",
+      "units": [
+        {
+          "locator": "book:9781098119065/ch11.html#ch_batch",
+          "title": "Batch Processing",
+          "hash": "926b5ec8b38c1e39e0220afa398937be7fa2974ed4575e2461ca1312270abe17"
+        },
+        {
+          "locator": "book:9781098119065/ch11.html#sec_batch_unix",
+          "title": "Batch Processing with Unix Tools",
+          "hash": "c034f1e703d5e393189508705c9d90cb3a45330770c2116c2bc50d338e8de9b2"
+        },
+        {
+          "locator": "book:9781098119065/ch11.html#sec_batch_distributed",
+          "title": "Batch Processing in Distributed Systems",
+          "hash": "e4ab94e0169978b2b19546c86b379d230017d1d4115cb14517cd04877f71a7d5"
+        },
+        {
+          "locator": "book:9781098119065/ch11.html#id437",
+          "title": "Batch Processing Models",
+          "hash": "0757c3def41eb4c1e2e49009465936692b00d3e1fe5efc107014cb97ab8b2da1"
+        },
+        {
+          "locator": "book:9781098119065/ch11.html#sec_batch_output",
+          "title": "Batch Use Cases",
+          "hash": "83cd81f016a68377e4a7fa1e96f2fcaaa11115342ee280737f92a3b8bc230b59"
+        },
+        {
+          "locator": "book:9781098119065/ch11.html#id310",
+          "title": "Summary",
+          "hash": "f1e2d8205e11422a943e76ba6be7181de730c61f19f683da18912014e66dd53f"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/ch12.html#ch_stream",
+      "number": 12,
+      "title": "Stream Processing",
+      "units": [
+        {
+          "locator": "book:9781098119065/ch12.html#ch_stream",
+          "title": "Stream Processing",
+          "hash": "ae10866079ce9b5396caa6121389bf871f2aa696675b7602e5ba4dbade4a14eb"
+        },
+        {
+          "locator": "book:9781098119065/ch12.html#sec_stream_transmit",
+          "title": "Transmitting Event Streams",
+          "hash": "573c625bc55ae2c4655e51fb28612b0ab86ed77a72e15c2345cbb12339ed6bcc"
+        },
+        {
+          "locator": "book:9781098119065/ch12.html#sec_stream_databases",
+          "title": "Databases and Streams",
+          "hash": "0bda3c245ac012e93d41aa14bf6a645c11df78e69df4158705040dc016073cbb"
+        },
+        {
+          "locator": "book:9781098119065/ch12.html#sec_stream_processing",
+          "title": "Processing Streams",
+          "hash": "fa5778c06622afa95b52f743e2cde412ce1565635bf85ec2342aa85e9e0b5517"
+        },
+        {
+          "locator": "book:9781098119065/ch12.html#id351",
+          "title": "Summary",
+          "hash": "378e0a93149a9ecbcccd10e9b836851912470139c8aabc0b42a197a57d23cb4d"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/ch13.html#ch_philosophy",
+      "number": 13,
+      "title": "A Philosophy of Streaming Systems",
+      "units": [
+        {
+          "locator": "book:9781098119065/ch13.html#ch_philosophy",
+          "title": "A Philosophy of Streaming Systems",
+          "hash": "c95b0b51efdaebc37981e13ade14fd13ade8793aac31414e63a021b67c98e30f"
+        },
+        {
+          "locator": "book:9781098119065/ch13.html#sec_future_integration",
+          "title": "Data Integration",
+          "hash": "b489d2f3cc05b91838b5dc93cfef29a50205da56e52018c255bdb7e56e393859"
+        },
+        {
+          "locator": "book:9781098119065/ch13.html#sec_future_unbundling",
+          "title": "Unbundling Databases",
+          "hash": "618f6e00b44a1258d74ea134d3ab064c0fd489689898252135422397dc854dad"
+        },
+        {
+          "locator": "book:9781098119065/ch13.html#sec_future_correctness",
+          "title": "Aiming for Correctness",
+          "hash": "d0ee59a87ac3000cdbed601443c99dd392920d64ce6c5f583d9b78f9d680f503"
+        },
+        {
+          "locator": "book:9781098119065/ch13.html#id595",
+          "title": "Summary",
+          "hash": "a9202548b028ce3c7d995dec5675599570a0a97917f6b561a330bbfd8a7ba067"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/ch14.html#ch_ethics",
+      "number": 14,
+      "title": "Doing the Right Thing",
+      "units": [
+        {
+          "locator": "book:9781098119065/ch14.html#ch_ethics",
+          "title": "Doing the Right Thing",
+          "hash": "0e5d676138a3fa915c61f786c4c1a24caa4f9a4c2a4b961e55e135cdb4f716b5"
+        },
+        {
+          "locator": "book:9781098119065/ch14.html#id389",
+          "title": "Predictive Analytics",
+          "hash": "a74e10fabb889f316d603fb98a857dff5b31ef12d9d8e9f0c97e3ebd91fb3607"
+        },
+        {
+          "locator": "book:9781098119065/ch14.html#id393",
+          "title": "Privacy and Tracking",
+          "hash": "e350c5ed950acb498f6b372afd7e3eaffc5e05489fdcfb0f4df617bfdeea54c6"
+        },
+        {
+          "locator": "book:9781098119065/ch14.html#id596",
+          "title": "Summary",
+          "hash": "6d14e38efd37412d9cb397140dea1fb3ff77c19edb02ab795d57b2f2b7d2a9fe"
+        }
+      ]
+    },
+    {
+      "locator": "book:9781098119065/glossary01.html#ch_glossary",
+      "title": "Glossary",
+      "units": [
+        {
+          "locator": "book:9781098119065/glossary01.html#ch_glossary",
+          "title": "Glossary",
+          "hash": "06f7e4d58037be1b6d2abde5c3b8d6a24a9f0fa524d3f3b0b6a3e05b43a79b7d"
+        }
+      ]
+    }
+  ],
+  "derivation": [
+    {
+      "step": "summarize",
+      "at": "2026-07-12",
+      "by": "claude",
+      "inputs": [
+        {
+          "file": "skillbook designing-data-intensive-applications/INDEX.md",
+          "sha256": "165fc6724f6547f2b94a21846ac9c4219be9fe883f27c198993f87e7722af0ce"
+        },
+        {
+          "source": "sha256:5dc11eecec36195911f3ac63268e175375a428251e67194b7ab309af068d42f5"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "index.md",
+          "sha256": "29c9f18378ee29a33ff46df6ab5628f12d9b08c936039bd18082f6b4a0293b48"
+        }
+      ],
+      "note": "Chapter summaries written by Claude when the skillbook was built (model id not recorded), migrated by oreilly-bookshelf/derive 0.1.0 on 2026-09-28. Section units have no summary yet."
+    },
+    {
+      "step": "summarize",
+      "at": "2026-09-28T01:13:25.113Z",
+      "by": {
+        "model": "claude-sonnet-5",
+        "prompt_sha256": "b128a0d6b893ba7a00daf079312a6b820b4ded9450844008022cd525e7be50c2"
+      },
+      "inputs": [
+        {
+          "source": "sha256:5dc11eecec36195911f3ac63268e175375a428251e67194b7ab309af068d42f5"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "index.md",
+          "sha256": "69ef7df2ea38c2d24704f0b095fb886cc1a781daf1db80d65cacb15c6d32a5d3"
+        }
+      ],
+      "note": "70 unit summaries by claude-sonnet-5 via oreilly-bookshelf/derive 0.1.0, one call per unit, effort medium. Entries carry the model id and prompt hash."
+    },
+    {
+      "step": "author",
+      "at": "2026-09-28T02:23:33.924Z",
+      "by": "Ola Hungerford (https://github.com/olaservo)",
+      "inputs": [
+        {
+          "source": "sha256:5dc11eecec36195911f3ac63268e175375a428251e67194b7ab309af068d42f5"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "extensions/isolation-diagnostic.ts",
+          "sha256": "260db92e46cf5c62288a1d66f1eec9da9e1e45209ee82b867d774b47f698e30d"
+        },
+        {
+          "file": "extensions/quorum-check.ts",
+          "sha256": "f4ae966a2d0afd8a742fbe69dcea74cf96b44f8918e87bc8cc9308f27897afaa"
+        },
+        {
+          "file": "overlays/interactives.json",
+          "sha256": "beba6cc3931572b0dce578b07af603c34b94184b547da91160a878a412c2e418"
+        },
+        {
+          "file": "overlays/quizzes.json",
+          "sha256": "196cd426f0daeae198d4cf33df1717682765f7d03454391660b56b8f649ba572"
+        }
+      ],
+      "note": "Overlays, quizzes and extensions written with Claude in earlier sessions, migrated from data/overlays and data/extensions.ts at dee325b with anchors converted to locators."
+    },
+    {
+      "step": "author",
+      "at": "2026-09-28T13:54:24.372Z",
+      "by": "Ola Hungerford (https://github.com/olaservo)",
+      "inputs": [
+        {
+          "source": "sha256:5dc11eecec36195911f3ac63268e175375a428251e67194b7ab309af068d42f5"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "skills/designing-data-intensive-applications/SKILL.md",
+          "sha256": "aa746dcae6d6523cf58b5596fc5078eff5277a0adadf80d63e28707932b0588f"
+        }
+      ],
+      "note": "Navigation skill written with Claude (claude-opus-5-5) on 2026-09-28. It routes by locator through this server's book:// resources."
+    },
+    {
+      "step": "author",
+      "at": "2026-10-25T17:58:15.539Z",
+      "by": "Claude Opus 5.5 for Ola Hungerford",
+      "inputs": [
+        {
+          "source": "sha256:5dc11eecec36195911f3ac63268e175375a428251e67194b7ab309af068d42f5"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "skills/designing-data-intensive-applications/SKILL.md",
+          "sha256": "d83ea230b8127dbcd58f69b0fb2c0ea6216078a6de134f88562337b8c7cc8fa2"
+        }
+      ],
+      "note": "Skill step 3 asks for the publisher's attribution line"
+    },
+    {
+      "step": "author",
+      "at": "2026-10-29T04:30:23.404Z",
+      "by": "Ola Hungerford",
+      "inputs": [
+        {
+          "source": "sha256:5dc11eecec36195911f3ac63268e175375a428251e67194b7ab309af068d42f5"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "skills/designing-data-intensive-applications/SKILL.md",
+          "sha256": "f37849025c564ac78cca0ccd5feb835dcf827fe96a8526fa12e83a97f09f37ec"
+        }
+      ],
+      "note": "metadata.sources flattened to a string for the SDK skills extension"
+    },
+    {
+      "step": "ingest",
+      "at": "2026-11-27T12:56:37.481Z",
+      "by": {
+        "tool": "personal-bookshelf/derive",
+        "version": "0.1.0"
+      },
+      "inputs": [
+        {
+          "source": "sha256:5dc11eecec36195911f3ac63268e175375a428251e67194b7ab309af068d42f5"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "book.json#chapters",
+          "sha256": "3e320418a226ccabb9df44d4d535a93cfa3feff9fe5fa055b5898809c55791a6"
+        }
+      ],
+      "note": "OPF identifier 9781449373320 is not this edition's ISBN; ISBN taken from the catalog."
+    }
+  ]
+}

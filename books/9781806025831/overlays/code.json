@@ -1,0 +1,155 @@
+[
+  {
+    "anchor": "book:9781806025831/ch01#h1_13",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9781806025831/preface#s-download-the-example-code-files",
+        "covers": "Preface › To get the most out of this book › Download the example code files"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 1",
+      "text": "3 examples in PacktPublishing/The-MCP-Engineer-Handbook",
+      "html": "<ul><li>client: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter01/client\">GitHub</a></li><li>http server: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter01/http-server\">GitHub</a></li><li>stdio server: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter01/stdio-server\">GitHub</a></li></ul><small>From PacktPublishing/The-MCP-Engineer-Handbook at 69a5f17, MIT license. Use follows that license and the book's Download the example code files section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch02#h1_26",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9781806025831/preface#s-download-the-example-code-files",
+        "covers": "Preface › To get the most out of this book › Download the example code files"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 2",
+      "text": "1 example in PacktPublishing/The-MCP-Engineer-Handbook",
+      "html": "<ul><li>long running operation: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter02/long-running-operation\">GitHub</a></li></ul><small>From PacktPublishing/The-MCP-Engineer-Handbook at 69a5f17, MIT license. Use follows that license and the book's Download the example code files section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch03#h1_49",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9781806025831/preface#s-download-the-example-code-files",
+        "covers": "Preface › To get the most out of this book › Download the example code files"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 3",
+      "text": "4 examples in PacktPublishing/The-MCP-Engineer-Handbook",
+      "html": "<ul><li>demo resource server: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter03/demo-resource-server\">GitHub</a></li><li>model resource client: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter03/model-resource-client\">GitHub</a></li><li>resource client host: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter03/resource-client-host\">GitHub</a></li><li>resource link client: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter03/resource-link-client\">GitHub</a></li></ul><small>From PacktPublishing/The-MCP-Engineer-Handbook at 69a5f17, MIT license. Use follows that license and the book's Download the example code files section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch05#h1_106",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9781806025831/preface#s-download-the-example-code-files",
+        "covers": "Preface › To get the most out of this book › Download the example code files"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 5",
+      "text": "6 examples in PacktPublishing/The-MCP-Engineer-Handbook",
+      "html": "<ul><li>completions: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter05/completions\">GitHub</a></li><li>csharp filters: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter05/csharp-filters\">GitHub</a></li><li>low level handlers: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter05/low-level-handlers\">GitHub</a></li><li>mcpb bundle: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter05/mcpb-bundle\">GitHub</a></li><li>preview before execute: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter05/preview-before-execute\">GitHub</a></li><li>progressive disclosure: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter05/progressive-disclosure\">GitHub</a></li></ul><small>From PacktPublishing/The-MCP-Engineer-Handbook at 69a5f17, MIT license. Use follows that license and the book's Download the example code files section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch06#h1_151",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9781806025831/preface#s-download-the-example-code-files",
+        "covers": "Preface › To get the most out of this book › Download the example code files"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 6",
+      "text": "3 examples in PacktPublishing/The-MCP-Engineer-Handbook",
+      "html": "<ul><li>mrtr client: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter06/mrtr-client\">GitHub</a></li><li>schema mapping: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter06/schema-mapping\">GitHub</a></li><li>task injection: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter06/task-injection\">GitHub</a></li></ul><small>From PacktPublishing/The-MCP-Engineer-Handbook at 69a5f17, MIT license. Use follows that license and the book's Download the example code files section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch07#h1_218",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9781806025831/preface#s-download-the-example-code-files",
+        "covers": "Preface › To get the most out of this book › Download the example code files"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 7",
+      "text": "2 examples in PacktPublishing/The-MCP-Engineer-Handbook",
+      "html": "<ul><li>health dashboard: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter07/health-dashboard\">GitHub</a></li><li>tasks polling: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter07/tasks-polling\">GitHub</a></li></ul><small>From PacktPublishing/The-MCP-Engineer-Handbook at 69a5f17, MIT license. Use follows that license and the book's Download the example code files section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch09#h1_319",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9781806025831/preface#s-download-the-example-code-files",
+        "covers": "Preface › To get the most out of this book › Download the example code files"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 9",
+      "text": "2 examples in PacktPublishing/The-MCP-Engineer-Handbook",
+      "html": "<ul><li>stepup client: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter09/stepup-client\">GitHub</a></li><li>token validation: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter09/token-validation\">GitHub</a></li></ul><small>From PacktPublishing/The-MCP-Engineer-Handbook at 69a5f17, MIT license. Use follows that license and the book's Download the example code files section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch10#h1_377",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9781806025831/preface#s-download-the-example-code-files",
+        "covers": "Preface › To get the most out of this book › Download the example code files"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 10",
+      "text": "3 examples in PacktPublishing/The-MCP-Engineer-Handbook",
+      "html": "<ul><li>eval harness: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter10/eval-harness\">GitHub</a></li><li>mcp proxy: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter10/mcp-proxy\">GitHub</a></li><li>otel wiring: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter10/otel-wiring\">GitHub</a></li></ul><small>From PacktPublishing/The-MCP-Engineer-Handbook at 69a5f17, MIT license. Use follows that license and the book's Download the example code files section.</small>"
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch12#h1_447",
+    "position": "start",
+    "sources": [
+      {
+        "locator": "book:9781806025831/preface#s-download-the-example-code-files",
+        "covers": "Preface › To get the most out of this book › Download the example code files"
+      }
+    ],
+    "block": {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Code for chapter 12",
+      "text": "2 examples in PacktPublishing/The-MCP-Engineer-Handbook",
+      "html": "<ul><li>agent as mcp: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter12/agent-as-mcp\">GitHub</a></li><li>channel pattern: <a href=\"https://github.com/PacktPublishing/The-MCP-Engineer-Handbook/tree/69a5f178a98b23399ee8b0e3d3df963c7eb1ae80/chapter12/channel-pattern\">GitHub</a></li></ul><small>From PacktPublishing/The-MCP-Engineer-Handbook at 69a5f17, MIT license. Use follows that license and the book's Download the example code files section.</small>"
+    }
+  }
+]

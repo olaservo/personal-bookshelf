@@ -1,0 +1,7 @@
+[project]
+name = "personal-bookshelf-sign"
+version = "0.1.0"
+description = "Signs a book bundle with a detached C2PA manifest (bundle.c2pa) and verifies it"
+# 3.11 is the oldest Python release with more than six months of support left (EOL 2027-10-31).
+requires-python = ">=3.11"
+dependencies = ["c2pa-python>=0.37.8"]

@@ -1,0 +1,627 @@
+{
+  "format": "oreilly-bookshelf/bundle@0",
+  "isbn": "9798341639553",
+  "origin": "community",
+  "authored_by": "Ola Hungerford (https://github.com/olaservo)",
+  "license": "CC-BY-4.0 (this bundle only; the book is not ours to license)",
+  "metadata": {
+    "title": "AI Agents with MCP",
+    "authors": [
+      "Kyle Stratis"
+    ],
+    "publisher": "O'Reilly Media, Inc.",
+    "date": "2026-09-23",
+    "language": "en",
+    "rights": {
+      "copyright_year": 2026,
+      "copyright_holder": "Stratis Data Labs, LLC",
+      "isbn": "979-8-341-63955-3",
+      "license": "All rights reserved"
+    }
+  },
+  "source": {
+    "hash": "43875d4c9cbe396c8df688dc58d2bf6a19820c40e14c86aa1480b2974408c2d1",
+    "date": "2026-09-23",
+    "identifier": "979-8-341-63955-3",
+    "signed": false
+  },
+  "policy": {
+    "source": "assumed",
+    "basis": "Our reading of the rights posture in skillbook-examples/ddia-v2/ATTRIBUTION.md. The publisher has not stated a policy.",
+    "permitted": [
+      "summaries in our own words",
+      "quizzes",
+      "rule tools",
+      "navigation skills",
+      "citations by locator"
+    ],
+    "not_permitted": [
+      "redistributing book text or figures"
+    ],
+    "verbatim_limit_words": 12,
+    "code": {
+      "source": "publisher",
+      "basis": "The repo's MIT license, and the book's Using Code Examples section (book:9798341639553/preface01.html#id2).",
+      "permitted": [
+        "anything the MIT license allows, keeping its notice",
+        "answering a question by citing the book and quoting example code"
+      ],
+      "not_permitted": [
+        "removing the license notice"
+      ]
+    }
+  },
+  "chapters": [
+    {
+      "locator": "book:9798341639553/preface01.html#id1",
+      "title": "Preface",
+      "units": [
+        {
+          "locator": "book:9798341639553/preface01.html#id1",
+          "title": "Preface",
+          "hash": "8b328e04779fefef92b7b3f407a3ba0c95b417d384367aa82a3587935f805c07"
+        },
+        {
+          "locator": "book:9798341639553/preface01.html#id199",
+          "title": "Conventions Used in This Book",
+          "hash": "cb6d2f7dd06c99b1978aa21082fea20fa53cc354601338530095b25ef9bde1ba"
+        },
+        {
+          "locator": "book:9798341639553/preface01.html#id2",
+          "title": "Using Code Examples",
+          "hash": "7cfd874e8d2d14d21fa1eb629ad65e36729579c0934432d9cdcd9b4fcff2d5c9"
+        },
+        {
+          "locator": "book:9798341639553/preface01.html#id200",
+          "title": "O’Reilly Online Learning",
+          "hash": "e159d6eca96929f61b265cc6ab7c4f135913dad01e50d74d5cf741749b3af42d"
+        },
+        {
+          "locator": "book:9798341639553/preface01.html#id3",
+          "title": "How to Contact Us",
+          "hash": "1b76371d757dc46a8e0da3d7ec1d100147680ba3f462cf5bee20da2c5cf4d4e4"
+        },
+        {
+          "locator": "book:9798341639553/preface01.html#id201",
+          "title": "Acknowledgments",
+          "hash": "c6b4371ed2d0c6a4cc4a674292c4093dfc4da7946da932e948be058fbc429890"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341639553/ch01.html#ch01",
+      "number": 1,
+      "title": "Agentic AI and MCP",
+      "units": [
+        {
+          "locator": "book:9798341639553/ch01.html#ch01",
+          "title": "Agentic AI and MCP",
+          "hash": "af16ec35097c9b5b8de7590bf5d7d4c0588558e8a75a29d40732026e90d55377"
+        },
+        {
+          "locator": "book:9798341639553/ch01.html#id5",
+          "title": "What Is an Agent, Anyway?",
+          "hash": "9ef5985981bc2f0e883546d58568b2a4f9d839540dc3afe8f7d84a5c1bbc6a8d"
+        },
+        {
+          "locator": "book:9798341639553/ch01.html#id6",
+          "title": "How Are Agents Used in Generative AI?",
+          "hash": "87bf362d0fc5817935e1a8b0992cb542ff95812b440f46dc8f81a1070ade63c4"
+        },
+        {
+          "locator": "book:9798341639553/ch01.html#id7",
+          "title": "What Do Agents Enable in Generative AI?",
+          "hash": "08770ef8da56def036b852f990c3e5babe280f0e1ef826d75859c5a839f3bfec"
+        },
+        {
+          "locator": "book:9798341639553/ch01.html#id8",
+          "title": "Examples and Use Cases for Agents",
+          "hash": "70fc63dac849be455ede05d336703da0a42c6d4de1960b60a36a135ab966888c"
+        },
+        {
+          "locator": "book:9798341639553/ch01.html#id9",
+          "title": "The Model Context Protocol’s Role in Agentic AI",
+          "hash": "605a0bf436f3e21b1d2ca8b97373f72b5fd89782d1bad05ac171ac1865d69890"
+        },
+        {
+          "locator": "book:9798341639553/ch01.html#id10",
+          "title": "Other Protocols in Agentic AI",
+          "hash": "dd2d7edc87f73c9478852a1b557cae5a6a23c9557524bf766fc0d53cc4a3e196"
+        },
+        {
+          "locator": "book:9798341639553/ch01.html#id202",
+          "title": "Summary",
+          "hash": "26a269ede1525dc55da299f8786605a98a5719fa8311bc1b825a409a466184d5"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341639553/ch02.html#ch02",
+      "number": 2,
+      "title": "An Introduction to the Model Context Protocol",
+      "units": [
+        {
+          "locator": "book:9798341639553/ch02.html#ch02",
+          "title": "An Introduction to the Model Context Protocol",
+          "hash": "cfa34bea35a823039789c47de795ddd49251e67999fd79e7f5828de4f3aa9bb8"
+        },
+        {
+          "locator": "book:9798341639553/ch02.html#the-genesis-of-mcp",
+          "title": "The Genesis of MCP",
+          "hash": "43decb30e6dd5759a3d675074aa4148177f4a90cb873a8e9cf8e3ed32c05a124"
+        },
+        {
+          "locator": "book:9798341639553/ch02.html#id13",
+          "title": "The Problems MCP Addresses",
+          "hash": "c2428114c0d12c6867bd48e4ec056bc2aee1c6c050aa6de1b5fe30aa1aded75c"
+        },
+        {
+          "locator": "book:9798341639553/ch02.html#id17",
+          "title": "Real-World Examples of MCP",
+          "hash": "aa6288ba2da85650c1b12699b8b552b185162b590e65634bbee7f962123bbfa4"
+        },
+        {
+          "locator": "book:9798341639553/ch02.html#id20",
+          "title": "The Architecture of MCP",
+          "hash": "a8726edd6a6b7a9dee7739ab93d5049c723b170576542c27b9c2063e751450e0"
+        },
+        {
+          "locator": "book:9798341639553/ch02.html#id203",
+          "title": "Summary",
+          "hash": "b53eb4533f8546416979df8ef5383717afc78d490ba75e6195dd5bdc3906a6a0"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341639553/ch03.html#ch03",
+      "number": 3,
+      "title": "Making an Intelligent Application Agentic with MCP Clients",
+      "units": [
+        {
+          "locator": "book:9798341639553/ch03.html#ch03",
+          "title": "Making an Intelligent Application Agentic with MCP Clients",
+          "hash": "eaa4075fdd65586bc3924f2ae904f77aff2a10387691eb995322f6999a6aa0a9"
+        },
+        {
+          "locator": "book:9798341639553/ch03.html#id26",
+          "title": "Introducing the Host Application",
+          "hash": "b2eda3f16e8a4b9670f2e6d02cb4abf3b10cfb4587fa07ee661ef5af1458bf4d"
+        },
+        {
+          "locator": "book:9798341639553/ch03.html#id27",
+          "title": "Designing Your First Client",
+          "hash": "fa34aae26b8a46ec2636cc9dad6615f767ca7f40ca828eded08d0d90d5e3f138"
+        },
+        {
+          "locator": "book:9798341639553/ch03.html#id128",
+          "title": "Initializing the Client and Connecting to a Server",
+          "hash": "900bddb4d17045816b90de052d5f96fe2d348096339a607412a06d1b2bda2489"
+        },
+        {
+          "locator": "book:9798341639553/ch03.html#id30",
+          "title": "Interacting with MCP Server Capabilities",
+          "hash": "825074f00e67fd6ffe94ce60c9fe66fd1cd55480cc600bc6e4ff7a93caa41c59"
+        },
+        {
+          "locator": "book:9798341639553/ch03.html#id204",
+          "title": "Summary",
+          "hash": "0d93120ce2aa7c1ab4814df565ac5ed5524e086d12561e3171dfa349de7b60e9"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341639553/ch04.html#ch04",
+      "number": 4,
+      "title": "MCP Clients: Advanced Use and Best Practices",
+      "units": [
+        {
+          "locator": "book:9798341639553/ch04.html#ch04",
+          "title": "MCP Clients: Advanced Use and Best Practices",
+          "hash": "d9fa06c609203ec9b677b73c7068fd7c405b75740fff2e94c5183cf2546ff998"
+        },
+        {
+          "locator": "book:9798341639553/ch04.html#id35",
+          "title": "Providing MCP Client Capabilities",
+          "hash": "570ecae8553cc40fea21990de1c4c438f05c7fb0746baff5f6924f2f5fc7b61b"
+        },
+        {
+          "locator": "book:9798341639553/ch04.html#authorizing_oauth",
+          "title": "Authorizing to Remote Servers with OAuth",
+          "hash": "4a38c359127f84f915f7b25b27315eaf91c23c5d5f3768750bc6ad59d18597a6"
+        },
+        {
+          "locator": "book:9798341639553/ch04.html#id40",
+          "title": "Supporting Multiple Models",
+          "hash": "43db703642074656b21570eac06afce27e81d6d64802ae79c2129ac28798d07f"
+        },
+        {
+          "locator": "book:9798341639553/ch04.html#id41",
+          "title": "Discovering Servers with MCP Registry",
+          "hash": "a7d20aca3e3d3a5f81f18e170bc72837ba541e81661ab528fffda796dd326fa6"
+        },
+        {
+          "locator": "book:9798341639553/ch04.html#using_multiple_servers",
+          "title": "Using Multiple Servers",
+          "hash": "783c13718abfaf0803080ee9d9e0e17ae6f3b65053daee015f0cd320e907a082"
+        },
+        {
+          "locator": "book:9798341639553/ch04.html#id129",
+          "title": "Optimizing Your Tool List with Context Engineering",
+          "hash": "2089bb262e6971e0e495117bbe6f4e52fcdf66eaa018742dea50a3bf8068e1b9"
+        },
+        {
+          "locator": "book:9798341639553/ch04.html#id205",
+          "title": "Following Best Practices",
+          "hash": "b72f6d1056927957fa3bb0dc58c9e8a0e0993fed4149e4f894ea53a0f71bbf3a"
+        },
+        {
+          "locator": "book:9798341639553/ch04.html#id206",
+          "title": "Summary",
+          "hash": "05ec0703b57620fd02bc217ac132eb1f4b3bfbda9a53321d7317f73ff8a1eb1a"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341639553/ch05.html#ch05",
+      "number": 5,
+      "title": "Building MCP Servers: Providing Tools, Prompts, and Resources to Applications",
+      "units": [
+        {
+          "locator": "book:9798341639553/ch05.html#ch05",
+          "title": "Building MCP Servers: Providing Tools, Prompts, and Resources to Applications",
+          "hash": "ccd6930edb5b44e9687e9995db51a5e146d06fcfcc783f25e2be1d5655570eec"
+        },
+        {
+          "locator": "book:9798341639553/ch05.html#id46",
+          "title": "Servers, What Are They Good For?",
+          "hash": "28c6d4d1f462cb3a3b86b784477efc5d2cefec9e57aad9a1edde68ac3c33d7cc"
+        },
+        {
+          "locator": "book:9798341639553/ch05.html#id47",
+          "title": "Connecting Servers to Applications via Transports",
+          "hash": "22fc26cd401ca59c5335b4fa5ffcf7d3da88f89babc31b94ea1875016e600617"
+        },
+        {
+          "locator": "book:9798341639553/ch05.html#id48",
+          "title": "Building Servers with the Python SDK",
+          "hash": "225fe1765a0871d52dcb3a67a4edc75eb33eb6ccea9789801c76c68ff245e49c"
+        },
+        {
+          "locator": "book:9798341639553/ch05.html#server_primitives",
+          "title": "Using Server Primitives: Tools, Prompts, and Resources",
+          "hash": "abbc9d662eb435bd5a1851056d817538c12b5fbf2b4d8abd68360a8c09297f39"
+        },
+        {
+          "locator": "book:9798341639553/ch05.html#id207",
+          "title": "Summary",
+          "hash": "b003109e7a593abfd25d12b19bc10a5700d753a3d246e35ef1b389965ed41860"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341639553/ch06.html#ch06",
+      "number": 6,
+      "title": "Building MCP Servers: Advanced Use with Utilities and Integrating Client Capabilities",
+      "units": [
+        {
+          "locator": "book:9798341639553/ch06.html#ch06",
+          "title": "Building MCP Servers: Advanced Use with Utilities and Integrating Client Capabilities",
+          "hash": "37eddadabd0f786c6cd47bd0eda067be57ecd6cf2264246a8f051009089c70f2"
+        },
+        {
+          "locator": "book:9798341639553/ch06.html#id62",
+          "title": "Using Server Utilities",
+          "hash": "72107f6b6941fab724d98d9d7371ea386dc7ca20bcc35b19287dcbab988a85ce"
+        },
+        {
+          "locator": "book:9798341639553/ch06.html#id142",
+          "title": "Using Client-Provided Capabilities",
+          "hash": "08bc780d0e859faed57d885348d222ac296f6f506a03c20984b4de27d6393f65"
+        },
+        {
+          "locator": "book:9798341639553/ch06.html#id208",
+          "title": "Summary",
+          "hash": "875118ca7b4d17b8d56a7c93d20c9d807b872ad97fbdcd7c5ec03bccbfb4382c"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341639553/ch07.html#ch07",
+      "number": 7,
+      "title": "Testing, Securing, and Sharing Your MCP Server",
+      "units": [
+        {
+          "locator": "book:9798341639553/ch07.html#ch07",
+          "title": "Testing, Securing, and Sharing Your MCP Server",
+          "hash": "2b61805abdca09d9fee6209b732be49bfb087c6681ab9738335d2f4454a4ac89"
+        },
+        {
+          "locator": "book:9798341639553/ch07.html#id143",
+          "title": "Testing Your Server",
+          "hash": "c8fc6b3bca7067d03481420009658f6ad891be5775da6ac41dc5ecad3a449997"
+        },
+        {
+          "locator": "book:9798341639553/ch07.html#id77",
+          "title": "Performing Evaluations",
+          "hash": "61bbac95f2bf4f7efceeaf270bba602a2a811557109811be8ecc4aba7b75e075"
+        },
+        {
+          "locator": "book:9798341639553/ch07.html#server_security",
+          "title": "Keeping Your Server Secure",
+          "hash": "f5c71c20b27dcc6cc50771838e900e3ed5481bb0526e85544c6f9845996ae5ec"
+        },
+        {
+          "locator": "book:9798341639553/ch07.html#sharing_your_server",
+          "title": "Sharing Your Server",
+          "hash": "131c24888987faef4660c52386e4b221306e34ef196a9f7ebaebb4f43b66939f"
+        },
+        {
+          "locator": "book:9798341639553/ch07.html#id210",
+          "title": "Summary",
+          "hash": "c75b5f7dfcf82f22d483df2b5bdec9fc5f7f2f88a6baffac67bd52a31bd0d9ae"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341639553/ch08.html#ch08",
+      "number": 8,
+      "title": "Connecting Clients and Servers: MCP Transports",
+      "units": [
+        {
+          "locator": "book:9798341639553/ch08.html#ch08",
+          "title": "Connecting Clients and Servers: MCP Transports",
+          "hash": "8ca6b6dbefe2cb4d358fb108883e446fc6e8c05d480a5ef5d37a11333300a46b"
+        },
+        {
+          "locator": "book:9798341639553/ch08.html#id92",
+          "title": "The Foundation of MCP Transports: Messaging with JSON-RPC",
+          "hash": "074e51a3e6c97f6ffed27fa3068fa1ec5a1ea3f019aab2d18590ab39b9df8b5f"
+        },
+        {
+          "locator": "book:9798341639553/ch08.html#the_session_object",
+          "title": "The Session Objects",
+          "hash": "f1be750b1ad7f6eb0c783b820488e61007abc12058508ed9d62536ef9d908f32"
+        },
+        {
+          "locator": "book:9798341639553/ch08.html#transports-built-in-and-custom",
+          "title": "Transports: Built-in and Custom",
+          "hash": "05eb86b336194d546e5442548abe07c3c3e85a453160651d1f7ca187cb60407d"
+        },
+        {
+          "locator": "book:9798341639553/ch08.html#id211",
+          "title": "Summary",
+          "hash": "3c4fd63b63140da54ed5f3abbab3e2212f4f59f6fdc218a464aa887dc8024819"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341639553/ch09.html#ch09",
+      "number": 9,
+      "title": "Wrapping Up: Tools to Help You Build, MCP Extensions, and Contributing to MCP",
+      "units": [
+        {
+          "locator": "book:9798341639553/ch09.html#ch09",
+          "title": "Wrapping Up: Tools to Help You Build, MCP Extensions, and Contributing to MCP",
+          "hash": "63610dc7b0782f93feb6585564cbb10f9c976bc4f481bd68928788139f1f5956"
+        },
+        {
+          "locator": "book:9798341639553/ch09.html#id212",
+          "title": "Tools to Help You Build",
+          "hash": "a35d62d38cdfd9f9e840727a60f16e1716a7d40f46641f01d68b27d880888b6d"
+        },
+        {
+          "locator": "book:9798341639553/ch09.html#mcp_extensions",
+          "title": "MCP Extensions",
+          "hash": "616717134c225457fa415e38b072fa9f85abd2e6562b4ee259f79f2f91711de7"
+        },
+        {
+          "locator": "book:9798341639553/ch09.html#id123",
+          "title": "Contributing to MCP",
+          "hash": "de41acf07b32c885bd70a2191c43bde6937a36be493f49ad37a27f7c0b602198"
+        },
+        {
+          "locator": "book:9798341639553/ch09.html#id124",
+          "title": "What Comes Next For MCP?",
+          "hash": "93839811f8ed02b7f4ca6e47f22bb8400a9a2d996554c17a80bde4777131555c"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341639553/app01.html#appendix",
+      "title": "A Refresher on Decorators",
+      "units": [
+        {
+          "locator": "book:9798341639553/app01.html#appendix",
+          "title": "A Refresher on Decorators",
+          "hash": "9ee922c1fa7b28a667dfafb722d90254d8b51785f13fa0e41f6a0017d62951fc"
+        }
+      ]
+    }
+  ],
+  "derivation": [
+    {
+      "step": "summarize",
+      "at": "2026-09-23",
+      "by": "claude",
+      "inputs": [
+        {
+          "file": "skillbook ai-agents-with-mcp/INDEX.md",
+          "sha256": "108c9c945ad01d616907aaf79ee44c5acf5983d47685ec7beda04759cc401302"
+        },
+        {
+          "source": "sha256:43875d4c9cbe396c8df688dc58d2bf6a19820c40e14c86aa1480b2974408c2d1"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "index.md",
+          "sha256": "8d8e747089986a5dead15407a2badb03f84d49bf6296d8cd5943b21d6a1eaee5"
+        }
+      ],
+      "note": "Chapter summaries written by Claude when the skillbook was built (model id not recorded), migrated by oreilly-bookshelf/derive 0.1.0 on 2026-09-28. Section units have no summary yet."
+    },
+    {
+      "step": "summarize",
+      "at": "2026-09-28T01:11:52.337Z",
+      "by": {
+        "model": "claude-sonnet-5",
+        "prompt_sha256": "b128a0d6b893ba7a00daf079312a6b820b4ded9450844008022cd525e7be50c2"
+      },
+      "inputs": [
+        {
+          "source": "sha256:43875d4c9cbe396c8df688dc58d2bf6a19820c40e14c86aa1480b2974408c2d1"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "index.md",
+          "sha256": "9ac39434771c3f469502768a50eb004596ef77a64710c7476c66ce8e262a22fc"
+        }
+      ],
+      "note": "51 unit summaries by claude-sonnet-5 via oreilly-bookshelf/derive 0.1.0, one call per unit, effort medium. Entries carry the model id and prompt hash."
+    },
+    {
+      "step": "author",
+      "at": "2026-09-28T02:23:25.266Z",
+      "by": "Ola Hungerford (https://github.com/olaservo)",
+      "inputs": [
+        {
+          "source": "sha256:43875d4c9cbe396c8df688dc58d2bf6a19820c40e14c86aa1480b2974408c2d1"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "extensions/mcp-color.ts",
+          "sha256": "6cb4c808254536d4dffd727522922f9370171c53bb17fd61c85f6663bab8244f"
+        },
+        {
+          "file": "extensions/transport-pick.ts",
+          "sha256": "5ce5c1d709dc3ca6ced1cb8f539ff088ab5c2b839996c6d1cc7f41ced4c06076"
+        },
+        {
+          "file": "extensions/trifecta-check.ts",
+          "sha256": "b0f6433ba05e81c47f326d05b69e56b2b5ef31c1b17c6ea4aae3505294b3ddaf"
+        },
+        {
+          "file": "overlays/interactives.json",
+          "sha256": "c8c8404ba235683b01289f4a491ae4c580f824ff28da672ebb85953b6e1317a0"
+        },
+        {
+          "file": "overlays/quizzes.json",
+          "sha256": "0cc82307f0586ab7d7666a4078e753b85d7cc508328c44fba3181b8371faf3b2"
+        }
+      ],
+      "note": "Overlays, quizzes and extensions written with Claude in earlier sessions, migrated from data/overlays and data/extensions.ts at dee325b with anchors converted to locators."
+    },
+    {
+      "step": "author",
+      "at": "2026-09-28T13:54:14.761Z",
+      "by": "Ola Hungerford (https://github.com/olaservo)",
+      "inputs": [
+        {
+          "source": "sha256:43875d4c9cbe396c8df688dc58d2bf6a19820c40e14c86aa1480b2974408c2d1"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "skills/ai-agents-with-mcp/SKILL.md",
+          "sha256": "1c96db632379ba948c23416a93ab3300981010f85b25b0ab6d8d25bbf0367b03"
+        }
+      ],
+      "note": "Navigation skill written with Claude (claude-opus-5-5) on 2026-09-28. It routes by locator through this server's book:// resources."
+    },
+    {
+      "step": "author",
+      "at": "2026-10-25T17:58:37.009Z",
+      "by": "Claude Opus 5.5 for Ola Hungerford",
+      "inputs": [
+        {
+          "source": "sha256:43875d4c9cbe396c8df688dc58d2bf6a19820c40e14c86aa1480b2974408c2d1"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "skills/ai-agents-with-mcp/SKILL.md",
+          "sha256": "4218bd7239301c1e9fe57a7290215baae262ff0e48c436fe087bfb0452503acd"
+        }
+      ],
+      "note": "Skill step 3 asks for the publisher's attribution line"
+    },
+    {
+      "step": "code",
+      "at": "2026-10-25T18:20:43.664Z",
+      "by": {
+        "tool": "oreilly-bookshelf/derive",
+        "version": "0.1.0"
+      },
+      "inputs": [
+        {
+          "source": "git:https://github.com/kylestratis/ai_agents_mcp_examples@719c1b711fa3d84c2a75057ed41ac81cc63fcdbc"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "code.json",
+          "sha256": "49bd279725e46c469d41be1ce2bdd03d2022eb59ddb13c4d4a0118c27ccd8635"
+        },
+        {
+          "file": "overlays/code.json",
+          "sha256": "98307f0038fd0c6cf90698a1107959dc60626b921c5fa38ed36363de152718cc"
+        }
+      ]
+    },
+    {
+      "step": "author",
+      "at": "2026-10-25T18:21:03.170Z",
+      "by": "Claude Opus 5.5 for Ola Hungerford",
+      "inputs": [
+        {
+          "source": "sha256:43875d4c9cbe396c8df688dc58d2bf6a19820c40e14c86aa1480b2974408c2d1"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "skills/ai-agents-with-mcp/SKILL.md",
+          "sha256": "5aa5cce00eb5afe845bc2c3dbbd0f4a56cbcfd386ef47c702e49e5a16ba7fcc8"
+        }
+      ],
+      "note": "Skill points to the companion repo's code:// files"
+    },
+    {
+      "step": "author",
+      "at": "2026-10-29T04:30:50.344Z",
+      "by": "Ola Hungerford",
+      "inputs": [
+        {
+          "source": "sha256:43875d4c9cbe396c8df688dc58d2bf6a19820c40e14c86aa1480b2974408c2d1"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "skills/ai-agents-with-mcp/SKILL.md",
+          "sha256": "f13316dd5bfa398a6d79a7d7ee46d149ef177fc91d93cc5fa9607a95d023480a"
+        }
+      ],
+      "note": "metadata.sources flattened to a string for the SDK skills extension"
+    },
+    {
+      "step": "ingest",
+      "at": "2026-11-27T12:56:43.841Z",
+      "by": {
+        "tool": "personal-bookshelf/derive",
+        "version": "0.1.0"
+      },
+      "inputs": [
+        {
+          "source": "sha256:43875d4c9cbe396c8df688dc58d2bf6a19820c40e14c86aa1480b2974408c2d1"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "book.json#chapters",
+          "sha256": "667f91c757d03cc7d9b56df12de687b76a8c376f07fe1ff57b74b22366c3d10c"
+        }
+      ]
+    }
+  ]
+}

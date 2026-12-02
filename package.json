@@ -1,0 +1,45 @@
+{
+  "name": "personal-bookshelf",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "A personal bookshelf MCP App: books you own, read with quizzes, widgets and tools made from them",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && tsc -p tsconfig.server.json && cross-env INPUT=mcp-app.html vite build",
+    "start": "concurrently --raw \"cross-env NODE_ENV=development INPUT=mcp-app.html vite build --watch\" \"tsx watch main.ts\"",
+    "start:stdio": "tsx main.ts --stdio",
+    "typecheck": "tsc --noEmit",
+    "derive": "tsx derive.ts",
+    "trust": "tsx trust.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.128.0",
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@modelcontextprotocol/express": "^2.0.2",
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "fflate": "^0.8.3",
+    "linkedom": "^0.18.13",
+    "pdfjs-dist": "^6.5.438",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.0",
+    "@types/node": "22.19.5",
+    "concurrently": "^9.2.1",
+    "cross-env": "^10.1.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.0.0",
+    "vite-plugin-singlefile": "^2.3.0"
+  }
+}

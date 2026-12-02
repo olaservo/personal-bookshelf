@@ -1,0 +1,1020 @@
+[
+  {
+    "anchor": "book:9781806025831/ch01#h1_25",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch01#h1_20",
+        "covers": "ch. 1 › 1.5 Two layers: Data and transport"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Under the 2026-07-28 revision, how does a server know which protocol version a client speaks and which capabilities it has?",
+      "options": [
+        "The client sends an initialize request first, and the server stores the answer for the rest of the connection.",
+        "The server looks up the Mcp-Session-Id header to find what the client declared earlier.",
+        "Each request carries the version and client capabilities as required fields in its _meta.",
+        "The client must call server/discover before any other request, and the server remembers the result."
+      ],
+      "answer": 2,
+      "explanation": "The modern protocol has no handshake or session, so every request is self-contained and states its own version and capabilities in _meta. server/discover is optional for clients and only tells the client about the server.",
+      "cite": {
+        "chapter": 1,
+        "section": "MCP Foundations — From Problem to Protocol",
+        "heading": "1.5 Two layers: Data and transport"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch01#h1_25",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch01#h1_24",
+        "covers": "ch. 1 › 1.9 Capabilities"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "You are writing a server that should behave predictably in any MCP client. Where should its core functionality live, according to the book?",
+      "options": [
+        "In tools, because they are the one capability with a direct integration point in model APIs.",
+        "In resources, because every client places listed resources into the model's context automatically.",
+        "In prompts, because all hosts expose them to users as slash commands.",
+        "In the server instructions, because hosts reliably add them to the system prompt."
+      ],
+      "answer": 0,
+      "explanation": "Clients differ widely in how, or whether, they surface non-tool capabilities, while tools map onto the function-calling interface of model APIs. The book also warns never to depend on instructions reaching the model.",
+      "cite": {
+        "chapter": 1,
+        "section": "MCP Foundations — From Problem to Protocol",
+        "heading": "1.9 Capabilities"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch01#h1_25",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch01#h1_21",
+        "covers": "ch. 1 › 1.6 The feature lifecycle"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does it mean when a core MCP feature is marked Deprecated under the feature lifecycle policy?",
+      "options": [
+        "It is deleted in the next revision and stops working on modern servers.",
+        "SDKs must drop support for it as soon as the revision ships.",
+        "It moves to an extension and leaves the core specification.",
+        "It stays in the spec with a migration path and cannot become eligible for removal for at least twelve months, and removal is still a separate decision."
+      ],
+      "answer": 3,
+      "explanation": "Deprecation gives planning time: the feature keeps working, a migration path is documented, and a minimum window must pass before maintainers may choose to remove it. SDKs often support such features long after the spec drops them.",
+      "cite": {
+        "chapter": 1,
+        "section": "MCP Foundations — From Problem to Protocol",
+        "heading": "1.6 The feature lifecycle"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch02#h1_48",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch02#h2_39",
+        "covers": "ch. 2 › 2.6 Working with the grain"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "A document workflow needs create, add-section and finalize steps across several tool calls. How does the book say state should be carried between them?",
+      "options": [
+        "Keep the current document in server memory tied to the client's connection.",
+        "Have create_document return a short ID that the model passes as an ordinary argument to later tools, with the server storing state behind it.",
+        "Infer the current document from the caller's auth token so the model never has to mention it.",
+        "Rely on the protocol session to remember which document is active."
+      ],
+      "answer": 1,
+      "explanation": "The book's principle is a stateless protocol with stateful interactions: the model carries visible handles while the server holds the real state behind them. Implicit state is unreliable, impossible at the protocol layer now, and makes tools order-dependent.",
+      "cite": {
+        "chapter": 2,
+        "section": "Tools and Model-Directed Context",
+        "heading": "2.6 Working with the grain"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch02#h1_48",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch02#h2_41",
+        "covers": "ch. 2 › 2.6 Working with the grain"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Why does the book insist that every tool description be understandable on its own?",
+      "options": [
+        "The protocol forbids one tool's description from naming another tool.",
+        "JSON Schema 2020-12 cannot express relationships between tools.",
+        "Shorter descriptions always score better on the correctness dimension.",
+        "Hosts may index tools and load only search matches, so a tool can reach the model without the companion tool it refers to."
+      ],
+      "answer": 3,
+      "explanation": "Servers control only what they offer; hosts filter, rewrite and search tool lists. A description therefore has to serve retrieval and still make sense when related tools are absent, though cross-references remain worth including.",
+      "cite": {
+        "chapter": 2,
+        "section": "Tools and Model-Directed Context",
+        "heading": "2.6 Working with the grain"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch02#h1_48",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch02#h1_34",
+        "covers": "ch. 2 › 2.4 Designing for models"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Your codebase has a clean PlaceOrder(OrderRequest) method whose request object nests several domain types. What does the book recommend for the tool the model calls?",
+      "options": [
+        "Flatten it into simple, described arguments the model can fill directly, and map them onto the domain types inside the implementation.",
+        "Expose the nested request object unchanged, since models can look up type definitions as programmers do.",
+        "Publish one tool per nested type so the model assembles the order itself.",
+        "Keep the nesting and turn on strict mode so the API enforces the structure."
+      ],
+      "answer": 0,
+      "explanation": "Models cannot consult references for argument types, and signature complexity costs accuracy. A few lines of mapping code inside the tool buy correct calls, especially with smaller models.",
+      "cite": {
+        "chapter": 2,
+        "section": "Tools and Model-Directed Context",
+        "heading": "2.4 Designing for models"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch03#h1_70",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch03#h1_55",
+        "covers": "ch. 3 › 3.2 The coupling problem"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What is the coupling problem the book describes for resources?",
+      "options": [
+        "Resources can only be read through a tool, so every resource requires a paired tool.",
+        "Resource URIs must resolve over HTTP, which ties servers to web hosting.",
+        "Model APIs have no resources field, so each host chooses its own integration and the server cannot know whether or how its resources reach the model.",
+        "A model given a resource URI fetches it by itself, so servers must guard every URI."
+      ],
+      "answer": 2,
+      "explanation": "Unlike tools, resources lack a model-native destination, so the integration is entirely a host decision. Servers should design resources that stay useful across several host patterns.",
+      "cite": {
+        "chapter": 3,
+        "section": "Resources and Application-Controlled Context",
+        "heading": "3.2 The coupling problem"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch03#h1_70",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch03#h2_59",
+        "covers": "ch. 3 › 3.3 Host resource integration"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "A host gives the model a read_resource(serverName, uri) tool covering all connected servers. What does the book say this tool must do?",
+      "options": [
+        "Identify servers by the name each server reports about itself, so labels stay stable.",
+        "Enforce inside the tool that reads stay with the server whose content started the interaction, and require user approval naming both servers for any cross-server read.",
+        "Trust the model to refuse suspicious reads, since it can tell when instructions are hostile.",
+        "Allow any read to a connected server, because picking a valid label proves the call is authorized."
+      ],
+      "answer": 1,
+      "explanation": "Without origin binding, content from one server can steer the model into probing another, a confused-deputy attack. Servers should carry host-assigned labels, and choosing a connected label is routing, not authorization.",
+      "cite": {
+        "chapter": 3,
+        "section": "Resources and Application-Controlled Context",
+        "heading": "3.3 Host resource integration"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch03#h1_70",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch03#h1_66",
+        "covers": "ch. 3 › 3.5 Resources: When to use them?"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which question does the book use as the dividing line between exposing content as a tool or as a resource?",
+      "options": [
+        "Whether the content is text or binary.",
+        "Whether the content changes more than once a day.",
+        "Whether the content lives in a file system or a database.",
+        "Who decides that the content enters the context: the model in the moment, or the user or application."
+      ],
+      "answer": 3,
+      "explanation": "If the model should decide, it is a tool (or resources behind model-facing wrappers); if the user or application curates it, it is a resource. Data storage and format do not decide it, and the book even suggests tools for file systems.",
+      "cite": {
+        "chapter": 3,
+        "section": "Resources and Application-Controlled Context",
+        "heading": "3.5 Resources: When to use them?"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch04#h1_105",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch04#h2_83",
+        "covers": "ch. 4 › 4.3 Server-to-client communication"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "In the 2026-07-28 protocol, a tool call needs the user to answer a question before it can finish. What happens?",
+      "options": [
+        "The server returns an InputRequiredResult; the client collects the answer and re-sends the original call as a fresh request carrying a different ID, the responses, and the requestState echoed unchanged.",
+        "The server sends an elicitation/create request down the response stream and waits for the reply.",
+        "The server pushes the question over a standalone GET stream that the client keeps open.",
+        "The client keeps the same JSON-RPC ID, and the load balancer must route the reply to the same instance."
+      ],
+      "answer": 0,
+      "explanation": "Servers no longer send requests to clients; multi round-trip requests make the retry independent, so any instance can complete it. requestState must be returned exactly as received and treated by the server as untrusted.",
+      "cite": {
+        "chapter": 4,
+        "section": "Transport and Communication",
+        "heading": "4.3 Server-to-client communication"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch04#h1_105",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch04#h1_89",
+        "covers": "ch. 4 › 4.6 Error handling"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "A tool fails because a downstream database is unavailable. How should the server report it?",
+      "options": [
+        "Return JSON-RPC error -32603 so the SDK raises an exception for the host.",
+        "Close the response stream so the client treats the call as cancelled.",
+        "Put the failure in the tool result itself so the model sees it and can respond.",
+        "Return HTTP 500 with no body so intermediaries can retry."
+      ],
+      "answer": 2,
+      "explanation": "This is an expected error within tool semantics, not a broken exchange. Protocol errors are handled by SDK code, never reach the model directly, and may lead the host to abort the whole interaction.",
+      "cite": {
+        "chapter": 4,
+        "section": "Transport and Communication",
+        "heading": "4.6 Error handling"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch04#h1_105",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch04#h2_84",
+        "covers": "ch. 4 › 4.3 Server-to-client communication"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does a subscriptions/listen stream guarantee about delivery in a stateless deployment?",
+      "options": [
+        "The server queues notifications while a client is away and replays them on reconnect.",
+        "Only that changes you asked about are reported while the stream is open; anything during a gap is lost, so clients should refresh cached data on reconnect.",
+        "Every notification is delivered at least once, because the client acknowledges each one.",
+        "The server keeps the subscription filter after a drop, so the client need not re-send it."
+      ],
+      "answer": 1,
+      "explanation": "There is no queue and no replay behind listen streams, and the server keeps no subscription state once the stream ends. Notifications are an early invalidation signal on top of caching, so no feature should require one to arrive.",
+      "cite": {
+        "chapter": 4,
+        "section": "Transport and Communication",
+        "heading": "4.3 Server-to-client communication"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch05#h1_150",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch05#h2_110",
+        "covers": "ch. 5 › 5.1 Wrapping existing APIs: Three approaches"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Why does the chapter reject show/hide meta-tools such as expand_tool_group as a fix for very large APIs?",
+      "options": [
+        "Most model APIs refuse tool names that refer to groups.",
+        "The current spec bars the tools/list result from shifting because of other requests, and hosts that freeze or fingerprint tool lists read such shifts as a warning sign.",
+        "They depend on a listChanged notification that the spec now makes mandatory for every client.",
+        "They only work over stdio, so remote servers cannot use them."
+      ],
+      "answer": 1,
+      "explanation": "The 2026-07-28 revision says the tool set may not change as a by-product of other calls, and cached or frozen lists made the pattern unreliable even before that. The server-side remedy is a fixed tool list with discovery moved inside tools such as list, search, describe and execute.",
+      "cite": {
+        "chapter": 5,
+        "section": "Building MCP Servers",
+        "heading": "5.1 Wrapping existing APIs: Three approaches"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch05#h1_150",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch05#h2_131",
+        "covers": "ch. 5 › 5.2 Beyond API wrappers: Purpose-driven server design"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does the chapter advise about tool annotations such as readOnlyHint and destructiveHint?",
+      "options": [
+        "Skip them, since hosts cannot verify them and many ignore them.",
+        "Mark tools read-only wherever possible so hosts auto-approve them.",
+        "Treat them as enforced permissions that block destructive calls on the server.",
+        "Declare them accurately even though they are unverifiable hints some hosts ignore, because hosts that do use them give users better protection."
+      ],
+      "answer": 3,
+      "explanation": "Annotations are hints a host cannot check, so they are no security control. The book still wants them honest, since accurate hints help in hosts that act on them and labelling a destructive tool as read-only can get a server pulled from directories.",
+      "cite": {
+        "chapter": 5,
+        "section": "Building MCP Servers",
+        "heading": "5.2 Beyond API wrappers: Purpose-driven server design"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch05#h1_150",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch05#h2_134",
+        "covers": "ch. 5 › 5.3 Interactivity: Elicitation, prompts, and completions"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Under the 2026-07-28 revision, how does a server ask the user for input partway through a tools/call?",
+      "options": [
+        "It replies with an input-required result that embeds an elicitation/create request and an opaque requestState, and the client sends a fresh retry carrying the answers.",
+        "It sends its own elicitation/create request to the client over an open stream while keeping the tool call pending.",
+        "It returns an elicitationId and waits for a completion notification from the client.",
+        "It writes a note in the tool result asking the model to collect the answer, which is the only supported route."
+      ],
+      "answer": 0,
+      "explanation": "Servers can no longer start requests of their own, so elicitation now travels through the MRTR (multi round-trip request) pattern. Because the retry is a new self-contained request, any server instance can pick it up using requestState or durable storage.",
+      "cite": {
+        "chapter": 5,
+        "section": "Building MCP Servers",
+        "heading": "5.3 Interactivity: Elicitation, prompts, and completions"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch06#h1_217",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch06#h3_172",
+        "covers": "ch. 6 › 6.2 Integrating with the model layer"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "A tools/call comes back with resultType input_required. What must the client do next?",
+      "options": [
+        "Decode requestState to pre-fill the form, then resend the request under the same JSON-RPC id.",
+        "Answer only the first entry in inputRequests and cache the retried result for later calls.",
+        "Collect a response for every entry in inputRequests, then send a fresh request under a different id that carries inputResponses and the untouched requestState.",
+        "Attach the inputResponses to every parallel request so the server sees them sooner."
+      ],
+      "answer": 2,
+      "explanation": "requestState is opaque server memory that has to be echoed exactly, and the retry is a separate request scoped to that one operation. The chapter also forbids caching the result of such a retry.",
+      "cite": {
+        "chapter": 6,
+        "section": "Implementing MCP Clients",
+        "heading": "6.2 Integrating with the model layer"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch06#h1_217",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch06#h3_207",
+        "covers": "ch. 6 › 6.4 Security and safety at the client level"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "The chapter calls call approval mainly a safety feature and result approval mainly a security feature. What does result approval guard against?",
+      "options": [
+        "Injected instructions or sensitive data in a tool's output reaching the model before a person or policy has checked it.",
+        "The model picking the wrong tool or the wrong arguments.",
+        "Network failures that drop a tool result mid-stream.",
+        "A server rewording its tool descriptions after the user approved it."
+      ],
+      "answer": 0,
+      "explanation": "Result approval sits between the tool returning and the model reading, so a human or policy engine can stop prompt injection payloads or redact regulated data. Catching model mistakes before execution is the job of call approval, and changed descriptions fall to rugpull detection.",
+      "cite": {
+        "chapter": 6,
+        "section": "Implementing MCP Clients",
+        "heading": "6.4 Security and safety at the client level"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch06#h1_217",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch06#h2_185",
+        "covers": "ch. 6 › 6.2 Integrating with the model layer"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Why does the author recommend a start/check tool pair over the Tasks extension as the default for long-running work?",
+      "options": [
+        "The Tasks extension only works over stdio transports.",
+        "Tool pairs return results faster because the server skips persistence.",
+        "The Tasks extension was removed in the 2026-07-28 revision.",
+        "Most model APIs want a tool result right after each call, so with Tasks the host must fake an interim result and later find somewhere to put the real one, while with a tool pair the model fetches the result itself."
+      ],
+      "answer": 3,
+      "explanation": "A deferred task result has no natural slot in the conversation, which the book calls the model integration problem. With ordinary tools and a handle the model chooses when to check, so no result ever arrives unexpected.",
+      "cite": {
+        "chapter": 6,
+        "section": "Implementing MCP Clients",
+        "heading": "6.2 Integrating with the model layer"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch07#h1_271",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch07#h2_224",
+        "covers": "ch. 7 › 7.1 The extension framework"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "A server supports an extension, but the client did not declare it on the current request. What does the extension framework require?",
+      "options": [
+        "Use the extension anyway, since clients ignore fields they do not understand.",
+        "Revert to plain core behavior or refuse the request, for example with -32021 naming the missing extension.",
+        "Reuse the declaration the client sent on an earlier request.",
+        "Close the connection and ask the client to renegotiate."
+      ],
+      "answer": 1,
+      "explanation": "When only one party supports an extension, that party must degrade to the core protocol or refuse explicitly. Declarations travel with each request, so the server acts on this request's declaration and not on anything it remembers.",
+      "cite": {
+        "chapter": 7,
+        "section": "Extensions and MCP Apps",
+        "heading": "7.1 The extension framework"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch07#h1_271",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch07#h2_230",
+        "covers": "ch. 7 › 7.3 The Tasks extension"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "A tools/call running as a task finishes and returns a result with isError set to true. Which status should the task end in?",
+      "options": [
+        "failed, because the tool reported an error.",
+        "cancelled, because the work did not succeed.",
+        "completed, with the error content carried in the result.",
+        "input_required, so the user can decide what to do next."
+      ],
+      "answer": 2,
+      "explanation": "failed is kept for JSON-RPC errors raised while the request executes. A domain error that the tool returns normally is still a delivered answer, so the task is completed.",
+      "cite": {
+        "chapter": 7,
+        "section": "Extensions and MCP Apps",
+        "heading": "7.3 The Tasks extension"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch07#h1_271",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch07#h3_242",
+        "covers": "ch. 7 › 7.4 MCP Apps: The UI extension"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "In MCP Apps, what does limiting a tool's visibility to the app (the View) actually achieve?",
+      "options": [
+        "An Apps-aware host leaves the tool out of the model's tool list, but the server still lists and runs it for any client, so it still needs its own authorization checks.",
+        "The server refuses calls to the tool unless they come from a View.",
+        "The tool disappears from tools/list for clients that did not declare MCP Apps.",
+        "The View gains permission to call tools on any connected server."
+      ],
+      "answer": 0,
+      "explanation": "Visibility is metadata that the host enforces so the model sees a tidier tool list. It is not a permission check, and a client without Apps support may show the tool to its model, so sensitive actions need server-side authorization.",
+      "cite": {
+        "chapter": 7,
+        "section": "Extensions and MCP Apps",
+        "heading": "7.4 MCP Apps: The UI extension"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch08#h1_318",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch08#h2_288",
+        "covers": "ch. 8 › 8.3 Control, trust, and the architecture matrix"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "According to the chapter, what should decide how tightly a client and a server are coupled?",
+      "options": [
+        "The team's preference for clean abstractions, applied the same way across the whole system.",
+        "Whether the connection uses stdio or Streamable HTTP.",
+        "How many tools the server exposes.",
+        "Each connection's place in the party matrix: tight when you control both ends, moderate for second-party, loose toward third-party."
+      ],
+      "answer": 3,
+      "explanation": "Coupling follows from who controls each side, not from taste. One system, like the Meridian Capital example, can rightly mix tightly coupled internal servers with a loosely coupled third-party connection.",
+      "cite": {
+        "chapter": 8,
+        "section": "MCP Architectures",
+        "heading": "8.3 Control, trust, and the architecture matrix"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch08#h1_318",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch08#h3_299",
+        "covers": "ch. 8 › 8.5 Inverting the protocol: Recursive and symmetric MCP"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Why does the chapter say the symmetric pattern should be treated as first-party machinery for now?",
+      "options": [
+        "It depends on the deprecated sampling capability.",
+        "MRTR supplies the round trips, but no standard request type lets a server ask the client to run one of its tools or read one of its resources, so both sides must share a private convention.",
+        "It requires every agentic server to hold the user's credentials.",
+        "The 2026-07-28 revision forbids servers from requesting anything from clients."
+      ],
+      "answer": 1,
+      "explanation": "The standardized input request types cover only elicitation plus the deprecated sampling and roots. Until conventions for advertising tools are standardized, parties that have not coordinated cannot compose this way portably.",
+      "cite": {
+        "chapter": 8,
+        "section": "MCP Architectures",
+        "heading": "8.5 Inverting the protocol: Recursive and symmetric MCP"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch08#h1_318",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch08#h3_315",
+        "covers": "ch. 8 › 8.6 Progressive disclosure: Designing for model cognition"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does the chapter mean by collapse in progressive disclosure?",
+      "options": [
+        "Merging many small tools into one workflow tool to cut the tool count.",
+        "Shortening skill frontmatter to save tokens at startup.",
+        "Unloading skills, supporting files, or server connections that are no longer needed, so context does not keep growing over a long conversation.",
+        "Having a server drop tools from its tools/list once the model stops using them."
+      ],
+      "answer": 2,
+      "explanation": "Without collapse, disclosure turns into steady accumulation. The boundaries used to load context also mark what the host can later unload, by heuristic, by model signal, or both, while each server's tool list stays fixed.",
+      "cite": {
+        "chapter": 8,
+        "section": "MCP Architectures",
+        "heading": "8.6 Progressive disclosure: Designing for model cognition"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch09#h1_376",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch09#h2_324",
+        "covers": "ch. 9 › 9.1 What does \"auth\" mean for MCP?"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "A team's MCP server wraps a portfolio API. After a user consents during the OAuth flow, what is the audience of the access token the client receives?",
+      "options": [
+        "The portfolio API, since that is where the user's data lives",
+        "The Authorization Server that minted the token",
+        "The MCP server, which is the protected Resource Server",
+        "Any service that trusts the same identity provider"
+      ],
+      "answer": 2,
+      "explanation": "The user consents to the client using the MCP server, so the token is bound to that server. Reaching the portfolio API needs its own downstream step, such as token exchange, and never forwarding of this token.",
+      "cite": {
+        "chapter": 9,
+        "section": "Authentication and Authorization",
+        "heading": "9.1 What does \"auth\" mean for MCP?"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch09#h1_376",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch09#h2_344",
+        "covers": "ch. 9 › 9.3 Client identity: From DCR to CIMD"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "The MCP server a client uses moves to a different Authorization Server. Which kind of client identity keeps working without registering again?",
+      "options": [
+        "A CIMD client_id, because it is a URL the client hosts itself, which the new server can fetch and resolve",
+        "A DCR client_id, because dynamic registrations are shared between Authorization Servers",
+        "A pre-registered client_id and secret, provided the client keeps them in its config file",
+        "None of them, since every client must register afresh after any migration"
+      ],
+      "answer": 0,
+      "explanation": "Credentials from DCR or pre-registration are tied to the Authorization Server that issued them and must not be reused after a switch. A CIMD identifier is issued by no server, so any server resolves it the same way.",
+      "cite": {
+        "chapter": 9,
+        "section": "Authentication and Authorization",
+        "heading": "9.3 Client identity: From DCR to CIMD"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch09#h1_376",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch09#h2_373",
+        "covers": "ch. 9 › 9.7 Enterprise integration and practical guidance"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "A client holding read scopes gets a 403 whose challenge says insufficient_scope and names a write scope. What should it request when it re-runs authorization?",
+      "options": [
+        "Exactly the scopes listed in the challenge and nothing else",
+        "Only the scopes its current token lacks",
+        "Every scope the server documents, to avoid further challenges",
+        "The union of the scopes it requested earlier and the scopes named in the challenge"
+      ],
+      "answer": 3,
+      "explanation": "Accumulating scopes is the client's job, so it asks for the union. That is correct whether a server lists the full set or only the missing scopes, and it lets servers stay stateless about earlier grants.",
+      "cite": {
+        "chapter": 9,
+        "section": "Authentication and Authorization",
+        "heading": "9.7 Enterprise integration and practical guidance"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch10#h1_416",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch10#h2_383",
+        "covers": "ch. 10 › 10.1 Evaluating MCP servers"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Why does the author recommend a small, inexpensive model as one row of the eval matrix for a published server?",
+      "options": [
+        "Because most real callers of published servers run small local models",
+        "Because a weak model exposes mediocre descriptions that frontier models quietly work around",
+        "Because cheap models let you drop the frontier rows and save money",
+        "Because the protocol reports each caller's model, so every reported model needs a row"
+      ],
+      "answer": 1,
+      "explanation": "The floor row is a canary for context quality. A strong model compensates for a vague description, while a weak one fails on it where you can see it.",
+      "cite": {
+        "chapter": 10,
+        "section": "Evaluation, Observability, and Operations",
+        "heading": "10.1 Evaluating MCP servers"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch10#h1_416",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch10#h2_392",
+        "covers": "ch. 10 › 10.2 Observability"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "An MCP server's HTTP status dashboard shows no errors at all. According to the error ladder, what can still be failing?",
+      "options": [
+        "Nothing significant, since protocol errors always surface as HTTP 5xx",
+        "Only JSON-RPC protocol errors, since tool failures are returned as HTTP 500",
+        "Only gateway rejections, since a server behind a healthy load balancer cannot fail",
+        "Tool runs that return isError inside HTTP 200 responses, and calls that succeed technically but miss their purpose"
+      ],
+      "answer": 3,
+      "explanation": "Execution failures travel inside successful HTTP responses and duds succeed at every layer. The book's fix is one MCP-aware emission point that tags each request with its rung.",
+      "cite": {
+        "chapter": 10,
+        "section": "Evaluation, Observability, and Operations",
+        "heading": "10.2 Observability"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch10#h1_416",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch10#h2_413",
+        "covers": "ch. 10 › 10.5 Operational concerns"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "A host operator connects agents to a third-party MCP server run by someone else. What does the chapter recommend for handling silent changes to that server's tool surface?",
+      "options": [
+        "Hash the normalized tools/list result, alert when it changes, and pass the new surface through agent evals before trusting it",
+        "Pin the server's version number, since servers must version their tool lists",
+        "Rely on the upstream changelog, since description edits do not affect agent behavior",
+        "Rotate the server's credentials whenever the surface changes so stale clients cannot connect"
+      ],
+      "answer": 0,
+      "explanation": "A third-party server is a dependency with no version, so an upstream description edit acts like a behavior deploy. Fingerprinting turns it into an event, and the eval gate decides whether to trust it again.",
+      "cite": {
+        "chapter": 10,
+        "section": "Evaluation, Observability, and Operations",
+        "heading": "10.5 Operational concerns"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch11#h1_446",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch11#h2_420",
+        "covers": "ch. 11 › 11.1 The MCP threat model"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which of these can the MCP protocol itself actually enforce?",
+      "options": [
+        "That a token's audience matches and that routable headers agree with the body",
+        "That a tool named read_calendar only reads the calendar",
+        "That a server listed in the official registry has had its behavior reviewed",
+        "That a signed, digest-pinned server returns honest results"
+      ],
+      "answer": 0,
+      "explanation": "The protocol checks mechanical properties of the envelope, such as schemas, token audience, and header agreement. Whether content and behavior match the advertisement is beyond any protocol.",
+      "cite": {
+        "chapter": 11,
+        "section": "Security, Governance, and Safety",
+        "heading": "11.1 The MCP threat model"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch11#h1_446",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch11#h2_428",
+        "covers": "ch. 11 › 11.2 Enforcement belongs to the host"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What general lesson does the chapter draw from the deprecation of roots?",
+      "options": [
+        "Filesystem access should always be offered through resources and never through tools",
+        "Servers must reject requests outside the declared roots or fail conformance",
+        "A field that merely states a limit does not enforce it, so enforcement must come from the host's process boundaries, credentials, and gates",
+        "Clients should replace roots with read-only tool annotations, which servers are obliged to honor"
+      ],
+      "answer": 2,
+      "explanation": "Roots were only an information channel that nothing checked, like annotations and instructions. Real limits come from OS permissions, containers, and host gates.",
+      "cite": {
+        "chapter": 11,
+        "section": "Security, Governance, and Safety",
+        "heading": "11.2 Enforcement belongs to the host"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch11#h1_446",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch11#h2_424",
+        "covers": "ch. 11 › 11.1 The MCP threat model"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Fingerprinting shows that an approved server's tool list has changed. What response does the author recommend?",
+      "options": [
+        "Record the change for the next periodic review and keep the server available",
+        "Demote the server to unapproved so agents lose access until it clears the full intake review a brand-new dependency would face",
+        "Keep its auto-approval tier but tell users that descriptions were edited",
+        "Ignore it unless the server's signature also fails, since a valid signature shows the server is honest"
+      ],
+      "answer": 1,
+      "explanation": "Under quarantine by default, a changed surface revokes trust instead of only being logged. Anything gentler leaves the detector producing records that nobody acts on.",
+      "cite": {
+        "chapter": 11,
+        "section": "Security, Governance, and Safety",
+        "heading": "11.1 The MCP threat model"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch12#h1_456",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch12#h1_450",
+        "covers": "ch. 12 › 12.1 The agentic stack: Where MCP sits"
+      },
+      {
+        "locator": "book:9781806025831/ch12#h1_451",
+        "covers": "ch. 12 › 12.2 Harness engineering"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Which job does the chapter say MCP deliberately leaves to the harness?",
+      "options": [
+        "Connecting the agent to external capabilities and context",
+        "Carrying sub-agents that are exposed as tools",
+        "Running the agent loop and deciding what context enters the model's window",
+        "Delivering skills to a host as resources"
+      ],
+      "answer": 2,
+      "explanation": "MCP moves capabilities and context between parties. Turn-taking, compaction, budgets, and deciding when to stop are policy that belongs to the harness.",
+      "cite": {
+        "chapter": 12,
+        "section": "MCP in the Agentic AI Ecosystem",
+        "heading": "12.1 The agentic stack: Where MCP sits"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch12#h1_456",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch12#h1_454",
+        "covers": "ch. 12 › 12.5 Agent-to-agent protocols: A2A"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "When does the author treat A2A, rather than exposing an agent as an MCP tool, as the better fit?",
+      "options": [
+        "Whenever more than one agent takes part in a workflow",
+        "Whenever the sub-agent was built in a different framework from the orchestrator",
+        "Whenever an agent must call a tool that runs longer than a few seconds",
+        "When handing work to another organization's agent that is found through discovery, with negotiation or long-running work between them"
+      ],
+      "answer": 3,
+      "explanation": "Inside your own trust domain, agent-as-tool is usually simpler and keeps your boundary controls in force. A2A is designed for peers that share neither a host nor a trust domain.",
+      "cite": {
+        "chapter": 12,
+        "section": "MCP in the Agentic AI Ecosystem",
+        "heading": "12.5 Agent-to-agent protocols: A2A"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch12#h1_456",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch12#h1_453",
+        "covers": "ch. 12 › 12.4 Channels: When users live behind tools"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "In the channel pattern, the agent reaches its user via tool calls and only accepts inbound messages from allowlisted senders. What does that allowlist achieve?",
+      "options": [
+        "It restricts who can start a conversation, while the message contents stay untrusted input",
+        "It turns inbound messages into trusted content the model may follow",
+        "It removes the need for approval policy on the reply tool",
+        "It lets channel servers negotiate the newest protocol revision"
+      ],
+      "answer": 0,
+      "explanation": "An allowed account can still forward attacker-written text or be taken over. The allowlist is approval at the entrance, not a guarantee about what a message says.",
+      "cite": {
+        "chapter": 12,
+        "section": "MCP in the Agentic AI Ecosystem",
+        "heading": "12.4 Channels: When users live behind tools"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch13#h1_472",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch13#h1_459",
+        "covers": "ch. 13 › 13.1 How MCP changes"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "Now that extensions offer a home between not-in-the-protocol and core, how does the author suggest reading a working group's roadmap item?",
+      "options": [
+        "As a commitment that the feature will land in the next core revision",
+        "As a trial that may thrive, stall, or be shelved while shipped features stay untouched",
+        "As a warning that a breaking change to the core is close",
+        "As a feature that has already passed conformance testing"
+      ],
+      "answer": 1,
+      "explanation": "Incubating as an extension, as Tasks did, lets an idea iterate under its own governance while the core carries none of its compatibility cost.",
+      "cite": {
+        "chapter": 13,
+        "section": "The Future of MCP",
+        "heading": "13.1 How MCP changes"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch13#h1_472",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch13#h2_462",
+        "covers": "ch. 13 › 13.2 What is incubating"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "What does the author expect speaking Streamable HTTP over stdin and stdout for local servers to change?",
+      "options": [
+        "It simplifies implementation to one transport pipeline, but local and remote stay distinct decisions about execution and trust",
+        "It makes local and remote servers interchangeable, so local ones can be treated as remote services",
+        "It automatically applies the OAuth flow to local subprocesses",
+        "It removes the need for subprocess isolation, since HTTP brings its own security"
+      ],
+      "answer": 0,
+      "explanation": "A shared binding unifies SDK code and header handling. Where code runs and what trust boundary each request passes through are still architectural choices, and treating local and remote as interchangeable would be a security finding.",
+      "cite": {
+        "chapter": 13,
+        "section": "The Future of MCP",
+        "heading": "13.2 What is incubating"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781806025831/ch13#h1_472",
+    "sources": [
+      {
+        "locator": "book:9781806025831/ch13#h1_469",
+        "covers": "ch. 13 › 13.5 The neighborhood"
+      }
+    ],
+    "block": {
+      "type": "quiz",
+      "question": "When applying the chapter's triage questions to a new protocol, which assumption best predicts a clash with MCP's stateless core?",
+      "options": [
+        "Keeping checkout sessions in shared storage under explicit identifiers",
+        "Using OAuth for the buyer relationship",
+        "Defining its own task lifecycle outside any MCP request",
+        "Holding state in one instance's memory or deriving identity from the connection"
+      ],
+      "answer": 3,
+      "explanation": "Application state is fine when it lives in shared storage behind explicit handles. The trouble comes from hidden assumptions such as in-memory state, connection-bound identity, or required sticky routing, which break once the system scales out.",
+      "cite": {
+        "chapter": 13,
+        "section": "The Future of MCP",
+        "heading": "13.5 The neighborhood"
+      }
+    }
+  }
+]

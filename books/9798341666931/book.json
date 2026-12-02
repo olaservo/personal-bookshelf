@@ -1,0 +1,632 @@
+{
+  "format": "oreilly-bookshelf/bundle@0",
+  "isbn": "9798341666931",
+  "origin": "community",
+  "authored_by": "Ola Hungerford (https://github.com/olaservo)",
+  "license": "CC-BY-4.0 (this bundle only; the book is not ours to license)",
+  "metadata": {
+    "title": "AI Agents: The Definitive Guide",
+    "authors": [
+      "Nicole Koenigstein"
+    ],
+    "publisher": "O'Reilly Media, Inc.",
+    "date": "2026-09-02",
+    "language": "en",
+    "rights": {
+      "copyright_year": 2026,
+      "copyright_holder": "Nicole Koenigstein",
+      "isbn": "979-8-341-66693-1",
+      "license": "All rights reserved"
+    }
+  },
+  "source": {
+    "hash": "c49c40c6279eb5784695268461911c8c44e272b5f8a80c6f99cfaa6b77e734cf",
+    "date": "2026-09-02",
+    "identifier": "9798341666931",
+    "signed": false
+  },
+  "policy": {
+    "source": "assumed",
+    "basis": "Our reading of the rights posture in skillbook-examples/ddia-v2/ATTRIBUTION.md. The publisher has not stated a policy.",
+    "permitted": [
+      "summaries in our own words",
+      "quizzes",
+      "rule tools",
+      "navigation skills",
+      "citations by locator"
+    ],
+    "not_permitted": [
+      "redistributing book text or figures"
+    ],
+    "verbatim_limit_words": 12,
+    "code": {
+      "source": "publisher",
+      "basis": "The book's Using Code Examples section (book:9798341666931/preface01.html#id191). The repo has no license file.",
+      "permitted": [
+        "using the example code in your own programs",
+        "answering a question by citing the book and quoting example code"
+      ],
+      "not_permitted": [
+        "selling or distributing the examples",
+        "putting a significant amount of the code in product documentation without permission"
+      ]
+    }
+  },
+  "chapters": [
+    {
+      "locator": "book:9798341666931/foreword01.html#foreword",
+      "title": "Foreword",
+      "units": [
+        {
+          "locator": "book:9798341666931/foreword01.html#foreword",
+          "title": "Foreword",
+          "hash": "3fd7d986c93ac07d8d6a154f60e4d2b11780c3432c985c7f06ad7c844c8929fa"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341666931/preface01.html#id182",
+      "title": "Preface",
+      "units": [
+        {
+          "locator": "book:9798341666931/preface01.html#id182",
+          "title": "Preface",
+          "hash": "9287080c5bd67f1eecd7df53945952ef59ad78507f7c57241658536e1d72f8f7"
+        },
+        {
+          "locator": "book:9798341666931/preface01.html#id186",
+          "title": "What This Book Is About",
+          "hash": "a3ff2ca3cda2f99dccd7f97b2a601af23266769444d855db34be62d884df054d"
+        },
+        {
+          "locator": "book:9798341666931/preface01.html#id187",
+          "title": "What This Book Is Not",
+          "hash": "91807f4e0cf77ac083652d18668511d1ad2d1896249d63de67fe1da577bf0f72"
+        },
+        {
+          "locator": "book:9798341666931/preface01.html#id188",
+          "title": "Who This Book Is For",
+          "hash": "12382d60e2313613850d347ddd20a37e975ded4ddfde8a380519cb9c01816282"
+        },
+        {
+          "locator": "book:9798341666931/preface01.html#id189",
+          "title": "Navigating This Book",
+          "hash": "33f6e987c7636220d89fc00c8151258ae4c232e1799d2d58e6d0d8ab90736a4b"
+        },
+        {
+          "locator": "book:9798341666931/preface01.html#id190",
+          "title": "Conventions Used in This Book",
+          "hash": "cb6d2f7dd06c99b1978aa21082fea20fa53cc354601338530095b25ef9bde1ba"
+        },
+        {
+          "locator": "book:9798341666931/preface01.html#id191",
+          "title": "Using Code Examples",
+          "hash": "48c6b3f7484cd4188dbb279d161c373f9feb07385833d0d027cd48492ee1c1d2"
+        },
+        {
+          "locator": "book:9798341666931/preface01.html#id192",
+          "title": "O’Reilly Online Learning",
+          "hash": "e159d6eca96929f61b265cc6ab7c4f135913dad01e50d74d5cf741749b3af42d"
+        },
+        {
+          "locator": "book:9798341666931/preface01.html#id193",
+          "title": "How to Contact Us",
+          "hash": "6d87e5a43e43a53f801dc9ce7245e46868f35018c9e465d870512b25dc26db89"
+        },
+        {
+          "locator": "book:9798341666931/preface01.html#id194",
+          "title": "Acknowledgments",
+          "hash": "b03d0fc2976227c4c559741202ea51924276d66e97e5e8577af05f8ee5953052"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341666931/ch01.html#chapter_1",
+      "number": 1,
+      "title": "From LLMs to Agents: The Foundational Blueprint",
+      "units": [
+        {
+          "locator": "book:9798341666931/ch01.html#chapter_1",
+          "title": "From LLMs to Agents: The Foundational Blueprint",
+          "hash": "dc694e798c7480fc8e64f6c0dffff72bc860dc5c583ff90e699d2ea69dc69120"
+        },
+        {
+          "locator": "book:9798341666931/ch01.html#id2",
+          "title": "Finite and Hierarchical State Machines: The Base Paradigm of Agents",
+          "hash": "ec8707e77845400dd6e100337671a86bab3ba11143e0d8bc8ffcd781c08e6b9e"
+        },
+        {
+          "locator": "book:9798341666931/ch01.html#id6",
+          "title": "Foundations: From Static Models to Dynamic Agents",
+          "hash": "7033a986cafd01d87eeef301f5a86e0400519da992b17a8017d5c9630caf1f1c"
+        },
+        {
+          "locator": "book:9798341666931/ch01.html#id8",
+          "title": "Deus Ex Machina: What Is Possible Right Now?",
+          "hash": "c076d8481af89e9b848211bd9155589b55699dcef69c8cf4526f1c3ab2e1b6b6"
+        },
+        {
+          "locator": "book:9798341666931/ch01.html#id195",
+          "title": "Conclusion",
+          "hash": "c356d831f8b83bafef809bdc148ac039a503112bbba54bfe75f6d0d11ce3694f"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341666931/ch02.html#chapter_2",
+      "number": 2,
+      "title": "Architectures and Patterns: Planning, Reactivity, and Multi-Agent Systems",
+      "units": [
+        {
+          "locator": "book:9798341666931/ch02.html#chapter_2",
+          "title": "Architectures and Patterns: Planning, Reactivity, and Multi-Agent Systems",
+          "hash": "4936c2cc54384b79b261050b98ad96a0be78a9352240b995aea70a89dce2a7a3"
+        },
+        {
+          "locator": "book:9798341666931/ch02.html#id10",
+          "title": "Structured Reasoning and Action",
+          "hash": "cda357a92b27dbf4b7da223c6bbad3ec0310b29dfdb66fb9aebf2c145713ac5d"
+        },
+        {
+          "locator": "book:9798341666931/ch02.html#id92",
+          "title": "Surely You’re Joking, AI Agent!",
+          "hash": "e0370a2a895ccde59adcebf080656f139c9d8a6c90f5662ff843ff1a7851156d"
+        },
+        {
+          "locator": "book:9798341666931/ch02.html#id15",
+          "title": "Advanced Agent Paradigms: Supervisor and Hierarchical Agents",
+          "hash": "790664c1204f9b3d3ffbb43845bdf0aac7de66fb159e9e2d5372a0665afcfa68"
+        },
+        {
+          "locator": "book:9798341666931/ch02.html#id196",
+          "title": "Conclusion",
+          "hash": "2b1cd238190077c25229c6ba8d492252c6d7bd3e97f9ed4591997bb019e9cc7e"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341666931/ch03.html#chapter_3",
+      "number": 3,
+      "title": "Advanced Planning, Reasoning, and Scalable Execution in Agents",
+      "units": [
+        {
+          "locator": "book:9798341666931/ch03.html#chapter_3",
+          "title": "Advanced Planning, Reasoning, and Scalable Execution in Agents",
+          "hash": "a70985b04c0cdf14d5370a7ac10ca0d356364531003a84224bde0ab4cb0b47aa"
+        },
+        {
+          "locator": "book:9798341666931/ch03.html#id19",
+          "title": "Beyond Zero-Sum Games: From Rewards to Reasoning",
+          "hash": "b9a6eeae836055cb50846ef6f8088aa9e3d1265d077cc64dc4a7c0600a77cecf"
+        },
+        {
+          "locator": "book:9798341666931/ch03.html#ART_RULER",
+          "title": "Taking Off the Training Wheels: Teaching Agents How to Learn",
+          "hash": "4a09d1959e956a3e6b8f5950a2ea33b1088c3482984648444fcef974ff9c5bc6"
+        },
+        {
+          "locator": "book:9798341666931/ch03.html#test_time_compute",
+          "title": "Test Time Compute: Balancing Size with Thought",
+          "hash": "4f854c5fb67a5ae58892f836ac8441b6687daf421ac94bdf99a6007b7e16fed2"
+        },
+        {
+          "locator": "book:9798341666931/ch03.html#rLLM_section",
+          "title": "Enabling General-Purpose Agentic Programs Through Post-Training and Search-Based Agents",
+          "hash": "2209798a0c24503581e61f6ec4af815daf6ee8b5e123bcd255bd5d7e89c3d86a"
+        },
+        {
+          "locator": "book:9798341666931/ch03.html#id197",
+          "title": "Conclusion",
+          "hash": "b232434af27f605c4e6cc156e96521b9e7d3c75bf03cfd7d340b441f6dd05153"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341666931/ch04.html#chapter_4",
+      "number": 4,
+      "title": "Models Behind the Agents: Capabilities and Optimization",
+      "units": [
+        {
+          "locator": "book:9798341666931/ch04.html#chapter_4",
+          "title": "Models Behind the Agents: Capabilities and Optimization",
+          "hash": "142e802e8348e822e3499ba1bb66d69203137e3ebc7e8c61408cc660682d0785"
+        },
+        {
+          "locator": "book:9798341666931/ch04.html#id30",
+          "title": "The Big Picture: Choosing the Right Architecture",
+          "hash": "e86eee7dc4271f6eeab140e8375e49144f3ae411c1abde6816322954ba8d1f13"
+        },
+        {
+          "locator": "book:9798341666931/ch04.html#open_vs_closed",
+          "title": "Open Versus Closed Models: Why the Choice Matters",
+          "hash": "081c6b98a1036142df179ae3a71dd2c9e8c7ef0b42ac31539070f5280a7597b2"
+        },
+        {
+          "locator": "book:9798341666931/ch04.html#id40",
+          "title": "Optimizing Open Source Models",
+          "hash": "563564b74b455c1beffc89781f62fa05373060f0f23f89704f052d3b64128527"
+        },
+        {
+          "locator": "book:9798341666931/ch04.html#id198",
+          "title": "Conclusion",
+          "hash": "a949581223911691ea178f9d8ffebaf61e2ef51af7cc079602a15168abfe1c73"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341666931/ch05.html#chapter_5",
+      "number": 5,
+      "title": "From Prototypes to Production: Contracts, Tools, and Reliable Execution",
+      "units": [
+        {
+          "locator": "book:9798341666931/ch05.html#chapter_5",
+          "title": "From Prototypes to Production: Contracts, Tools, and Reliable Execution",
+          "hash": "6fa6839156c0380d994009c995d8f86372448255cfc6795ac597d3a7be3e1fd0"
+        },
+        {
+          "locator": "book:9798341666931/ch05.html#Pydantic_schema",
+          "title": "Giving Your Agents the Right Contract: Managing Data Flow and LLM Output",
+          "hash": "cea4cd0aa4790f0033a31364432f0de91160b39f0d127987d16fe50fc3e5a133"
+        },
+        {
+          "locator": "book:9798341666931/ch05.html#id47",
+          "title": "MCP: Your Agents’ Universal Remote Control",
+          "hash": "a350b30c36b1af409287137cca9a822e84b82f45e7416fd458c3c906782fc45a"
+        },
+        {
+          "locator": "book:9798341666931/ch05.html#deep_agents_section",
+          "title": "Deep Agents: Planning Before Execution",
+          "hash": "81801e4d014140930ca039c5f66690ff2e0776f02e1a436ae6a8772de5005da5"
+        },
+        {
+          "locator": "book:9798341666931/ch05.html#id199",
+          "title": "Conclusion",
+          "hash": "2dc33b4e92355b52ddeb1b77397dace989c8bd4ea6229c5626e2c0d8cf89dadd"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341666931/ch06.html#chapter_6",
+      "number": 6,
+      "title": "Secure Execution and Tool Governance",
+      "units": [
+        {
+          "locator": "book:9798341666931/ch06.html#chapter_6",
+          "title": "Secure Execution and Tool Governance",
+          "hash": "d775b6836e06f23f99d7c13ec43c3fb25de0e02fbb476613dfe944133f1c13d3"
+        },
+        {
+          "locator": "book:9798341666931/ch06.html#tool_governance",
+          "title": "Tool Governance: System Prompts Aren’t Containment",
+          "hash": "128efde260f40094836c3eca4e6697556eb056d8edb7834267fbfd388b863cda"
+        },
+        {
+          "locator": "book:9798341666931/ch06.html#id54",
+          "title": "Sandboxing Agent Execution",
+          "hash": "36392c0a07357f54138324183d31fb42e038c2004609613f6ca2f5cd499eb211"
+        },
+        {
+          "locator": "book:9798341666931/ch06.html#id57",
+          "title": "Safeguarding Programmatic Tool Calling",
+          "hash": "a4bea87d820836668d1c57efdd23d21501913403d310e19dd0de6cb19d6c8f04"
+        },
+        {
+          "locator": "book:9798341666931/ch06.html#id200",
+          "title": "Conclusion",
+          "hash": "4288a290b29f6322e1ce39c1fe7ba98a55cf59621dd32e5f18ca9bd9a388b42e"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341666931/ch07.html#chapter_7",
+      "number": 7,
+      "title": "Deploying Agents in Real Products",
+      "units": [
+        {
+          "locator": "book:9798341666931/ch07.html#chapter_7",
+          "title": "Deploying Agents in Real Products",
+          "hash": "ff702631d074392c359dfea407a24a977f32c4831e850a606c36b9ec426008b4"
+        },
+        {
+          "locator": "book:9798341666931/ch07.html#id201",
+          "title": "From MVP Vibes to Production Setup",
+          "hash": "d9d2d2e6e585ad7ac87bf547dd3c1995a3e2f01cafc909297a704635c8b5db4c"
+        },
+        {
+          "locator": "book:9798341666931/ch07.html#id62",
+          "title": "The Need for a Fallback Guy",
+          "hash": "694ef3419f466c873245a2a9114336ea9a73038cbe57e3142aa87811689e60c9"
+        },
+        {
+          "locator": "book:9798341666931/ch07.html#id63",
+          "title": "Inference Backends: Cold Starts, Caching, and Deployment Physics",
+          "hash": "889a63cadc1a818366e0d6527c939c4d2f4fbe03666b75a363f9d88a8cca2898"
+        },
+        {
+          "locator": "book:9798341666931/ch07.html#id202",
+          "title": "Conclusion",
+          "hash": "80f33e54022de38098973f2de61e8605ef46363bddd842ed167533242699a549"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341666931/ch08.html#chapter_8",
+      "number": 8,
+      "title": "Foundational Evaluation and Operational Observation of Agentic Systems",
+      "units": [
+        {
+          "locator": "book:9798341666931/ch08.html#chapter_8",
+          "title": "Foundational Evaluation and Operational Observation of Agentic Systems",
+          "hash": "0e09700db5097c7cfabf7686edc75b2fbaf2a536d1df80f0c9940c03e3638b9c"
+        },
+        {
+          "locator": "book:9798341666931/ch08.html#id65",
+          "title": "Stress-Testing Your Agents: Evaluation Before Deployment",
+          "hash": "0db614290d717775f230fada26e44650d9d31b449fa5f8c5ddd312e87753356c"
+        },
+        {
+          "locator": "book:9798341666931/ch08.html#id68",
+          "title": "Observing Agents in the Wild: Post-Deployment Evaluation",
+          "hash": "306989ade3571d6f64772f1bfd1eadaab73c0c9be8d0f6e22b3365cd432923a0"
+        },
+        {
+          "locator": "book:9798341666931/ch08.html#id203",
+          "title": "Conclusion",
+          "hash": "1a48c742a776f105fd684c6484d34250e7f1696268d321c97fb264afb5f139f8"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341666931/ch09.html#chapter_9",
+      "number": 9,
+      "title": "Customized and Advanced Evaluation of Agentic Systems",
+      "units": [
+        {
+          "locator": "book:9798341666931/ch09.html#chapter_9",
+          "title": "Customized and Advanced Evaluation of Agentic Systems",
+          "hash": "194d0a487841fc621aa2f33fc97ed2241cddde83f427cb0ae1517ea2cc3e3899"
+        },
+        {
+          "locator": "book:9798341666931/ch09.html#id70",
+          "title": "From Production Traces to Custom Benchmarks",
+          "hash": "ee828848cdc21b72d356aade16eec09448072a4b242d380d0ba4bc4d12ba74ed"
+        },
+        {
+          "locator": "book:9798341666931/ch09.html#id71",
+          "title": "Turn Your Repo into a Benchmarkable Environment",
+          "hash": "9a0b64bd190e6e66b98d1547060474203087ccf3b150fa1f870d393da71cda2c"
+        },
+        {
+          "locator": "book:9798341666931/ch09.html#id72",
+          "title": "Evaluating Long-Horizon Reasoning Across Visual Inputs",
+          "hash": "1174276cb8efd01312359b16f2f03efeca35760dc1514e25f9ca59c2e2605f79"
+        },
+        {
+          "locator": "book:9798341666931/ch09.html#id204",
+          "title": "Conclusion",
+          "hash": "c1d1975c490aa48ffbadd05d4a9495db8dde3abb1d9a8883cfb03f26eb608629"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341666931/ch10.html#chapter_10",
+      "number": 10,
+      "title": "Agent Memory: How Persistence Turns Agents into Evolving Systems",
+      "units": [
+        {
+          "locator": "book:9798341666931/ch10.html#chapter_10",
+          "title": "Agent Memory: How Persistence Turns Agents into Evolving Systems",
+          "hash": "3e0250dcaad1e8ad438a88d66df0523b4d4856ba40bba35d0aeb9ff4ea26a57a"
+        },
+        {
+          "locator": "book:9798341666931/ch10.html#id74",
+          "title": "Short-Term Memory and Time Travel",
+          "hash": "c03d0ed1f5f7c026963f291303ac2d9d25e2dc29c66dab45510a47a98512c9bc"
+        },
+        {
+          "locator": "book:9798341666931/ch10.html#id75",
+          "title": "Long-Term Memory: Turning Your Agent into an Experienced Professional",
+          "hash": "4bcc44103393b141a815856b3dc87b85c1a8b34292714271428ff6c5c1de3adb"
+        },
+        {
+          "locator": "book:9798341666931/ch10.html#Memory_hygiene",
+          "title": "Memory Hygiene: Keeping Your Agent Memory Relevant and Smart",
+          "hash": "20ff4977599680ae9be63c94dca873292330a26e5ce237bd0b0861d17d351fe7"
+        },
+        {
+          "locator": "book:9798341666931/ch10.html#id80",
+          "title": "Memory Topology: Designing Memory in Multi-Agent Systems",
+          "hash": "831414f35abad3f74d693c0a0e878a8066969d76277dd17966e166a24da0b386"
+        },
+        {
+          "locator": "book:9798341666931/ch10.html#id205",
+          "title": "Conclusion",
+          "hash": "3f3a9c2ca05bb69050254543223aeb1e6facf07c2dc9dcf17886a3cb29ea9db1"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341666931/ch11.html#chapter_11",
+      "number": 11,
+      "title": "From Compute to Cost: Designing Efficient Agentic Systems",
+      "units": [
+        {
+          "locator": "book:9798341666931/ch11.html#chapter_11",
+          "title": "From Compute to Cost: Designing Efficient Agentic Systems",
+          "hash": "969c99cdbc2773baec69f228b236d4b66fd0005263fd5ccfdbce81e069ebe5f9"
+        },
+        {
+          "locator": "book:9798341666931/ch11.html#id82",
+          "title": "Why Infrastructure Matters for Agentic Systems",
+          "hash": "60472afad1deba93c21c7e605ae8f4ad2bc5ac799ac9dc3497665bfa68e1f462"
+        },
+        {
+          "locator": "book:9798341666931/ch11.html#id85",
+          "title": "Agentic Cost Multiplier: Why Single-Call Estimates Aren’t Enough",
+          "hash": "9e46a231c0a225d32eb5951c13e34059050aa8dc48ab1fd2f447e4fb5c9ae0ed"
+        },
+        {
+          "locator": "book:9798341666931/ch11.html#memoizing_agentic_states",
+          "title": "Memoizing Agentic State Transitions: Progress-Aware Synthesis",
+          "hash": "cd78354880f801e7f75e68f734e538068b121ab361e9b54ed7a6f1e340819f8f"
+        },
+        {
+          "locator": "book:9798341666931/ch11.html#id206",
+          "title": "Conclusion",
+          "hash": "cb39466afc5b5b9cdf5add31dce0d51a4b7258904645795c8b113fc309a47534"
+        }
+      ]
+    },
+    {
+      "locator": "book:9798341666931/ch12.html#chapter_12",
+      "number": 12,
+      "title": "Threat Modeling for AI Agents",
+      "units": [
+        {
+          "locator": "book:9798341666931/ch12.html#chapter_12",
+          "title": "Threat Modeling for AI Agents",
+          "hash": "56a0c6a9466ae7f2822fedb5d487cf96857bc0de7f21fe1e8563787ac35fe267"
+        },
+        {
+          "locator": "book:9798341666931/ch12.html#id88",
+          "title": "Extending Threat Modeling to Agent Systems",
+          "hash": "629f2281d5a8dfc0d64558362b3bd3996ebea7ee65b2496811a9384ce2968ccd"
+        },
+        {
+          "locator": "book:9798341666931/ch12.html#understanding_agent_threat",
+          "title": "Understanding the AI Agent Threat Landscape",
+          "hash": "a8a8b49a309b419e52a73780cc70997b5a1019b97fcc7491c155ff9d0b778460"
+        },
+        {
+          "locator": "book:9798341666931/ch12.html#layered_defenses",
+          "title": "Layered Defenses Across the Lifecycle",
+          "hash": "590fbb108cf8f80c03243b1d883636c8560040e0490b457bc30a314ab2ae2915"
+        },
+        {
+          "locator": "book:9798341666931/ch12.html#id208",
+          "title": "Conclusion",
+          "hash": "76720593570b7baa075fb87374df9d92b011d7a28f41421558761af7934b90c9"
+        }
+      ]
+    }
+  ],
+  "derivation": [
+    {
+      "step": "summarize",
+      "at": "2026-10-25T16:29:41.680Z",
+      "by": {
+        "model": "claude-sonnet-5",
+        "prompt_sha256": "b128a0d6b893ba7a00daf079312a6b820b4ded9450844008022cd525e7be50c2"
+      },
+      "inputs": [
+        {
+          "source": "sha256:c49c40c6279eb5784695268461911c8c44e272b5f8a80c6f99cfaa6b77e734cf"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "index.md",
+          "sha256": "a8be499563546483b1174b1f34f48518dc50eed2d8cccfb8f05657d9534a47f5"
+        }
+      ],
+      "note": "72 unit summaries by claude-sonnet-5 via oreilly-bookshelf/derive 0.1.0, one call per unit, effort medium. Entries carry the model id and prompt hash."
+    },
+    {
+      "step": "author",
+      "at": "2026-10-25T17:22:06.387Z",
+      "by": "Claude Opus 5.5 for Ola Hungerford",
+      "inputs": [
+        {
+          "source": "sha256:c49c40c6279eb5784695268461911c8c44e272b5f8a80c6f99cfaa6b77e734cf"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "overlays/quizzes.json",
+          "sha256": "ce40948481a6eee0268b4aa81db9cfa3fc7735ab665819cf24c5a751fce6eeae"
+        },
+        {
+          "file": "skills/ai-agents-the-definitive-guide/SKILL.md",
+          "sha256": "0c656f1f12d8a4dac8096b59eb4eee2032745a262cce0cc333ae3a544959dae0"
+        }
+      ],
+      "note": "Navigation skill and 36 chapter-conclusion quizzes, written from the chapter conclusions"
+    },
+    {
+      "step": "author",
+      "at": "2026-10-25T17:58:53.294Z",
+      "by": "Claude Opus 5.5 for Ola Hungerford",
+      "inputs": [
+        {
+          "source": "sha256:c49c40c6279eb5784695268461911c8c44e272b5f8a80c6f99cfaa6b77e734cf"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "skills/ai-agents-the-definitive-guide/SKILL.md",
+          "sha256": "ee312d4afa85f50fc31ea17e9e4dcbd8adae1f7b91bc7c7321802094a1263fcd"
+        }
+      ],
+      "note": "Skill step 3 asks for the publisher's attribution line"
+    },
+    {
+      "step": "code",
+      "at": "2026-10-25T18:20:38.654Z",
+      "by": {
+        "tool": "oreilly-bookshelf/derive",
+        "version": "0.1.0"
+      },
+      "inputs": [
+        {
+          "source": "git:https://github.com/Nicolepcx/ai-agents-the-definitive-guide@a1ff481c87cc3784c9c920c8e315b3341f57e563"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "code.json",
+          "sha256": "2ab7fcfa1da7929e4f55cb2aa8a0d160294e459b08f3f5852a72351e384dc743"
+        },
+        {
+          "file": "overlays/code.json",
+          "sha256": "0424d1535e6e2b239b48efaba51e6e8014fe1f7b3a4d4bdeb0b1fca37e8acfac"
+        }
+      ]
+    },
+    {
+      "step": "author",
+      "at": "2026-10-29T04:30:58.942Z",
+      "by": "Ola Hungerford",
+      "inputs": [
+        {
+          "source": "sha256:c49c40c6279eb5784695268461911c8c44e272b5f8a80c6f99cfaa6b77e734cf"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "skills/ai-agents-the-definitive-guide/SKILL.md",
+          "sha256": "67d9ab9aeec1da7e34c1ca93b4802425c1a0fb5f948da158f2a75b7fa7aa16ce"
+        }
+      ],
+      "note": "metadata.sources flattened to a string for the SDK skills extension"
+    },
+    {
+      "step": "ingest",
+      "at": "2026-11-27T12:56:50.458Z",
+      "by": {
+        "tool": "personal-bookshelf/derive",
+        "version": "0.1.0"
+      },
+      "inputs": [
+        {
+          "source": "sha256:c49c40c6279eb5784695268461911c8c44e272b5f8a80c6f99cfaa6b77e734cf"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "book.json#chapters",
+          "sha256": "1a88a6bbca844008afbf0c031a1e8584e33647fdf2d274225b1e4f828588893e"
+        }
+      ]
+    }
+  ]
+}

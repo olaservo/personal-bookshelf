@@ -1,0 +1,112 @@
+[
+  {
+    "anchor": "book:9781098119065/ch06.html#sec_replication_quorum_condition",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch06.html#sec_replication_quorum_condition",
+        "covers": "ch. 6 › Leaderless Replication › Using quorums for reading and writing"
+      }
+    ],
+    "block": {
+      "type": "widget",
+      "name": "quorum-overlap",
+      "title": "Quorum overlap",
+      "params": {
+        "n": 5,
+        "w": 3,
+        "r": 3
+      },
+      "cite": {
+        "chapter": 6,
+        "section": "Leaderless Replication",
+        "heading": "Using quorums for reading and writing"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch06.html#sec_replication_quorum_limitations",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch06.html#sec_replication_quorum_limitations",
+        "covers": "ch. 6 › Leaderless Replication › Understanding the limitations of quorum consistency"
+      }
+    ],
+    "block": {
+      "type": "tool",
+      "tool": "quorum_check",
+      "title": "Quorum check",
+      "description": "Evaluate a configuration: does w + r > n hold, how many failures can reads and writes absorb, and what can still go stale.",
+      "fields": [
+        {
+          "name": "n",
+          "label": "Replicas n",
+          "type": "number",
+          "default": 3,
+          "min": 1,
+          "max": 99
+        },
+        {
+          "name": "w",
+          "label": "Write quorum w",
+          "type": "number",
+          "default": 2,
+          "min": 1
+        },
+        {
+          "name": "r",
+          "label": "Read quorum r",
+          "type": "number",
+          "default": 2,
+          "min": 1
+        },
+        {
+          "name": "down",
+          "label": "Nodes down",
+          "type": "number",
+          "default": 0,
+          "min": 0
+        }
+      ],
+      "cite": {
+        "chapter": 6,
+        "section": "Leaderless Replication",
+        "heading": "Understanding the limitations of quorum consistency"
+      }
+    }
+  },
+  {
+    "anchor": "book:9781098119065/ch08.html#sec_transactions_isolation_levels",
+    "sources": [
+      {
+        "locator": "book:9781098119065/ch08.html#sec_transactions_isolation_levels",
+        "covers": "ch. 8 › Weak Isolation Levels"
+      }
+    ],
+    "block": {
+      "type": "tool",
+      "tool": "isolation_diagnostic",
+      "title": "Isolation diagnostic",
+      "description": "Pick the anomaly you are seeing; get the isolation level that prevents it, what else works, and what only looks like it works.",
+      "fields": [
+        {
+          "name": "anomaly",
+          "label": "Anomaly",
+          "type": "select",
+          "default": "write-skew",
+          "options": [
+            "dirty-read",
+            "dirty-write",
+            "read-skew",
+            "lost-update",
+            "write-skew",
+            "phantom"
+          ]
+        }
+      ],
+      "cite": {
+        "chapter": 8,
+        "section": "Weak Isolation Levels"
+      }
+    }
+  }
+]
