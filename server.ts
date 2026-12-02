@@ -19,6 +19,7 @@ import { loadSkills, skillSource } from "./data/skills.js";
 import { cite, citationsMeta, type Cited } from "./data/citations.js";
 import { extensionOrigin } from "./data/trust.js";
 import { logUsage } from "./data/usage.js";
+import { attachGroups, shelfGroups } from "./data/groups.js";
 import { isDue, recordAnswer } from "./data/retry.js";
 import { prepareUnit } from "./data/source.js";
 import { oreillyEnabled, searchOreilly, type OreillyResult } from "./integrations/oreilly.js";
@@ -47,6 +48,8 @@ const realBooks = library.books.filter((b) => b.source);
 const skills = loadSkills(realBooks.map((b) => b.id));
 // Skill listings change only when the server restarts with different bundle files. The SDK sends the
 // cache hint on 2026-07-28 connections only.
+// Groups (io.modelcontextprotocol/groups, draft): books, then chapters, then a chapter's sections as resources.
+const GROUPS = shelfGroups(realBooks, (book) => skills.find((s) => s.root.startsWith(`skill://${book.id}/`))?.entry.frontmatter.description);
 const SKILLS = new SkillsExtension({ source: skillSource(skills), cacheHint: { ttlMs: 300_000, cacheScope: "public" } });
 
 // Convention: `content` is the short summary the model reads; `structuredContent` is the full payload for the UI.
@@ -556,6 +559,7 @@ export function createServer(): McpServer {
   // Skills over MCP (io.modelcontextprotocol/skills, SEP-2640): the SDK's extension over the bundle
   // entries, attached to every per-request server.
   SKILLS.attach(server);
+  attachGroups(server, GROUPS);
 
   registerAppResource(server, RESOURCE_URI, RESOURCE_URI, { mimeType: RESOURCE_MIME_TYPE }, async () => {
     const html = await fs.readFile(path.join(DIST_DIR, "mcp-app.html"), "utf-8");
