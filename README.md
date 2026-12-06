@@ -30,7 +30,7 @@ To use it from Claude Code, with the server running:
 claude mcp add --transport http bookshelf http://localhost:3001/mcp
 ```
 
-The server listens on loopback only. `HOST`, `PORT` and the protocol versions it serves are in `docs/server.md`.
+The server listens on loopback only. `HOST`, `PORT`, `BOOKSHELF_TOKEN` and the protocol versions it serves are in `docs/server.md`.
 
 Test in the reference host from the ext-apps checkout:
 

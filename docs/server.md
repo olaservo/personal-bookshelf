@@ -4,7 +4,7 @@
 
 `main.ts` serves Streamable HTTP and stdio from one server factory (`createMcpHandler` and `serveStdio`, MCP TypeScript SDK v2). Both serve the 2026-07-28 protocol revision to clients that negotiate it and 2025-11-25 to the rest. Over HTTP, a 2025-era client gets a session from its `initialize`, so the server keeps the capabilities it declared there.
 
-The HTTP server listens on the IPv4 and IPv6 loopback addresses, `127.0.0.1` and `::1` (`HOST` and `PORT` override it), since anyone who can reach it can read the books. With `HOST` set to a LAN address, requests whose Host header names anything else get a 403. The server reads `.env` at startup over both transports. A variable already set in the environment wins.
+The HTTP server listens on the IPv4 and IPv6 loopback addresses, `127.0.0.1` and `::1` (`HOST` and `PORT` override it), since anyone who can reach it can read the books. With `HOST` set to a LAN address, requests whose Host header names anything else get a 403. With `BOOKSHELF_TOKEN` set, every HTTP request must send `Authorization: Bearer <token>` or it gets a 401. Set it before putting the server behind a tunnel or a proxy. The server reads `.env` at startup over both transports. A variable already set in the environment wins.
 
 ## Tools
 
