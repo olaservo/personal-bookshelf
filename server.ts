@@ -239,7 +239,8 @@ export function createServer(): McpServer {
   const server = new McpServer(
     { name: "Personal Bookshelf", version: "0.1.0" },
     {
-      instructions: [
+      // INSTRUCTIONS=off sends no server instructions.
+      instructions: process.env.INSTRUCTIONS === "off" ? undefined : [
         skills.length ? `Each book on the shelf has a navigation skill served by this server: ${skills.map((s) => s.entry.uri).join(", ")}. Book sections are readable as book:// resources.` : "",
         INSTRUCTIONS,
       ].filter(Boolean).join(" "),

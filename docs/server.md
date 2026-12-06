@@ -6,6 +6,8 @@
 
 The HTTP server listens on the IPv4 and IPv6 loopback addresses, `127.0.0.1` and `::1` (`HOST` and `PORT` override it), since anyone who can reach it can read the books. With `HOST` set to a LAN address, requests whose Host header names anything else get a 403. The server reads `.env` at startup over both transports. A variable already set in the environment wins.
 
+Two variables are for evals and are off unless set. `GROUPS_TOP=chapters` lists the chapters in `groups/list` in place of the books. `INSTRUCTIONS=off` sends no server instructions, so a client finds the books only through Groups, Skills or `resources/list`. Skills and resources are served the same either way.
+
 ## Tools
 
 | Tool | Visible to | `content` (model reads) | `structuredContent` (UI renders) |
