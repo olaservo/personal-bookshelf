@@ -1,6 +1,6 @@
 # Personal Bookshelf (MCP App)
 
-A personal bookshelf as an MCP App. It reads books you own, as DRM-free EPUBs or tagged PDFs, and makes each one interactive: quizzes, widgets, tools that apply the book's rules, navigation skills and the book's companion code. Open a book and the reader shows the text with those blocks in place. Built on `@modelcontextprotocol/ext-apps`.
+A personal bookshelf as an MCP App. It reads books you bought, as DRM-free EPUBs or tagged PDFs, and makes each one interactive: quizzes, widgets, tools that apply the book's rules, navigation skills and the book's companion code. Open a book and the reader shows the text with those blocks in place. Built on `@modelcontextprotocol/ext-apps`.
 
 ## Choosing what to learn yourself
 
@@ -53,7 +53,7 @@ Then in the reference host: the shelf opens on the last book read, a chapter loa
 
 ## Add a book
 
-1. Buy the ebook DRM-free. On [Bookshop.org](https://bookshop.org/ebooks), search the title, open the Format filter and tick DRM-free. [eBooks.com](https://www.ebooks.com/) and some publishers (Packt sells PDF and EPUB) also sell DRM-free. Kindle editions and subscription platforms such as O'Reilly's do not work.
+1. Buy the ebook DRM-free. On [Bookshop.org](https://bookshop.org/ebooks), first pick your local bookstore in the same browser, so the sale credits it. Then search the title, open the Format filter and tick DRM-free. [eBooks.com](https://www.ebooks.com/) and some publishers (Packt sells PDF and EPUB) also sell DRM-free. Kindle editions and subscription platforms such as O'Reilly's do not work.
 2. Download the EPUB or PDF. On Bookshop.org, open your ebook Library, click the three-dot menu under the cover and choose Download / Transfer.
 3. Put the file in `books/` (or wherever `BOOKS_DIR` points) and restart the server.
 
@@ -79,7 +79,7 @@ These steps exist because nothing ships with the book that says what it contains
 | *AI Agents: The Definitive Guide*, Nicole Koenigstein (2026) | O'Reilly | EPUB | summaries, quizzes, skill, code, signed |
 | *MCP Engineering Handbook*, Peder Holdgaard Pedersen (2026) | Packt | tagged PDF | chapter summaries, quizzes, widgets, 3 rule tools, skill, code |
 
-The text is the publisher's and is read from your own copy. It never leaves this machine. The bundles in `books/<isbn>/` hold no book text.
+The text is the publisher's and is read from your own copy. The server sends a section to a model only when you or your MCP client ask for it, and it goes to whichever model provider that client uses. The bundles in `books/<isbn>/` hold no book text.
 
 ## Status
 
