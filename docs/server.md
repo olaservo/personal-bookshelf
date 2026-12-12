@@ -32,6 +32,10 @@ Each bundle's `skills/<name>/SKILL.md` is served over MCP per the Skills extensi
 
 The methods come from the SDK's `SkillsExtension` (2.4.0), fed by `skillSource` in `data/skills.ts`. Frontmatter `metadata.sources` is one string with a source per line, since the SDK allows only string values in `metadata`. The SDK's `SkillsClient` accepts all the entries and verifies each file's digest.
 
+A skill can have files in subfolders. The MCP Engineering Handbook skill keeps its chapter table in `references/where-to-start.md`, and `resources/directory/read` lists every level from `skill://<isbn>` down.
+
+`skill://shelf/reader/reading-state/` is a dynamic skill (`data/reading-state.ts`). `SKILL.md` is fixed and `books/<isbn>.md` is written on each read from the reader's last position and chosen depth, so the entry publishes `"resources": "dynamic"` with no digests and a host finds the files through `resources/directory/read`. The skills cache hint is `private` because these files are the reader's own.
+
 A book with `code.json` also serves each code file as `code://<isbn>/<path>`. The contents resource lists them under each chapter. The server fetches a file from GitHub at the pinned commit on first read, checks it against the blob hash, and caches it in `CODE_CACHE` (default `./cache/code`, gitignored). Notebooks come back as markdown and fenced code without outputs, other files as one fenced block, each headed by the repo, commit, license, permission and attribution line. Nothing from the repo is committed here. Reads are logged with `via: "repo"`.
 
 ## Layout

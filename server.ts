@@ -16,6 +16,7 @@ import { aliases, canonicalId, getBooks, getLibrary } from "./data/library.js";
 import { bookDir, bookState, loadState, MEMORY_ROOT, quizKey, saveBook } from "./data/memory.js";
 import { DEPTH_GUIDANCE, DEPTH_LABEL, INSTRUCTIONS, marksSummary, suggestion, tally, unitLabel, unitsFor } from "./data/depth.js";
 import { loadSkills, skillSource } from "./data/skills.js";
+import { readingStateSkill } from "./data/reading-state.js";
 import { cite, citationsMeta, type Cited } from "./data/citations.js";
 import { extensionOrigin } from "./data/trust.js";
 import { logUsage } from "./data/usage.js";
@@ -46,8 +47,10 @@ const { extensions } = library;
 const realBooks = library.books.filter((b) => b.source);
 const skills = loadSkills(realBooks.map((b) => b.id));
 // Skill listings change only when the server restarts with different bundle files. The SDK sends the
-// cache hint on 2026-07-28 connections only.
-const SKILLS = new SkillsExtension({ source: skillSource(skills), cacheHint: { ttlMs: 300_000, cacheScope: "public" } });
+// cache hint on 2026-07-28 connections only. The reading-state skill's files are the reader's own, so
+// the scope is private.
+const readingState = readingStateSkill(() => library.books.filter((b) => b.source), state);
+const SKILLS = new SkillsExtension({ source: skillSource(skills, [readingState]), cacheHint: { ttlMs: 300_000, cacheScope: "private" } });
 
 // Convention: `content` is the short summary the model reads; `structuredContent` is the full payload for the UI.
 // `meta` carries the citations for a client that declared the extension (`citationsMeta`).

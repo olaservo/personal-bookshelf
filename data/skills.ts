@@ -21,6 +21,10 @@ export type SkillEntry = Skill;
 // `credential` is the bundle's detached C2PA manifest (bundle.c2pa), when the bundle is signed.
 export interface ServedSkill { entry: SkillEntry; root: string; files: SkillFile[]; credential?: Buffer }
 
+// A skill whose files are written on each read. Its entry publishes "dynamic" in place of a file list,
+// and a host learns its files from resources/directory/read.
+export interface DynamicSkill { root: string; frontmatter: SkillEntry["frontmatter"]; files: () => { path: string; text: string }[] }
+
 const MIME: Record<string, string> = { ".md": "text/markdown", ".json": "application/json", ".txt": "text/plain", ".ts": "text/typescript", ".py": "text/x-python" };
 
 export function loadSkills(isbns: string[]): ServedSkill[] {
@@ -65,32 +69,41 @@ export function loadSkills(isbns: string[]): ServedSkill[] {
 }
 
 // The SkillSource behind the SDK's SkillsExtension: entries as built above, file reads logged as usage.
-export function skillSource(skills: ServedSkill[]): SkillSource {
+// `dynamic` skills are listed after the bundle skills.
+export function skillSource(skills: ServedSkill[], dynamic: DynamicSkill[] = []): SkillSource {
   const fileAt = (uri: string) => {
     for (const s of skills) for (const f of s.files) if (f.uri === uri) return { s, f };
     return undefined;
   };
+  const dynamicEntries = (): SkillEntry[] => dynamic.map((d) => ({ uri: `${d.root}/SKILL.md`, frontmatter: d.frontmatter, resources: "dynamic" }));
+  const dynamicFiles = () => dynamic.flatMap((d) => d.files().map((f) => ({ uri: `${d.root}/${f.path}`, text: f.text, mimeType: "text/markdown" })));
   return {
-    list: async () => ({ skills: skills.map((s) => s.entry) }),
-    get: async (uri) => skills.find((s) => s.entry.uri === uri)?.entry,
+    list: async () => ({ skills: [...skills.map((s) => s.entry), ...dynamicEntries()] }),
+    get: async (uri) => skills.find((s) => s.entry.uri === uri)?.entry ?? dynamicEntries().find((e) => e.uri === uri),
     read: async (uri) => {
       const hit = fileAt(uri);
-      if (!hit) return undefined;
+      if (!hit) {
+        const file = dynamicFiles().find((f) => f.uri === uri);
+        return file && { text: file.text, mimeType: file.mimeType };
+      }
       const isbn = hit.s.root.slice("skill://".length).split("/")[0];
       logUsage(isbn, { event: "retrieved", locator: `book:${isbn}`, via: "bundle", artifact: `skills/${hit.s.entry.frontmatter.name}/${hit.f.path}`, consumer: "resource" });
       return { text: hit.f.bytes.toString("utf-8"), mimeType: hit.f.mimeType };
     },
     readDirectory: async (uri) => {
-      const resources = directoryChildren(skills, uri);
+      const resources = directoryChildren([...skills.flatMap((s) => s.files), ...dynamicFiles()], uri);
       return resources && { resources };
     },
-    listResources: async () => skills.flatMap((s) => s.files.map((f) => ({
-      uri: f.uri,
-      name: f.path === "SKILL.md" ? s.entry.frontmatter.name : `${s.entry.frontmatter.name}/${f.path}`,
-      ...(f.path === "SKILL.md" ? { description: s.entry.frontmatter.description } : {}),
-      mimeType: f.mimeType,
-      size: f.bytes.length,
-    }))),
+    listResources: async () => [
+      ...skills.flatMap((s) => s.files.map((f) => ({
+        uri: f.uri,
+        name: f.path === "SKILL.md" ? s.entry.frontmatter.name : `${s.entry.frontmatter.name}/${f.path}`,
+        ...(f.path === "SKILL.md" ? { description: s.entry.frontmatter.description } : {}),
+        mimeType: f.mimeType,
+        size: f.bytes.length,
+      }))),
+      ...dynamic.map((d) => ({ uri: `${d.root}/SKILL.md`, name: d.frontmatter.name, description: d.frontmatter.description, mimeType: "text/markdown" })),
+    ],
   };
 }
 
@@ -101,13 +114,13 @@ export function readFrontmatter(md: string): SkillEntry["frontmatter"] | undefin
   return fm && typeof fm === "object" ? fm : undefined;
 }
 
-// Direct children of a directory URI inside the served skills: files and subdirectories. Every
+// Direct children of a directory URI among the served skill files: files and subdirectories. Every
 // level from skill://<isbn> down is a directory. Returns undefined when the URI is not a directory.
-export function directoryChildren(skills: ServedSkill[], uri: string): DirectoryResource[] | undefined {
+export function directoryChildren(files: { uri: string; mimeType: string }[], uri: string): DirectoryResource[] | undefined {
   const prefix = `${uri}/`;
   const children = new Map<string, DirectoryResource>();
   let isDir = false;
-  for (const s of skills) for (const f of s.files) {
+  for (const f of files) {
     if (!f.uri.startsWith(prefix)) continue;
     isDir = true;
     const [first, ...rest] = f.uri.slice(prefix.length).split("/");
