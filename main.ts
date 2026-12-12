@@ -4,7 +4,7 @@ import { createMcpHandler, isInitializeRequest, isLegacyRequest, type McpServer 
 import { serveStdio } from "@modelcontextprotocol/server/stdio";
 import cors from "cors";
 import type { Request as ExpressRequest } from "express";
-import { randomUUID } from "node:crypto";
+import { createHash, randomUUID, timingSafeEqual } from "node:crypto";
 import path from "node:path";
 import { createServer } from "./server.js";
 
@@ -26,6 +26,17 @@ export async function startStreamableHTTPServer(
   const lan = process.env.HOST && !["localhost", "127.0.0.1", "::1", "0.0.0.0", "::"].includes(process.env.HOST);
   const app = createMcpExpressApp({ host: process.env.HOST ?? "localhost", ...(lan ? { allowedHosts: [process.env.HOST!] } : {}) });
   app.use(cors());
+
+  // With BOOKSHELF_TOKEN set, every request must carry it as a bearer token.
+  const token = process.env.BOOKSHELF_TOKEN;
+  if (token) {
+    const digest = (s: string) => createHash("sha256").update(s).digest();
+    const expected = digest(`Bearer ${token}`);
+    app.use("/mcp", (req, res, next) => {
+      if (req.method === "OPTIONS" || timingSafeEqual(digest(req.header("authorization") ?? ""), expected)) return next();
+      res.status(401).set("WWW-Authenticate", "Bearer").json({ jsonrpc: "2.0", error: { code: -32001, message: "Unauthorized" }, id: null });
+    });
+  }
 
   const handler = createMcpHandler(createServer, {
     onerror: (error) => console.error("MCP error:", error),
@@ -59,7 +70,7 @@ export async function startStreamableHTTPServer(
         console.error(`Failed to start server on ${host}:`, err);
         process.exit(1);
       }
-      console.log(`MCP server listening on http://${host.includes(":") ? `[${host}]` : host}:${port}/mcp`);
+      console.log(`MCP server listening on http://${host.includes(":") ? `[${host}]` : host}:${port}/mcp${token ? " (bearer token required)" : ""}`);
     }),
   );
 
@@ -94,7 +105,7 @@ export async function startStdioServer(
 }
 
 async function main() {
-  // OREILLY_MCP_TOKEN, HOST and PORT can live in .env. Variables already set win.
+  // OREILLY_MCP_TOKEN, BOOKSHELF_TOKEN, HOST and PORT can live in .env. Variables already set win.
   try { process.loadEnvFile(path.join(import.meta.dirname, ".env")); } catch { /* no .env */ }
   if (process.argv.includes("--stdio")) {
     await startStdioServer(createServer);

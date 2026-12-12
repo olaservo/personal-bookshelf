@@ -4,7 +4,7 @@
 
 `main.ts` serves Streamable HTTP and stdio from one server factory (`createMcpHandler` and `serveStdio`, MCP TypeScript SDK v2). Both serve the 2026-07-28 protocol revision to clients that negotiate it and 2025-11-25 to the rest. Over HTTP, a 2025-era client gets a session from its `initialize`, so the server keeps the capabilities it declared there.
 
-The HTTP server listens on the IPv4 and IPv6 loopback addresses, `127.0.0.1` and `::1` (`HOST` and `PORT` override it), since anyone who can reach it can read the books. With `HOST` set to a LAN address, requests whose Host header names anything else get a 403. The server reads `.env` at startup over both transports. A variable already set in the environment wins.
+The HTTP server listens on the IPv4 and IPv6 loopback addresses, `127.0.0.1` and `::1` (`HOST` and `PORT` override it), since anyone who can reach it can read the books. With `HOST` set to a LAN address, requests whose Host header names anything else get a 403. With `BOOKSHELF_TOKEN` set, every HTTP request must send `Authorization: Bearer <token>` or it gets a 401. Set it before putting the server behind a tunnel or a proxy. The server reads `.env` at startup over both transports. A variable already set in the environment wins.
 
 ## Tools
 
@@ -31,6 +31,10 @@ The HTTP server listens on the IPv4 and IPv6 loopback addresses, `127.0.0.1` and
 Each bundle's `skills/<name>/SKILL.md` is served over MCP per the Skills extension (`io.modelcontextprotocol/skills`, SEP-2640): `skills/list`, `skills/get`, `resources/directory/read`, and each file through `resources/read` at `skill://<isbn>/<origin>/<name>/<file>`. Entries carry the verbatim frontmatter and a sha256 digest and size for every file. The server's instructions name the skill URIs, for hosts that do not implement the extension. The skill tells the model to read `book://<isbn>` for the contents, then `book://<isbn>/<file>#<id>` for the sections it needs, and to cite by locator.
 
 The methods come from the SDK's `SkillsExtension` (2.4.0), fed by `skillSource` in `data/skills.ts`. Frontmatter `metadata.sources` is one string with a source per line, since the SDK allows only string values in `metadata`. The SDK's `SkillsClient` accepts all the entries and verifies each file's digest.
+
+A skill can have files in subfolders. The MCP Engineering Handbook skill keeps its chapter table in `references/where-to-start.md`, and `resources/directory/read` lists every level from `skill://<isbn>` down.
+
+`skill://shelf/reader/reading-state/` is a dynamic skill (`data/reading-state.ts`). `SKILL.md` is fixed and `books/<isbn>.md` is written on each read from the reader's last position and chosen depth, so the entry publishes `"resources": "dynamic"` with no digests and a host finds the files through `resources/directory/read`. The skills cache hint is `private` because these files are the reader's own.
 
 A book with `code.json` also serves each code file as `code://<isbn>/<path>`. The contents resource lists them under each chapter. The server fetches a file from GitHub at the pinned commit on first read, checks it against the blob hash, and caches it in `CODE_CACHE` (default `./cache/code`, gitignored). Notebooks come back as markdown and fenced code without outputs, other files as one fenced block, each headed by the repo, commit, license, permission and attribution line. Nothing from the repo is committed here. Reads are logged with `via: "repo"`.
 
