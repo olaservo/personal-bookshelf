@@ -26,7 +26,6 @@ Open work for the bookshelf. Remove an item when it lands, and note the change i
 
 ## Bundles and the deriver
 
-- Re-sign the DDIA, AI Agents with MCP and AI Agents: The Definitive Guide bundles (`derive … sign`). Their skills changed on the `shared-reading-skill` branch, so `bundle.c2pa` no longer matches and `verify` fails. Signing needs the C2PA test certificates from a c2pa-python checkout at `../../c2pa/c2pa-python`, which neither LEGION7 nor sandyland has.
 - Section summaries for the MCP Engineering Handbook (`summarize --model`); its sections show their first paragraph until then. Sign its bundle with `derive sign`.
 
 - Usage export: a script that reshapes `usage.jsonl` into OpenAttribution's format.
