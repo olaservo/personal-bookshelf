@@ -724,6 +724,27 @@
         }
       ],
       "note": "OPF identifier 9781449373320 is not this edition's ISBN; ISBN taken from the catalog."
+    },
+    {
+      "step": "author",
+      "at": "2026-12-15T02:22:07.373Z",
+      "by": "Claude Opus 5.5 for Ola Hungerford",
+      "inputs": [
+        {
+          "source": "sha256:5dc11eecec36195911f3ac63268e175375a428251e67194b7ab309af068d42f5"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "skills/designing-data-intensive-applications/references/where-to-start.md",
+          "sha256": "9fed69470df1441414fe7e7d6bead88cfebc9c90ecad1c6ced0e5486a2a27ad2"
+        },
+        {
+          "file": "skills/designing-data-intensive-applications/SKILL.md",
+          "sha256": "1dd3af643e1dc993aa2799c5797eec20f460a2f5c288880f8afe3f8e7697d529"
+        }
+      ],
+      "note": "Reading method moved to the shelf's read-a-book skill; chapter table moved to references/where-to-start.md"
     }
   ]
 }

@@ -13,18 +13,11 @@ metadata:
 
 # MCP Engineering Handbook
 
-This skill routes a question to the right part of *MCP Engineering Handbook* by Peder Holdgaard Pedersen (Packt, 2026), written against the 2026-07-28 MCP revision with examples in C#, Python and TypeScript. The book text stays on the reader's machine. You reach it through the MCP server that serves this skill, and only through that server.
-
-## How to use the book
-
-1. Read the resource `book://9781806025831`. It lists every chapter and section with its locator and a short summary.
-2. Pick the sections that fit the question. Read each one with `resources/read` at its `book://` URI, which is the locator with `book:` replaced by `book://`. Read two or three sections rather than a whole chapter.
-3. Answer from what you read. Cite each point by chapter, section and locator, for example "ch. 5, 5.1 Wrapping existing APIs (`book:9781806025831/ch05#h1_109`)". Summarize in your own words and quote at most a sentence at a time. End the answer with the attribution line given in the contents resource, once.
-4. If the sections you read do not answer the question, say so and name the section you would read next. Do not fill gaps from memory and attribute them to the book.
+This skill routes a question to the right part of *MCP Engineering Handbook* by Peder Holdgaard Pedersen (Packt, 2026), written against the 2026-07-28 MCP revision with examples in C#, Python and TypeScript. Read it the way the shelf's `read-a-book` skill says (`skill://shelf/community/read-a-book/SKILL.md`): pick two or three sections from the contents resource, `book://9781806025831`, read them by `book://` URI, cite each point by locator, and end with the attribution line from the contents resource.
 
 ## Where to start
 
-`references/where-to-start.md` in this skill maps each kind of question to the chapter to open first. Read it when the question does not name a chapter. A host that cannot read this skill's other files can find the same chapters in the contents resource from step 1.
+`references/where-to-start.md` in this skill maps each kind of question to the chapter to open first. Read it when the question does not name a chapter. A host that cannot read this skill's other files can find the same chapters in the contents resource.
 
 ## Code
 

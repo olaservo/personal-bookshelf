@@ -2,3 +2,5 @@
 books/** text eol=lf
 # bundle.c2pa is a binary C2PA manifest store.
 books/**/*.c2pa binary
+# Shelf skills are served with digests, so their bytes must match on every machine.
+skills/** text eol=lf

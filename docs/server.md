@@ -28,11 +28,13 @@ The HTTP server listens on the IPv4 and IPv6 loopback addresses, `127.0.0.1` and
 
 ## Skills and book resources
 
-Each bundle's `skills/<name>/SKILL.md` is served over MCP per the Skills extension (`io.modelcontextprotocol/skills`, SEP-2640): `skills/list`, `skills/get`, `resources/directory/read`, and each file through `resources/read` at `skill://<isbn>/<origin>/<name>/<file>`. Entries carry the verbatim frontmatter and a sha256 digest and size for every file. The server's instructions name the skill URIs, for hosts that do not implement the extension. The skill tells the model to read `book://<isbn>` for the contents, then `book://<isbn>/<file>#<id>` for the sections it needs, and to cite by locator.
+Each bundle's `skills/<name>/SKILL.md` is served over MCP per the Skills extension (`io.modelcontextprotocol/skills`, SEP-2640): `skills/list`, `skills/get`, `resources/directory/read`, and each file through `resources/read` at `skill://<isbn>/<origin>/<name>/<file>`. Entries carry the verbatim frontmatter and a sha256 digest and size for every file. The server's instructions name the skill URIs, for hosts that do not implement the extension.
+
+The reading method is one skill for the whole shelf, `skills/read-a-book/SKILL.md`, served at `skill://shelf/community/read-a-book/`. It tells the model to read `book://<isbn>` for the contents, then `book://<isbn>/<file>#<id>` for the sections it needs, and to cite by locator. It sits outside any bundle, so its entry carries no credential and its reads are not logged against a book. Each book's skill points to it, with a one-sentence version for hosts that load the book skill alone, and keeps what is particular to the book: its description, a chapter table in `references/where-to-start.md`, its code and its tools.
 
 The methods come from the SDK's `SkillsExtension` (2.4.0), fed by `skillSource` in `data/skills.ts`. Frontmatter `metadata.sources` is one string with a source per line, since the SDK allows only string values in `metadata`. The SDK's `SkillsClient` accepts all the entries and verifies each file's digest.
 
-A skill can have files in subfolders. The MCP Engineering Handbook skill keeps its chapter table in `references/where-to-start.md`, and `resources/directory/read` lists every level from `skill://<isbn>` down.
+A skill can have files in subfolders, and `resources/directory/read` lists every level from `skill://<isbn>` down.
 
 `skill://shelf/reader/reading-state/` is a dynamic skill (`data/reading-state.ts`). `SKILL.md` is fixed and `books/<isbn>.md` is written on each read from the reader's last position and chosen depth, so the entry publishes `"resources": "dynamic"` with no digests and a host finds the files through `resources/directory/read`. The skills cache hint is `private` because these files are the reader's own.
 

@@ -622,6 +622,27 @@
           "sha256": "667f91c757d03cc7d9b56df12de687b76a8c376f07fe1ff57b74b22366c3d10c"
         }
       ]
+    },
+    {
+      "step": "author",
+      "at": "2026-12-15T02:22:20.139Z",
+      "by": "Claude Opus 5.5 for Ola Hungerford",
+      "inputs": [
+        {
+          "source": "sha256:43875d4c9cbe396c8df688dc58d2bf6a19820c40e14c86aa1480b2974408c2d1"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "skills/ai-agents-with-mcp/references/where-to-start.md",
+          "sha256": "208e95e473c545ae46dd0184751f6b6278511fd73ca0c965c1affab98d3f3242"
+        },
+        {
+          "file": "skills/ai-agents-with-mcp/SKILL.md",
+          "sha256": "4c82737559ac1a93a9e2b8724e3566b394c11ae9877180c4839c28b83b6d94c2"
+        }
+      ],
+      "note": "Reading method moved to the shelf's read-a-book skill; chapter table moved to references/where-to-start.md"
     }
   ]
 }

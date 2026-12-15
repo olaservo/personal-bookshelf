@@ -13,28 +13,11 @@ metadata:
 
 # AI Agents with MCP
 
-This skill routes a question to the right part of *AI Agents with MCP* by Kyle Stratis (O'Reilly, 2026), which is written against the 2026-07-28 MCP specification and v2 of the Python SDK. The book text stays on the reader's machine. You reach it through the MCP server that serves this skill, and only through that server.
-
-## How to use the book
-
-1. Read the resource `book://9798341639553`. It lists every chapter and section with its locator and a short summary that says when to open it.
-2. Pick the sections that fit the question. Read each one with `resources/read` at its `book://` URI, which is the locator with `book:` replaced by `book://`. Read two or three sections rather than a whole chapter.
-3. Answer from what you read. Cite each point by chapter, section and locator, for example "ch. 7, Keeping Your Server Secure (`book:9798341639553/ch07.html#server_security`)". Summarize in your own words and quote at most a sentence at a time. End the answer with the attribution line given in the contents resource, once.
-4. If the sections you read do not answer the question, say so and name the section you would read next. Do not fill gaps from memory and attribute them to the book.
+This skill routes a question to the right part of *AI Agents with MCP* by Kyle Stratis (O'Reilly, 2026), which is written against the 2026-07-28 MCP specification and v2 of the Python SDK. Read it the way the shelf's `read-a-book` skill says (`skill://shelf/community/read-a-book/SKILL.md`): pick two or three sections from the contents resource, `book://9798341639553`, read them by `book://` URI, cite each point by locator, and end with the attribution line from the contents resource.
 
 ## Where to start
 
-| Question is about | Start at |
-|---|---|
-| What an agent is, why MCP exists, other agent protocols | ch. 1, `book://9798341639553/ch01.html#ch01` |
-| MCP's architecture, primitives, messages and connection lifecycle | ch. 2, `book://9798341639553/ch02.html#ch02` |
-| Building a client and calling tools, resources and prompts | ch. 3, `book://9798341639553/ch03.html#ch03` |
-| Sampling, roots, elicitation, OAuth, many servers, large tool lists | ch. 4, `book://9798341639553/ch04.html#ch04` |
-| Building a server and shaping its tools, prompts and resources | ch. 5, `book://9798341639553/ch05.html#ch05` |
-| Server utilities and client-provided capabilities on the server side | ch. 6, `book://9798341639553/ch06.html#ch06` |
-| Testing, evaluations, security and publishing a server | ch. 7, `book://9798341639553/ch07.html#ch07` |
-| stdio, Streamable HTTP, JSON-RPC and custom transports | ch. 8, `book://9798341639553/ch08.html#ch08` |
-| Registry, gateways, extensions, Tasks and the SEP process | ch. 9, `book://9798341639553/ch09.html#ch09` |
+`references/where-to-start.md` in this skill maps each kind of question to the chapter to open first. Read it when the question does not name a chapter. A host that cannot read this skill's other files can find the same chapters in the contents resource.
 
 ## Code
 

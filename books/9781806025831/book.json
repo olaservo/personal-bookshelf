@@ -860,6 +860,27 @@
           "sha256": "faf93a6cf7d1600cb46c64fa32c507cfad705ed11593a3872e1dba4df19710dd"
         }
       ]
+    },
+    {
+      "step": "author",
+      "at": "2026-12-15T02:22:59.738Z",
+      "by": "Claude Opus 5.5 for Ola Hungerford",
+      "inputs": [
+        {
+          "source": "sha256:d0556d5eebd892e64e16281a6c30decde810f18ea1e346640c5d7390ac730cf4"
+        }
+      ],
+      "outputs": [
+        {
+          "file": "skills/mcp-engineering-handbook/references/where-to-start.md",
+          "sha256": "361c755848d0e3e4c7dc1cf0929a90a5f76be8ffefa6efcbbba9ab414f28184e"
+        },
+        {
+          "file": "skills/mcp-engineering-handbook/SKILL.md",
+          "sha256": "3ba42161ea0dad4e4e85719499fbc52c1cc952b32377bb31bc63bab91f3d3a2c"
+        }
+      ],
+      "note": "Reading method moved to the shelf's read-a-book skill; chapter table moved to references/where-to-start.md"
     }
   ]
 }

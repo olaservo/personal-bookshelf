@@ -1,6 +1,6 @@
 // Skills from the bundles (books/<isbn>/skills/<name>/), served per the MCP Skills extension
-// (io.modelcontextprotocol/skills, SEP-2640) at skill://<isbn>/<origin>/<name>/<file>. The prefix is
-// ISBN then origin, so a publisher skill and a reader skill with the same name get different URIs.
+// (io.modelcontextprotocol/skills, SEP-2640) at skill://<isbn>/<origin>/<name>/<file>, and skills for the
+// whole shelf (skills/<name>/) at skill://shelf/community/<name>/<file>. The prefix is ISBN then origin, so a publisher skill and a reader skill with the same name get different URIs.
 // Files are static, so every entry carries a complete resources list with sha256 digests, the same
 // SHA-256 over raw bytes that bundle.c2pa signs. The entries are served through the SDK's
 // SkillsExtension by `skillSource`, which logs each read and carries the bundle credential on the entry.
@@ -19,7 +19,8 @@ export interface SkillFile { uri: string; path: string; bytes: Buffer; mimeType:
 export type SkillEntry = Skill;
 
 // `credential` is the bundle's detached C2PA manifest (bundle.c2pa), when the bundle is signed.
-export interface ServedSkill { entry: SkillEntry; root: string; files: SkillFile[]; credential?: Buffer }
+// `isbn` is unset for shelf skills.
+export interface ServedSkill { entry: SkillEntry; root: string; files: SkillFile[]; credential?: Buffer; isbn?: string }
 
 // A skill whose files are written on each read. Its entry publishes "dynamic" in place of a file list,
 // and a host learns its files from resources/directory/read.
@@ -27,43 +28,52 @@ export interface DynamicSkill { root: string; frontmatter: SkillEntry["frontmatt
 
 const MIME: Record<string, string> = { ".md": "text/markdown", ".json": "application/json", ".txt": "text/plain", ".ts": "text/typescript", ".py": "text/x-python" };
 
+// Skills for the whole shelf, such as read-a-book, which every book skill points to. They sit outside
+// any bundle, so they carry no credential and their reads are not logged against a book.
+export const SHELF_SKILLS_DIR = process.env.SHELF_SKILLS_DIR ?? path.resolve(import.meta.dirname, "../skills");
+
 export function loadSkills(isbns: string[]): ServedSkill[] {
-  const out: ServedSkill[] = [];
+  const out = loadSkillDir(SHELF_SKILLS_DIR, "skill://shelf/community", "shelf");
   for (const isbn of isbns) {
-    const dir = path.join(bundleDir(isbn), "skills");
-    if (!fs.existsSync(dir)) continue;
-    const origin = readBookJson(isbn)?.origin ?? "reader";
     const credentialFile = path.join(bundleDir(isbn), "bundle.c2pa");
     const credential = fs.existsSync(credentialFile) ? fs.readFileSync(credentialFile) : undefined;
-    for (const name of fs.readdirSync(dir).sort()) {
-      const skillDir = path.join(dir, name);
-      const skillMd = path.join(skillDir, "SKILL.md");
-      if (!fs.existsSync(skillMd)) continue;
-      const frontmatter = readFrontmatter(fs.readFileSync(skillMd, "utf-8"));
-      if (frontmatter?.name !== name || !frontmatter.description) {
-        console.error(`[bookshelf] ${isbn}: skill ${name} skipped (frontmatter name must equal the directory name, and description is required)`);
-        continue;
-      }
-      const root = `skill://${isbn}/${origin}/${name}`;
-      const files = walk(skillDir).map((rel) => {
-        const bytes = fs.readFileSync(path.join(skillDir, rel));
-        return { uri: `${root}/${rel}`, path: rel, bytes, mimeType: MIME[path.extname(rel).toLowerCase()] ?? "application/octet-stream" };
-      });
-      // The credential signs the bundle's file list, whose digests are the ones the entry publishes, so a
-      // host can check the unsigned digest against the signed one.
-      const _meta = credential ? { _meta: { "org.c2pa/credential": `data:application/c2pa;base64,${credential.toString("base64")}` } } : {};
-      out.push({
-        root,
-        files,
-        credential,
-        entry: {
-          uri: `${root}/SKILL.md`,
-          frontmatter,
-          resources: files.map((f) => ({ uri: f.uri, digest: `sha256:${createHash("sha256").update(f.bytes).digest("hex")}`, size: f.bytes.length })),
-          ..._meta,
-        },
-      });
+    out.push(...loadSkillDir(path.join(bundleDir(isbn), "skills"), `skill://${isbn}/${readBookJson(isbn)?.origin ?? "reader"}`, isbn, credential, isbn));
+  }
+  return out;
+}
+
+function loadSkillDir(dir: string, prefix: string, label: string, credential?: Buffer, isbn?: string): ServedSkill[] {
+  if (!fs.existsSync(dir)) return [];
+  const out: ServedSkill[] = [];
+  for (const name of fs.readdirSync(dir).sort()) {
+    const skillDir = path.join(dir, name);
+    const skillMd = path.join(skillDir, "SKILL.md");
+    if (!fs.existsSync(skillMd)) continue;
+    const frontmatter = readFrontmatter(fs.readFileSync(skillMd, "utf-8"));
+    if (frontmatter?.name !== name || !frontmatter.description) {
+      console.error(`[bookshelf] ${label}: skill ${name} skipped (frontmatter name must equal the directory name, and description is required)`);
+      continue;
     }
+    const root = `${prefix}/${name}`;
+    const files = walk(skillDir).map((rel) => {
+      const bytes = fs.readFileSync(path.join(skillDir, rel));
+      return { uri: `${root}/${rel}`, path: rel, bytes, mimeType: MIME[path.extname(rel).toLowerCase()] ?? "application/octet-stream" };
+    });
+    // The credential signs the bundle's file list, whose digests are the ones the entry publishes, so a
+    // host can check the unsigned digest against the signed one.
+    const _meta = credential ? { _meta: { "org.c2pa/credential": `data:application/c2pa;base64,${credential.toString("base64")}` } } : {};
+    out.push({
+      root,
+      files,
+      credential,
+      isbn,
+      entry: {
+        uri: `${root}/SKILL.md`,
+        frontmatter,
+        resources: files.map((f) => ({ uri: f.uri, digest: `sha256:${createHash("sha256").update(f.bytes).digest("hex")}`, size: f.bytes.length })),
+        ..._meta,
+      },
+    });
   }
   return out;
 }
@@ -86,8 +96,8 @@ export function skillSource(skills: ServedSkill[], dynamic: DynamicSkill[] = [])
         const file = dynamicFiles().find((f) => f.uri === uri);
         return file && { text: file.text, mimeType: file.mimeType };
       }
-      const isbn = hit.s.root.slice("skill://".length).split("/")[0];
-      logUsage(isbn, { event: "retrieved", locator: `book:${isbn}`, via: "bundle", artifact: `skills/${hit.s.entry.frontmatter.name}/${hit.f.path}`, consumer: "resource" });
+      const isbn = hit.s.isbn;
+      if (isbn) logUsage(isbn, { event: "retrieved", locator: `book:${isbn}`, via: "bundle", artifact: `skills/${hit.s.entry.frontmatter.name}/${hit.f.path}`, consumer: "resource" });
       return { text: hit.f.bytes.toString("utf-8"), mimeType: hit.f.mimeType };
     },
     readDirectory: async (uri) => {
